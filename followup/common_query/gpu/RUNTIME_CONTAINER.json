@@ -1,0 +1,9 @@
+{
+  "image": "runpod/pytorch:1.0.3-cu1281-torch291-ubuntu2404",
+  "image_digest": "not recorded",
+  "gpu_count": 4,
+  "gpu_model": "NVIDIA H100 80GB HBM3",
+  "runtime_lock": "evidence/requirements.lock.txt",
+  "hardware_snapshot": "evidence/hardware-after.txt",
+  "physical_assignment_evidence": "SHARD_PLAN.json and launcher CUDA_VISIBLE_DEVICES; per-cell device telemetry records logicalcuda0, not physicalUUID"
+}

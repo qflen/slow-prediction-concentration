@@ -1,0 +1,31 @@
+model,n,reference,compared_supports,exact_indices_equal
+TabPFN v2.5,1024,logistic regression,48,True
+TabPFN v2.5,2048,logistic regression,48,True
+TabPFN v2.5,4096,logistic regression,48,True
+TabPFN v2.5,8192,logistic regression,48,True
+TabPFN v2.5,16384,logistic regression,24,True
+TabPFN v3,1024,logistic regression,24,True
+TabPFN v3,2048,logistic regression,24,True
+TabPFN v3,4096,logistic regression,24,True
+TabPFN v3,8192,logistic regression,24,True
+TabPFN v3,16384,logistic regression,24,True
+TabICLv2,1024,logistic regression,24,True
+TabICLv2,2048,logistic regression,24,True
+TabICLv2,4096,logistic regression,24,True
+TabICLv2,8192,logistic regression,24,True
+TabICLv2,16384,logistic regression,24,True
+TabFM,1024,logistic regression,24,True
+TabFM,2048,logistic regression,24,True
+TabFM,4096,logistic regression,24,True
+TabFM,8192,logistic regression,24,True
+TabFM,16384,logistic regression,24,True
+logistic regression,1024,logistic regression,48,True
+logistic regression,2048,logistic regression,48,True
+logistic regression,4096,logistic regression,48,True
+logistic regression,8192,logistic regression,48,True
+logistic regression,16384,logistic regression,48,True
+exact-tree XGBoost,1024,logistic regression,48,True
+exact-tree XGBoost,2048,logistic regression,48,True
+exact-tree XGBoost,4096,logistic regression,48,True
+exact-tree XGBoost,8192,logistic regression,48,True
+exact-tree XGBoost,16384,logistic regression,24,True

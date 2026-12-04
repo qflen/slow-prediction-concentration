@@ -1,0 +1,8 @@
+[v25] covertype n=1024 16s acc=0.763
+[v25] covertype n=2048 39s acc=0.784
+[v25] covertype n=4096 86s acc=0.811
+[v25] covertype n=8192 201s acc=0.847
+complete
+[tabicl] covertype n=1024 14s acc=0.766
+[tabicl] covertype n=2048 52s acc=0.789
+[tabicl] covertype n=4096 206s acc=0.817

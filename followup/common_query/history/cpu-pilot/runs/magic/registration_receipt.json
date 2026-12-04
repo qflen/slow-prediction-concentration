@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-09-21T02:30:59.522513+00:00",
+  "protocol_sha256": "6c5ab187664393f3a1e825510c2230daf39b15bd84531006cb5105853882408b",
+  "source_hashes": {
+    "run_common_query.py": "0555a76e5a044ab642da0ef334bddb9bd2e0d265232cd83f0e6e25f95cfb3ea4",
+    "common_query_arms.py": "c8549ac07580959f65e5767354c50bd0d60f1008f5d7198a3c3b4adaabd528ed"
+  },
+  "status": "recorded before first model call in this run; local timestamp, not independent timestamp authority"
+}

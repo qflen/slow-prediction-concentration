@@ -1,0 +1,71 @@
+# paper.mplstyle: the one house style for every figure of the ICLR 2027 paper
+# (the figure style note). Loaded by scripts/exp/make_figures.py
+# (set_rc) and, through it, by scripts/exp/make_n6_figure.py.
+#
+# Type sizes are PRINT sizes: every canvas is drawn at the width it is
+# included at in main.tex, so nothing is downscaled. The serif matches the
+# paper's Times (STIXGeneral, a Times clone that ships with matplotlib;
+# Nimbus Roman is the pdflatex Times); pdf.fonttype 42 embeds the glyphs.
+# Family colours (Okabe-Ito, fixed per model across all figures) live in
+# make_figures.py FAMILY; the cycle below is the same palette for anything
+# that is not a model family.
+
+font.family: serif
+font.serif: STIXGeneral, Nimbus Roman, Times New Roman, Times
+mathtext.fontset: stix
+font.size: 8
+axes.labelsize: 8
+axes.titlesize: 8
+axes.titleweight: normal
+xtick.labelsize: 7
+ytick.labelsize: 7
+legend.fontsize: 7
+legend.frameon: False
+legend.handlelength: 1.8
+legend.handletextpad: 0.5
+legend.columnspacing: 1.2
+legend.labelspacing: 0.3
+legend.borderaxespad: 0.2
+
+lines.linewidth: 0.9
+lines.markersize: 3
+lines.markeredgewidth: 0.5
+
+axes.linewidth: 0.6
+axes.edgecolor: 8a8a8a
+axes.labelcolor: 000000
+axes.titlecolor: 000000
+text.color: 000000
+axes.spines.top: False
+axes.spines.right: False
+axes.axisbelow: True
+axes.grid: True
+axes.grid.axis: both
+axes.grid.which: major
+grid.color: e1e0e0
+grid.linewidth: 0.5
+grid.linestyle: -
+
+xtick.direction: out
+ytick.direction: out
+xtick.major.size: 2.5
+ytick.major.size: 2.5
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.minor.visible: False
+ytick.minor.visible: False
+xtick.color: 8a8a8a
+ytick.color: 8a8a8a
+xtick.labelcolor: 000000
+ytick.labelcolor: 000000
+xtick.major.pad: 2.5
+ytick.major.pad: 2.5
+
+# Okabe-Ito: blue, orange, green, purple, vermillion, sky blue, black
+axes.prop_cycle: cycler('color', ['0072B2', 'E69F00', '009E73', 'CC79A7', 'D55E00', '56B4E9', '000000'])
+
+pdf.fonttype: 42
+ps.fonttype: 42
+savefig.dpi: 300
+savefig.facecolor: white
+figure.facecolor: white

@@ -1,0 +1,489 @@
+{
+ "batch": "ap1",
+ "arms": {
+  "ap-tabicl-vd-inf-magic": {
+   "spec": {
+    "path": "scripts/exp/ap_tabicl_vd_inf_magic.json",
+    "k": "32",
+    "dataset": "magic",
+    "config": "TabICLv2 vendor default (8 est.)",
+    "platform_ref": "runs/2026-08-03T1428_k11-magic-tabicl/metrics.json",
+    "mats": "scripts/exp/ap_tabicl_vd_inf_magic_mats",
+    "_ns_full": [
+     64,
+     128,
+     256,
+     512
+    ]
+   },
+   "rows": 24,
+   "ns": [
+    64,
+    128,
+    256,
+    512
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.7829925526450724,
+     "se": 0.031973868012462645,
+     "t": 8.850745006352334,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.9147349233083363,
+     "se": 0.03100793041106531,
+     "t": 13.375124292730494,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.7287066636825384,
+     "se": 0.03343780679826173,
+     "t": 6.8397626992218825,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.952714515715379,
+     "se": 0.03422375350185847,
+     "t": 13.22807902092899,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.9861682254259176,
+     "se": 0.07608089360295102,
+     "t": 6.390148727262848,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 1.1225903046092054,
+     "se": 0.06394186684198867,
+     "t": 9.736817758976805,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.9221536852628504,
+     "se": 0.08180213245833158,
+     "t": 5.160668463965622,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 1.1586141015507672,
+     "se": 0.06324193102341054,
+     "t": 10.414199738887877,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "registered": {
+    "Q_pair_max": {
+     "alpha": 0.6706483168031735,
+     "se": 0.25088950276828065,
+     "t": 0.6801732034232727,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.8072231945810189,
+     "se": 0.18717507230137334,
+     "t": 1.641368109565115,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.6420930844577765,
+     "se": 0.2766549039018519,
+     "t": 0.5136112986024872,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.8474600833535444,
+     "se": 0.18312860735939349,
+     "t": 1.8973555708401537,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.7183354043129416,
+     "se": 0.14545402243996824,
+     "t": 1.5010613020554517,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.7963405020477309,
+     "se": 0.12734479351883288,
+     "t": 2.3270719898250527,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.7110528304542149,
+     "se": 0.16439332887495436,
+     "t": 1.2838284369480224,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.8133582364926922,
+     "se": 0.13228631121501158,
+     "t": 2.3687880750063046,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "rms": {
+    "Q_pair_rms": {
+     "alpha": 0.8188522482079922,
+     "se": 0.03305368150320653,
+     "t": 9.646497264671119,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_rms_p": {
+     "alpha": 1.0228435308441584,
+     "se": 0.07350170593676082,
+     "t": 7.113352325373249,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "levels_Q_mean": {
+    "64": 0.14167424848303198,
+    "128": 0.07744993033508459,
+    "256": 0.036874968456104405,
+    "512": 0.0201722465797017
+   },
+   "sec_per_call_mean": 0.36120986193418503,
+   "matrices": 24,
+   "platform": {
+    "ref": "runs/2026-08-03T1428_k11-magic-tabicl/metrics.json",
+    "z": {
+     "Q_pair_max": 0.9081628757600875,
+     "Q_pair": 1.16920363000119,
+     "Q_max": 0.759837268187119,
+     "Q_mean": 1.1631029830862503
+    },
+    "mps": {
+     "Q_pair_max": {
+      "alpha": 0.8270768890617556,
+      "se": 0.036524361299418794,
+      "t": 8.955033775414995,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_pair": {
+      "alpha": 0.9725438035266443,
+      "se": 0.03851121733761995,
+      "t": 12.270289962115442,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_max": {
+      "alpha": 0.7695063067107936,
+      "se": 0.0420129940676603,
+      "t": 6.414832189221365,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_mean": {
+      "alpha": 1.0168848586581183,
+      "se": 0.043274111419331227,
+      "t": 11.944436100592412,
+      "cls": "above",
+      "seeds": 6
+     }
+    },
+    "cell_rel_max": 0.20975623508546828,
+    "cell_rel_median": 0.05931125850847804
+   }
+  },
+  "ap-tabfm-vd-inf-magic": {
+   "spec": {
+    "path": "scripts/exp/ap_tabfm_vd_inf_magic.json",
+    "k": "32",
+    "dataset": "magic",
+    "config": "TabFM vendor default (32 views, bf16)",
+    "platform_ref": "runs/2026-08-03T1442_k11-magic-tabfm/metrics.json",
+    "mats": "scripts/exp/ap_tabfm_vd_inf_magic_mats",
+    "_ns_full": [
+     64,
+     128,
+     256,
+     512
+    ]
+   },
+   "rows": 24,
+   "ns": [
+    64,
+    128,
+    256,
+    512
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.770374389667467,
+     "se": 0.04445517927386432,
+     "t": 6.08195477071044,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.7813726568294928,
+     "se": 0.03772127424139573,
+     "t": 7.459256414002881,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.7574703693392006,
+     "se": 0.054684479223395435,
+     "t": 4.708289682843833,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.7876646371102738,
+     "se": 0.035401882915254555,
+     "t": 8.125687489529549,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 1.0285866884410242,
+     "se": 0.036952002648797,
+     "t": 14.30468311730955,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 1.0695996325550075,
+     "se": 0.02731602965705619,
+     "t": 20.852211675933304,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.9947945493219711,
+     "se": 0.04799516745880034,
+     "t": 10.309257692385572,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 1.0911022388687905,
+     "se": 0.030395377599181896,
+     "t": 19.44710957907956,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "registered": {
+    "Q_pair_max": {
+     "alpha": 0.7745660419802048,
+     "se": 0.1775852071346682,
+     "t": 1.5461087463889556,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.8128444854035624,
+     "se": 0.15432614218196297,
+     "t": 2.0271645554043167,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.7492616662600268,
+     "se": 0.17582032154178678,
+     "t": 1.4177068047323833,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.7825814886983503,
+     "se": 0.16973999340382653,
+     "t": 1.664790265580274,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.8073500830485529,
+     "se": 0.15247376298630844,
+     "t": 2.0157571835893617,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.8988643051433357,
+     "se": 0.09794586002972498,
+     "t": 4.072293663277722,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.7394559200310935,
+     "se": 0.16858855162958114,
+     "t": 1.4203569442676067,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.8675893865116606,
+     "se": 0.07460812530814519,
+     "t": 4.9269350354730035,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "rms": {
+    "Q_pair_rms": {
+     "alpha": 0.7742510524171967,
+     "se": 0.040552259955092276,
+     "t": 6.762904280079664,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_rms_p": {
+     "alpha": 1.0419240996511778,
+     "se": 0.031396267442305975,
+     "t": 17.260781099123385,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "levels_Q_mean": {
+    "64": 0.17463950264888506,
+    "128": 0.08368632143052916,
+    "256": 0.055512222535908214,
+    "512": 0.03248243281617761
+   },
+   "sec_per_call_mean": 1.4804945938910048,
+   "matrices": 24,
+   "platform": {
+    "ref": "runs/2026-08-03T1442_k11-magic-tabfm/metrics.json",
+    "z": {
+     "Q_pair_max": 0.47353808259261515,
+     "Q_pair": 0.1977065240965077,
+     "Q_max": 0.2934814810180032,
+     "Q_mean": 0.17300842435137065
+    },
+    "mps": {
+     "Q_pair_max": {
+      "alpha": 0.7362123466889333,
+      "se": 0.05681745385126352,
+      "t": 4.157390567118494,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_pair": {
+      "alpha": 0.7635282769505038,
+      "se": 0.08199643410467339,
+      "t": 3.213899236326474,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_max": {
+      "alpha": 0.734931286986323,
+      "se": 0.05392302972364716,
+      "t": 4.356789449523407,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_mean": {
+      "alpha": 0.8056585935489183,
+      "se": 0.09779573368475272,
+      "t": 3.1254798346747656,
+      "cls": "above",
+      "seeds": 6
+     }
+    },
+    "cell_rel_max": 0.4305266928371187,
+    "cell_rel_median": 0.22724501403900738
+   }
+  }
+ },
+ "units": [
+  {
+   "id": "V10a",
+   "text": "TabICLv2 vendor default, magic, alpha(Q_pair) three-way at 3 SE (above .70, unclassified .25, below .05)",
+   "kind": "threeway",
+   "measured": {
+    "alpha": 0.9147349233083363,
+    "se": 0.03100793041106531,
+    "t": 13.375124292730494,
+    "cls": "above",
+    "seeds": 6
+   },
+   "outcome": "ABOVE (modal HIT; priors {'above': 0.7, 'unclassified': 0.25, 'below': 0.05})"
+  },
+  {
+   "id": "V10b",
+   "text": "|alpha_vd(Q_pair) - alpha_single(Q_pair) (k11-magic-tabicl, MPS)| < 0.15",
+   "kind": "alpha_near",
+   "measured": {
+    "alpha": 0.9147349233083363,
+    "ref_alpha": 0.9725438035266443,
+    "diff": -0.05780888021830799
+   },
+   "outcome": "HIT"
+  },
+  {
+   "id": "V10b'",
+   "text": "addendum 1: |alpha_vd(Q_pair) - alpha_single(Q_pair)| <= 1.5 pooled SE (the k11-magic-tabicl arm)",
+   "kind": "alpha_near_se",
+   "measured": {
+    "alpha": 0.9147349233083363,
+    "ref_alpha": 0.9725438035266443,
+    "diff": -0.05780888021830799,
+    "pooled_se": 0.04944295307931019,
+    "ratio": 1.16920363000119
+   },
+   "outcome": "HIT"
+  },
+  {
+   "id": "V10c",
+   "text": "TabFM vendor default, magic, alpha(Q_pair) three-way (above .45, unclassified .45, below .10)",
+   "kind": "threeway",
+   "measured": {
+    "alpha": 0.7813726568294928,
+    "se": 0.03772127424139573,
+    "t": 7.459256414002881,
+    "cls": "above",
+    "seeds": 6
+   },
+   "outcome": "ABOVE (modal HIT; priors {'above': 0.45, 'unclassified': 0.45, 'below': 0.1})"
+  },
+  {
+   "id": "V10d",
+   "text": "|alpha_vd(Q_pair) - alpha_single(Q_pair) (k11-magic-tabfm, MPS)| < 0.15",
+   "kind": "alpha_near",
+   "measured": {
+    "alpha": 0.7813726568294928,
+    "ref_alpha": 0.7635282769505038,
+    "diff": 0.017844379878988903
+   },
+   "outcome": "HIT"
+  },
+  {
+   "id": "V10d'",
+   "text": "addendum 1: |alpha_vd(Q_pair) - alpha_single(Q_pair)| <= 1.5 pooled SE (the k11-magic-tabfm arm)",
+   "kind": "alpha_near_se",
+   "measured": {
+    "alpha": 0.7813726568294928,
+    "ref_alpha": 0.7635282769505038,
+    "diff": 0.017844379878988903,
+    "pooled_se": 0.09025690963176519,
+    "ratio": 0.1977065240965077
+   },
+   "outcome": "HIT"
+  }
+ ]
+}

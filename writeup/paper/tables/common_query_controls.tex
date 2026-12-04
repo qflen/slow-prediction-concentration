@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrr}
+\toprule
+Dataset & Scale & Control & $\alpha$ (SE) & Control minus shipped & 95\% CI \\
+\midrule
+higgs & probability & D & 0.649 (0.079) & +0.266 & [+0.206,+0.326] \\
+higgs & probability & B & 0.442 (0.068) & +0.059 & [-0.045,+0.164] \\
+higgs & margin & D & 0.635 (0.109) & +0.266 & [+0.210,+0.322] \\
+higgs & margin & B & 0.429 (0.093) & +0.061 & [-0.049,+0.171] \\
+magic & probability & D & 1.086 (0.055) & +0.512 & [+0.372,+0.653] \\
+magic & probability & B & 0.533 (0.027) & -0.041 & [-0.109,+0.027] \\
+magic & margin & D & 0.805 (0.036) & +0.533 & [+0.392,+0.674] \\
+magic & margin & B & 0.245 (0.061) & -0.027 & [-0.095,+0.040] \\
+\bottomrule
+\end{tabular}
+\caption{Exploratory mean-pair influence exponents on the common-query six-seed, four-size grid. D freezes the original-support CPU preprocessing pipeline and torch soft-clip state once; B pins the original full-support salt while refitting other preprocessing. These definitions differ from the historical controls. Seed-paired intervals are ordinary, unadjusted $t_5$ intervals and are outside the primary four-test family. D preserves retained fingerprints; B does not.}
+\label{tab:common-query-controls}
+\end{table}

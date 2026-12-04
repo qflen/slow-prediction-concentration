@@ -1,0 +1,102 @@
+{
+  "dataset": "magic",
+  "status": "verified_against_historical_split_array_hashes",
+  "npz_sha256": "a74e63ecd6b8159898ebbfe160c1936c4997f2b88ca977837883f7693a66230b",
+  "source_cache_filename": "dataset_1120.pq",
+  "source_cache_sha256": "2f697b3e6b4ebd90db3c3f242da1cc434918686999e8e5a705138ecbd68ba5a7",
+  "source_openml_id": 1120,
+  "columns": [
+    "fLength:",
+    "fWidth:",
+    "fSize:",
+    "fConc:",
+    "fConc1:",
+    "fAsym:",
+    "fM3Long:",
+    "fM3Trans:",
+    "fAlpha:",
+    "fDist:"
+  ],
+  "target": "class:",
+  "original_classes": [
+    "g",
+    "h"
+  ],
+  "arrays": {
+    "X_train": {
+      "shape": [
+        15216,
+        10
+      ],
+      "dtype": "<f8",
+      "sha256": "90b2f1013866f14796f563ce853efad567bd8dc3847a359596265585bba155ec"
+    },
+    "y_train": {
+      "shape": [
+        15216
+      ],
+      "dtype": "<i8",
+      "sha256": "625b0887616c9daeb9e7cda406539690b9505c840d8779b19a95f15c4029247c"
+    },
+    "X_test": {
+      "shape": [
+        3804,
+        10
+      ],
+      "dtype": "<f8",
+      "sha256": "329169c0fe27b4ddb3feb9e27fa63d0227d3608d8912010ea186bfab0849cd86"
+    },
+    "y_test": {
+      "shape": [
+        3804
+      ],
+      "dtype": "<i8",
+      "sha256": "ced1adaf3c559cd156f3a805c125c7b493208611fbce9cfff88561ce7e26cfb0"
+    },
+    "train_row_ids": {
+      "shape": [
+        15216
+      ],
+      "dtype": "<i8",
+      "sha256": "4be3ea0174d1cb93ccee3f30f0351882fffcfe5d918faa06c40ca5d977af150d"
+    },
+    "test_row_ids": {
+      "shape": [
+        3804
+      ],
+      "dtype": "<i8",
+      "sha256": "6bcd00dccf8caaf192d0aaed9867f415930552e12e5e7c433dacf80a94544fa6"
+    },
+    "train_cleaned_row_ids": {
+      "shape": [
+        15216
+      ],
+      "dtype": "<i8",
+      "sha256": "4be3ea0174d1cb93ccee3f30f0351882fffcfe5d918faa06c40ca5d977af150d"
+    },
+    "test_cleaned_row_ids": {
+      "shape": [
+        3804
+      ],
+      "dtype": "<i8",
+      "sha256": "6bcd00dccf8caaf192d0aaed9867f415930552e12e5e7c433dacf80a94544fa6"
+    },
+    "train_original_ID": {
+      "shape": [
+        15216
+      ],
+      "dtype": "<f8",
+      "sha256": "55ac10b8f9a5918ad2b1dd2e0872e8b1914b4c8dc12bb446e759067386c2cda8"
+    },
+    "test_original_ID": {
+      "shape": [
+        3804
+      ],
+      "dtype": "<f8",
+      "sha256": "984ee0bc47c47cc74a71e9a011dc76a7d35615fbc7d2f144a557b6186936d536"
+    }
+  },
+  "row_identity": "zero-based row ordinal in original cached parquet; cleaned-row indices also saved; MAGIC original ID column retained separately",
+  "selection": "drop rows with missing features/target; HIGGS first50000; stratified80/20 random_state0; first50 unfiltered test queries",
+  "source_script_sha256": "abdf1e5b48899e8e8d50111b9ee5b6cef1419591f38e79f8aca8f474939ac6e7"
+}

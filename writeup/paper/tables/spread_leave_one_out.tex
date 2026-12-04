@@ -1,0 +1,20 @@
+\begin{table}[h]\centering\scriptsize
+\caption{Post-hoc leave-one-context-size-out probability-spread slopes on disjoint higgs supports. Each column names the omitted size; `none' reproduces the published full fit. Windows are $1024$--$16{,}384$, except $\dagger$: Mitra and XGBoost use $1024$--$8192$. Mitra retains its package cap; XGBoost's larger measurements fail the floor rule. V1's extension exceeds its $1024$ cap. Detailed $95\%$ support-only intervals, retained sizes, draw counts, exclusions, and resampling modes are in \texttt{expected\_results/spread\_leave\_one\_out.csv}.}
+\label{tab:spread-loo}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrr}\toprule
+& \multicolumn{6}{c}{Omitted context size}\\
+\cmidrule(lr){2-7}
+Model & none & $1024$ & $2048$ & $4096$ & $8192$ & $16{,}384$\\\midrule
+Mitra$^\dagger$ & $-0.428$ & $-0.420$ & $-0.433$ & $-0.435$ & $-0.405$ & --- \\
+TabICLv2 & $-0.100$ & $-0.082$ & $-0.111$ & $-0.100$ & $-0.100$ & $-0.102$ \\
+TabPFN v2.5 & $-0.082$ & $-0.087$ & $-0.085$ & $-0.082$ & $-0.092$ & $-0.055$ \\
+TabPFN v3 & $-0.141$ & $-0.116$ & $-0.147$ & $-0.141$ & $-0.141$ & $-0.155$ \\
+TabPFN v1 & $-0.409$ & $-0.441$ & $-0.402$ & $-0.409$ & $-0.412$ & $-0.384$ \\
+TabFM & $-0.122$ & $-0.066$ & $-0.137$ & $-0.122$ & $-0.121$ & $-0.154$ \\
+logreg & $-0.506$ & $-0.512$ & $-0.506$ & $-0.506$ & $-0.503$ & $-0.504$ \\
+logreg, $C=10^6$ & $-0.509$ & $-0.514$ & $-0.509$ & $-0.509$ & $-0.506$ & $-0.509$ \\
+XGBoost$^\dagger$ & $-0.367$ & $-0.373$ & $-0.366$ & $-0.367$ & $-0.361$ & --- \\
+$\sqrt n$-NN & $-0.251$ & $-0.253$ & $-0.250$ & $-0.251$ & $-0.251$ & $-0.251$ \\
+\bottomrule\end{tabular}
+\end{table}

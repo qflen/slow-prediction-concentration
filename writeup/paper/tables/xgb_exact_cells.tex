@@ -1,0 +1,14 @@
+\begin{table}[t]\centering\scriptsize
+\caption{Separately registered XGBoost exact-tree, CPU, XGBoost 3.2.0: 100 depth-4 trees, learning rate 0.1, seed 0, one thread. Spread $V$ and order floor $F$ use 50 fixed queries; accuracy uses the first eight matching supports and 2000 fixed queries ($95\%$ support-level $t$ intervals). A zero observed floor gives $V/F=\infty$, without establishing exact invariance beyond these permutations.}
+\label{tab:xgb-exact-cells}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rrrrcl}\toprule
+$n$ & $R$ & $V$ & $F$ & $V/F$ & Accuracy ($95\%$ CI)\\\midrule
+1,024 & 48 & 0.155550 & 0.000000 & $\infty$ & $0.6596$ $[0.6502,0.6690]$ \\
+2,048 & 48 & 0.119818 & 0.000000 & $\infty$ & $0.6807$ $[0.6756,0.6858]$ \\
+4,096 & 48 & 0.092581 & 0.000000 & $\infty$ & $0.6961$ $[0.6887,0.7036]$ \\
+8,192 & 48 & 0.069829 & 0.000000 & $\infty$ & $0.7007$ $[0.6944,0.7071]$ \\
+16,384 & 24 & 0.056701 & 0.000000 & $\infty$ & $0.7113$ $[0.7049,0.7177]$ \\
+32,768 & 16 & 0.044426 & 0.000000 & $\infty$ & $0.7162$ $[0.7118,0.7206]$ \\
+\bottomrule\end{tabular}
+\end{table}

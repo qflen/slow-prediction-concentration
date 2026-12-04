@@ -1,0 +1,16 @@
+higgs          v25=-0.119 tabicl=-0.276 logreg=-0.517 hgb=-0.044 rf=-0.205  drift v25=0.33 tabicl=0.29 logreg=0.07 hgb=0.24 rf=0.16  flagged=0
+magic          v25=-0.338 tabicl=-0.370 logreg=-0.453 hgb=-0.188 rf=-0.243  drift v25=0.42 tabicl=0.40 logreg=0.11 hgb=0.48 rf=0.38  flagged=0
+electricity    v25=-0.224 tabicl=-0.363 logreg=-0.458 hgb=-0.082 rf=-0.171  drift v25=0.26 tabicl=0.18 logreg=0.17 hgb=0.43 rf=0.20  flagged=0
+jm1            v25=-0.361 tabicl=-0.439 logreg=-0.404 hgb=+0.003 rf=-0.181  drift v25=0.13 tabicl=0.16 logreg=0.07 hgb=0.22 rf=0.13  flagged=0
+phoneme        v25=-0.195 tabicl=-0.201 logreg=-0.473 hgb=-0.056 rf=-0.185  drift v25=0.31 tabicl=0.31 logreg=0.12 hgb=0.36 rf=0.30  flagged=0
+numerai        v25=-0.367 tabicl=-0.282 logreg=-0.399 hgb=-0.090 rf=-0.173  drift v25=0.21 tabicl=0.18 logreg=0.00 hgb=0.16 rf=0.13  flagged=0
+churn          v25=-0.293 tabicl=-0.360 logreg=-0.601 hgb=-0.259 rf=-0.278  drift v25=0.58 tabicl=0.43 logreg=0.00 hgb=0.40 rf=0.32  flagged=0
+wilt           v25=-0.515 tabicl=-0.659 logreg=-0.327 hgb=-0.385 rf=-0.357  drift v25=0.19 tabicl=0.33 logreg=0.49 hgb=0.37 rf=0.62  flagged=3
+credit_gmsc    v25=-0.322 tabicl=-0.418 logreg=-0.233 hgb=-0.040 rf=-0.128  drift v25=0.23 tabicl=0.22 logreg=0.25 hgb=0.44 rf=0.24  flagged=0
+covertype_b    v25=-0.253 tabicl=-0.345 logreg=-0.469 hgb=-0.022 rf=-0.172  drift v25=0.24 tabicl=0.15 logreg=0.00 hgb=0.33 rf=0.18  flagged=0
+pol            v25=-0.714 tabicl=-0.862 logreg=-0.518 hgb=-0.871 rf=-0.495  drift v25=0.44 tabicl=0.45 logreg=0.18 hgb=1.05 rf=0.63  flagged=0
+house_16h      v25=-0.321 tabicl=-0.410 logreg=-0.446 hgb=-0.296 rf=-0.224  drift v25=0.30 tabicl=0.22 logreg=0.17 hgb=0.43 rf=0.23  flagged=0
+miniboone      v25=-0.371 tabicl=-0.329 logreg=-0.358 hgb=-0.398 rf=-0.310  drift v25=0.21 tabicl=0.17 logreg=0.18 hgb=0.29 rf=0.32  flagged=0
+eye_movements  v25=-0.220 tabicl=-0.360 logreg=-0.461 hgb=-0.059 rf=-0.225  drift v25=0.11 tabicl=0.10 logreg=0.00 hgb=0.13 rf=0.10  flagged=0
+registered: {'P1a_v25': 6, 'P1c_v25': 12, 'P1a_tabicl': 5, 'P1c_tabicl': 11, 'P1b': 2, 'n_datasets': 14}
+sensitivity (no flagged supports): {'P1a_v25': 6, 'P1c_v25': 12, 'P1a_tabicl': 5, 'P1c_tabicl': 11, 'P1b': 2, 'n_datasets': 13}

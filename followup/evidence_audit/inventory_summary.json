@@ -1,0 +1,10 @@
+{
+  "runs": 422,
+  "runs_with_runtime_source_snapshots": 3,
+  "runs_with_local_receipt": 3,
+  "npz_files": 102,
+  "metric_files": 421,
+  "files_with_probs": 152,
+  "probs_cells": 855,
+  "influence_summary_cells": 3359
+}

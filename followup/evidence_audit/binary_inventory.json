@@ -1,0 +1,8762 @@
+[
+  {
+    "path": "runs/2026-08-04T0740_priormatch-pilot/data/pb1.npz",
+    "sha256": "98466f356e99047aece3cebab989bbda5ffb15539bd5a5680018b876c81141cb",
+    "kind": "prior_match_data",
+    "fields": {
+      "X": {
+        "shape": [
+          6400,
+          12
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "shape": [
+          6400
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-08-04T0740_priormatch-pilot/data/pb2.npz",
+    "sha256": "55a0e84b1bce77709fce9a3426398a6c7b4ee3526575c48d1d58057a17b778f6",
+    "kind": "prior_match_data",
+    "fields": {
+      "X": {
+        "shape": [
+          6400,
+          20
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "shape": [
+          6400
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-08-04T0740_priormatch-pilot/data/pb3.npz",
+    "sha256": "11441b0e0762a69c8e422360415bc2778e93e410ec0f9b5c4a9b5edfbbfb5ae5",
+    "kind": "prior_match_data",
+    "fields": {
+      "X": {
+        "shape": [
+          6400,
+          28
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "shape": [
+          6400
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-08-04T0740_priormatch-pilot/data/ts1.npz",
+    "sha256": "a13b04e249f57ec9b73a0b71f4db6e5575d6289926eeedb234b5986a47d6c472",
+    "kind": "prior_match_data",
+    "fields": {
+      "X": {
+        "shape": [
+          6400,
+          12
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "shape": [
+          6400
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-08-04T0740_priormatch-pilot/data/ts2.npz",
+    "sha256": "228bf7e3a0b46908358edd81f474bf23f8451d9fe327fb986d2d67d3c03eab39",
+    "kind": "prior_match_data",
+    "fields": {
+      "X": {
+        "shape": [
+          6400,
+          12
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "shape": [
+          6400
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-08-04T0740_priormatch-pilot/data/ts3.npz",
+    "sha256": "549203f5b45620480fead676613135dca25d4178c5ab4c1e1a7cad13583a8298",
+    "kind": "prior_match_data",
+    "fields": {
+      "X": {
+        "shape": [
+          6400,
+          21
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "shape": [
+          6400
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n128-s0.npz",
+    "sha256": "b875d99f5295259a33aed8be629ff0ce003f47c0ca307b72e970b03ce115a707",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n128-s1.npz",
+    "sha256": "72e59c4267751f4affc0c33a89b85c8a13d0b92af59cfb112b1a392d1af5739f",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n128-s2.npz",
+    "sha256": "d132488946c56160f4f3c0a7b99e0fca3934170b6eb5a56bce6c22ca6becd309",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n128-s3.npz",
+    "sha256": "9c5594185db22f7c0c4545c949e0d7eeb259dd30ed0991c1895b2782b65b1455",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n128-s4.npz",
+    "sha256": "fd1e610fb783e9254f48aa480d3b164df0e8627c1702f549b9c8bb479a78453e",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n128-s5.npz",
+    "sha256": "cfccb8eed1523f02854650e3832c66adc9c28a67ffb5f1eeb0bb6da2d485b63e",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n256-s0.npz",
+    "sha256": "2fbf6c81175e23e4aeb565287ba88fa31a97cd29886e1f504d982369402f0925",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n256-s1.npz",
+    "sha256": "25d8213daa95c5e7932984150ea118d6324b5f1d9361c28f788df56f46141242",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n256-s2.npz",
+    "sha256": "d88d52e252e2a9b73b3ae59b89e0458d52134acca9e7aa0aaae0cd46e57622b3",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n256-s3.npz",
+    "sha256": "a18c7b83f50a81732a4837ef950c849f7fe49aa473d939017146569f432fe436",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n256-s4.npz",
+    "sha256": "67be41092a4f5325eecf689e398c9906d966898f3df477ef58ab61fd7ae1c2be",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n256-s5.npz",
+    "sha256": "c188f5bc9ea7c851e533a701c4a95ec9311631c36983c5ddc898eb360a3ea813",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n512-s0.npz",
+    "sha256": "1db3af7af71c123069ba3e73f835faee4ac913ac010cbaa4a0eaa7b951b282c4",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n512-s1.npz",
+    "sha256": "5bb8ebd17157822509ea97708ec10af93ba9a1bb61d66fdcf5273a43bbccb6ce",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n512-s2.npz",
+    "sha256": "fdd35dd7bbb318f02a2a8de83c100b89aed3e59cbc68b0013221460fa14b4594",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n512-s3.npz",
+    "sha256": "ee26b25b9a6749750940f20051a560c62e84678842493494f41759fe049e4154",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n512-s4.npz",
+    "sha256": "723c47b785a767d616d91497fd039198912c1c8bf3d319d8dc1bbfc3950c62a3",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n512-s5.npz",
+    "sha256": "d15d1c97d44dc253bcddf24eea03d5bc1aa9f8af9237d9f441f3637956e06631",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n64-s0.npz",
+    "sha256": "2c21cf9908cee141839791b873ef24eb53365922a1a837579b27361118e863d0",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n64-s1.npz",
+    "sha256": "f25ade0daea7187e6c3581e0034849b3b88dbfc586ca30f2e96d977a03945c8d",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n64-s2.npz",
+    "sha256": "215716799412fe8e2cf55c5123571ae98d7217318534de73a446ec470e5e5bfb",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n64-s3.npz",
+    "sha256": "66f574d7e957004bda24b49608238c82c7d4c7662cd1b2aa4b3087c9db904ff5",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n64-s4.npz",
+    "sha256": "2a23a3d5f9d4a06108b65ced2e1fedd6807b50918a8f2e852043868ac1c6184f",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/mlp-n64-s5.npz",
+    "sha256": "91b206b1c5e81af31087b97049800a45069c606365cfaaf3b2f8ce6f57a6b90f",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n128-s0.npz",
+    "sha256": "ddd0e53f8aec40033f46b44928004de3db938e145e1954fd7276ec34b56dff98",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n128-s1.npz",
+    "sha256": "fdddcfa609dd368d654ce6cf8dc2705288a710d8a49c30b1891cc27063813a48",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n128-s2.npz",
+    "sha256": "7018f464817650c02cfc86462a85b6a5be04bb9e6445a2cba7a9d624445c57f0",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n128-s3.npz",
+    "sha256": "6228ff1b38c519b018cb245b4f21465a56e15d8cfe93fa61c335a8bd40c3a898",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n128-s4.npz",
+    "sha256": "29dfb803086231143f5c6f2b50415f5df441cfa7cf728f05f06b0a0d3ca37cc7",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n128-s5.npz",
+    "sha256": "e7c0181a19f6ce6bf877107a3e71dfe5a9b778e71eed64c246168c96e31039fa",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n256-s0.npz",
+    "sha256": "1f3a2db3676c1b558d699cbcae82a7b8aabe31f8d1911f61254c2f68cb0bc4f7",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n256-s1.npz",
+    "sha256": "83958fdee0665341a97b40a097a093c2a59faad2ba16f1f86abbf680abd8b615",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n256-s2.npz",
+    "sha256": "cb1eef23881613f4e7755b5607d42b6b994ae9e0705694f4c34caa06e5f814dc",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n256-s3.npz",
+    "sha256": "e331ec6ecd21af259e09c775b4a4d1e99177dd107f9dcbdbf5a3afde9b3d3a0c",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n256-s4.npz",
+    "sha256": "6f67de4d2bd8afc385de4f5f470fca477d854594de822e223ca0a9aed4e5d976",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n256-s5.npz",
+    "sha256": "3c94ee5c6c9173cbb94ffd9c1a94633c19c75dbca768ac0617595f395e798797",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n512-s0.npz",
+    "sha256": "01069bacd72cf624dd1920d39cc7ac49ed97ed5483f572fc7c32023e7d1fe24b",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n512-s1.npz",
+    "sha256": "9a1871dab1e0fb04228b0c21855c67305ee23e96c6704f80428dfed98ea80f37",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n512-s2.npz",
+    "sha256": "e46037a8149edd97343d7f51605c1a3b93cab9549d2549f5a8d728572eac1104",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n512-s3.npz",
+    "sha256": "c5476c907a1697b411b68acac4d73b92397a119529ea7cc0f45fc3c97c30eb61",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n512-s4.npz",
+    "sha256": "fa00374b2b0d463999e1243423907fd3ae20e6cfeb3c18c14979b812b45cde44",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n512-s5.npz",
+    "sha256": "3f847bd16b507b9260b67c2a017949a0f0317fc5acb3a6b02f390a64eb4ecf77",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n64-s0.npz",
+    "sha256": "426e939b1eab5de5fef5726c26fda38094a3681cfc04ae9b147b67dd0b9e12ab",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n64-s1.npz",
+    "sha256": "799a184ea4af4a237c41a5b82285195eae774e37f2dd8cde9b7c3c6c38c8480f",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n64-s2.npz",
+    "sha256": "7393d65539dfa3311c641634e553f9269aa1c328baaab2bf61592cff547f47cf",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n64-s3.npz",
+    "sha256": "228e75896d0c0b29d1e765c94120ae6512371639b7e653b1baecb5938d82273b",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n64-s4.npz",
+    "sha256": "8ab988141fec870e8ebdd98f2bdee8642829c9b22119084af33c5e7352e518b7",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-higgs/raw/xgb-n64-s5.npz",
+    "sha256": "d9294326bc6e2d0025a88682f82d525d2fc22e3ccd40b8a27cb8820a6e566a9b",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n128-s0.npz",
+    "sha256": "af73d23f2b2ec82b623ee7842516f5b98af1d5770e4710e49c833526a5aba368",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n128-s1.npz",
+    "sha256": "d78d35defd0df28f4ff8d97bc3c80a88e7c9fd47ade53a2e479848de54064292",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n128-s2.npz",
+    "sha256": "dfc26408579b60c8e22de69d49fc70b0214305e033d19f5cf2f92e793509f81d",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n128-s3.npz",
+    "sha256": "5100fb11fdf38c10cd9034fdec5f5b2cffbb6867a0f77dc963c3440511c19733",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n128-s4.npz",
+    "sha256": "1240697add49ccc6276eb2684db4ce2cbeba2f3f17100183f028334720efecb7",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n128-s5.npz",
+    "sha256": "6177aae2e62b2e438bee84eef4e521fafd513eda6e33ba2fdfea06ab724722d1",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n256-s0.npz",
+    "sha256": "3d411c9a6a21c22d4779e29f3a9815017018d8ee6f5b0e8cf3a34a8deaedc309",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n256-s1.npz",
+    "sha256": "654e6c0415565518fb585226e2f7d32d26374ebd2fef906564994b9fabdab22e",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n256-s2.npz",
+    "sha256": "13ce81b8efe07b434f141ffe22adae7b87c61e9552dc352982b69580479190a9",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n256-s3.npz",
+    "sha256": "88fe365dc799e0ce3524d6f9b14f8a62d0d61e26044f97dd7a0cf4432fbd4f77",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n256-s4.npz",
+    "sha256": "6b8c1bd3b413c886198557be96f2ab31d6db546141ea3da30069e2a4184b858b",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n256-s5.npz",
+    "sha256": "3aa3eba4dc009010e08a1dc405f8dad921c9a4840e03f6d47c39eb0d2503e592",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n512-s0.npz",
+    "sha256": "1fb70807770ea72e5b3357de3579ff4a112deb303765f00c7c5989f065bf9f6c",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n512-s1.npz",
+    "sha256": "373e9b41f60c8ad28f25a10daa23ce04e006f621b0b672d44bdc2a0bf6f090ad",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n512-s2.npz",
+    "sha256": "d440ac3826d6ce0fde47fb9e5c938ce03eb20e9fa907f426989be3acd63b23e7",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n512-s3.npz",
+    "sha256": "ac29c6146f54586076bb6e3abad91999e299ee852cbe805a4fe8f64352bb1593",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n512-s4.npz",
+    "sha256": "890e6b97409558206809dff7fb54b8ca581ebdd553cbd350003965f65a0908a4",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n512-s5.npz",
+    "sha256": "ff92844063e5881a24e65bd27dfdc7fbcc68cc105b21b17acdfaed8cbbd0d36c",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n64-s0.npz",
+    "sha256": "1e2beb3048405d3202b027bbd8f6a1c96c95f8c3b5e4dbab5ea28a2fe314271a",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n64-s1.npz",
+    "sha256": "ca7c7c3da4e117386cd7489e2cb9dc871d95287fe9f862477eae9dc32c512a38",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n64-s2.npz",
+    "sha256": "1a7978ed755ffde9336420342e209cf07abe4fac4033e1fe0994b692510e6344",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n64-s3.npz",
+    "sha256": "9958f1de10d5f99b31eb0ba9eddf1c6f1c39b7a913995333a9b656229ffcee81",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n64-s4.npz",
+    "sha256": "8cc190d45a31af37ff0fdb5fa9865adc5007f55cc8ed48f9c2dca7d28b63c128",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/mlp-n64-s5.npz",
+    "sha256": "6739a578204ff2f85a92abcdf0b2f62e13611c71137151c8cbdd652c2cd44ab2",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float64"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float64"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n128-s0.npz",
+    "sha256": "1bbe9a4da6b55a37cea8fbf43ce1872f15c14a6047a1df30d1e336ba01d43aee",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n128-s1.npz",
+    "sha256": "96a7dcb44461bf681e14d5302c11ca3c10a71342f3fa0464e9795d6aa2e1d3b6",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n128-s2.npz",
+    "sha256": "0dffabfc6bba0d91ae88ac8519e9dccf681ad273211fbfbb1a41a6c8fb358403",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n128-s3.npz",
+    "sha256": "c640b0125cf2f75bdd73285b54980d2b4c3f0347a9d9dd95df15e18b919d1130",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n128-s4.npz",
+    "sha256": "7ff81da601a9c235f86d136b01967872abf7fca944c5ee4e948d900a22760dc6",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n128-s5.npz",
+    "sha256": "eb53489e356ff1554fee73ece4ae0e2681cb24210e428f0c4e4075603c012945",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          128,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          128,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n256-s0.npz",
+    "sha256": "7351ef74a21cccbb25cf93e42635b5b999380bc82c179e438b12f30901b238a1",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n256-s1.npz",
+    "sha256": "01537e7d2cc197e1ef34d48fe7eff5bc5d158fbd50cc9b9921bcb185cffb18fc",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n256-s2.npz",
+    "sha256": "f31d42a7936aef161d60b7eca9748dbbe3fb3f2fc5ae527e38585b39a5c7fb9d",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n256-s3.npz",
+    "sha256": "236bbe975b852837487a0973368f798eb684b9c93798b5e7700479734a1d7194",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n256-s4.npz",
+    "sha256": "0c28ab8e6b749275642e99527a589e80144a4c70814e67779b708eab31e75812",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n256-s5.npz",
+    "sha256": "f8fa2f5b9f59f46bb7c3264cf96a28630e3ece6acf23424f3024a45690707e67",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          256
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          256,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          256,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n512-s0.npz",
+    "sha256": "f4ab778f923b76dc55c72b7fcbb262ecd4bb3fe60241109556718282ef5dc7dd",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n512-s1.npz",
+    "sha256": "2c0df75d2a12bc042008b65f24306c979b96b2f8afc89e453f9709c7109ebcb5",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n512-s2.npz",
+    "sha256": "faea699b800f28d732513fe9a9fc0bd81b8d6698598e74f17c6cc2dde62cc003",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n512-s3.npz",
+    "sha256": "c957f04774513d7875b103965e38c13e8d6fd4d5be66c8c6c28159fa89414ee3",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n512-s4.npz",
+    "sha256": "66aad9c773d6b4c281ec78ee1faf23b9ca1bc238ebda0708e978b84c3947864d",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n512-s5.npz",
+    "sha256": "5731c002722899996df12ad0d6ac73acd716be2815dd094dc37c1da9518fcce2",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          512
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          512,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          512,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n64-s0.npz",
+    "sha256": "aaa09a6629f4a71cc097b2c6fd757c9a9b5e695eaeb5da055cf8583641a111a3",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n64-s1.npz",
+    "sha256": "4de58b89ccdf6397d9f4dcf9c0beac34c3587bedefd065616c2f8b6041e346e7",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n64-s2.npz",
+    "sha256": "2acacff095a9bcb0fef91e3543c0cae172a99cef35851f50d7c31f3dd87f9461",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n64-s3.npz",
+    "sha256": "13627d77d8cbb4b1d6f77bcca5eab573cfe930e1d44bf8bfd8c515e937844c58",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n64-s4.npz",
+    "sha256": "f3fdb975bf7195e98104f2004a1550547874d9992e694390f7bb65ff8b5f98c8",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  },
+  {
+    "path": "runs/2026-09-21T0213_kn-classical-magic/raw/xgb-n64-s5.npz",
+    "sha256": "ae517691d192dc7b6c4b60c43b132f4d356e2620e90b8d4b74a347a60996a689",
+    "kind": "classical_deletion",
+    "fields": {
+      "support_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "candidate_query_indices": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      },
+      "selected_pool_positions": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_indices": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "query_labels": {
+        "shape": [
+          50
+        ],
+        "dtype": "int64"
+      },
+      "sampled_deletion_indices": {
+        "shape": [
+          32
+        ],
+        "dtype": "int64"
+      },
+      "deletion_indices": {
+        "shape": [
+          64
+        ],
+        "dtype": "int64"
+      },
+      "base_probabilities": {
+        "shape": [
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "base_margins": {
+        "shape": [
+          50
+        ],
+        "dtype": "float32"
+      },
+      "deletion_probabilities": {
+        "shape": [
+          64,
+          50,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "deletion_margins": {
+        "shape": [
+          64,
+          50
+        ],
+        "dtype": "float64"
+      },
+      "base_candidate_probabilities": {
+        "shape": [
+          240,
+          2
+        ],
+        "dtype": "float32"
+      },
+      "candidate_labels": {
+        "shape": [
+          240
+        ],
+        "dtype": "int64"
+      }
+    }
+  }
+]

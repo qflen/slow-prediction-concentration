@@ -1,0 +1,23 @@
+{
+ "source": "scripts/exp/strip_pol_inf.json",
+ "seeds": 6,
+ "cells": 24,
+ "alpha_margin": [
+  0.23774523180464868,
+  0.052191602912350005
+ ],
+ "alpha_prob": [
+  0.9024552958472832,
+  0.14496934856842922
+ ],
+ "gamma_mean": 0.6390363377582896,
+ "delta_mean": 0.6647100640426346,
+ "r_mean": 0.025673726284344972,
+ "r_se": 0.017239843493714043,
+ "share": 0.9613760529994049,
+ "identity": true,
+ "S4": {
+  "text": "link identity does NOT close pol's gap (|mean r| >= 2 SE)",
+  "outcome": "MISS"
+ }
+}

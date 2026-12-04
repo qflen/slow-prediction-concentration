@@ -1,0 +1,65 @@
+date,registration,units,hit,miss,unevaluable_or_scoped,missed_or_unevaluable_units
+2026-07-31,K3,3,1,2,0,"pred.\ 1 (bank's band); pred.\ 2 (the $\alpha(\Qmax)$ band, three datasets)"
+2026-08-01,replication,2,1,1,0,pred.\ 2 (Mitra above $-0.5$)
+2026-08-01,readout,1,0,1,0,the vote signatures present (all absent)
+2026-08-02,K3d,3,0,3,0,pred.\ 1 (the window band); pred.\ 2 (the paired $t \ge 3$); pred.\ 4 (TabICLv2's control on magic)
+2026-08-02,K4,3,1,2,0,the primary (the slope); secondary 1 (the trunk band)
+2026-08-02,K5,2,0,2,0,pred.\ 1 (monotone in depth); pred.\ 2 (the 12-block band)
+2026-08-02,K6,1,1,0,0,
+2026-08-02,K6b,3,2,1,0,arm 3 (the band on magic)
+2026-08-03,K7,4,3,1,0,logistic regression near $-1$
+2026-08-03,K8,3,1,2,0,the primary (near $1$); pred.\ 2 (the full-shuffle band)
+2026-08-03,K10,3,2,1,0,pred.\ 2 (TabICLv2's variance slope)
+2026-08-03,K11,7,4,3,0,pred.\ 1 (TabICLv2's band); 5a (logreg above $1.0$); 5c (the MLP below $0.35$)
+2026-08-04,K10b,2,2,0,0,
+2026-08-04,K10c,4,4,0,0,
+2026-08-04,K12,4,3,1,0,the C1 closure (the order std)
+2026-08-04,prior match (pilot),3,0,3,0,P1 (the ancestor prior); P2 (TabICLv2's band); P5 (a validation draw)
+2026-08-04,controls,9,6,3,0,D2 (the interval conjunction); B1 ($5$-NN's band); B2 (the forest above XGBoost)
+2026-08-04,K13,5,4,1,0,P1 (the magic probability-scale full-window cut)
+2026-08-05,T6-0,2,1,1,0,P-b1
+2026-08-05,T9,11,7,4,0,P2 (both datasets); P3 (higgs); P5a (higgs); P5a (magic)
+2026-08-05,strip pilot,2,2,0,0,
+2026-08-05,strip,3,3,0,0,
+2026-08-05,G8,3,3,0,0,
+2026-08-09,asks 1 to 4,29,23,6,0,"P1.3a, P1.3b, P1.4, P2.2, P2.4, A3"
+2026-08-09,N6,7,0,4,3*,"N6.1 on TabPFN, TabICLv2 and TabFM; N6.4; unev.\ N6.1 on Mitra, N6.2; scoped N6.3"
+2026-08-11,E,8,5,2,1,"E2, E4 (v2.5-magic); unev.\ E8 (Mitra-higgs, gated)"
+2026-08-11,W,5,2,3,0,"W1, W2, W4"
+2026-08-11,M,5,4,1,0,M1 (non-modal)
+2026-08-11,S,4,3,1,0,S4 (pol's link identity)
+2026-08-11,v3defp,4,4,0,0,
+2026-08-11,D,4,2,2,0,"D1, D3"
+2026-08-18,O,9,8,1,0,O5 (v1-magic at the bar)
+2026-08-18,T,5,5,0,0,
+2026-08-18,N,6,5,1,0,N5 (the point below $1/2$)
+2026-08-18,F,4,4,0,0,
+2026-08-18,closures,12,10,2,0,"B1, B2 (the defingerprinted magic extension)"
+2026-08-22,"CA, DS",12,6,5,1,"CA2, CA3a, CA4 (by $0.0003$), CA8; DS2 ($d = 28$); unev.\ CA7 (the forest)"
+2026-08-22,DH,15,11,1,3,"DH5a; unev.\ DH2, DH7b, the conditional $65{,}536$ cell"
+2026-08-22,"SA, VE",12,7,4,1,"SA2, SA3, SA4, SA5; unev.\ VE6 (the stack's floor unit)"
+2026-08-22,RMS,5,4,1,0,R4 (the backwards cap)
+2026-08-22,SB,6,3,3,0,"SB2, SB3, SB6"
+2026-08-23,RS,5,1,4,0,"RS1a, RS1b, RS2, RS3"
+2026-08-23,MA,1,1,0,0,
+2026-08-23,ES,2,2,0,0,
+2026-09-04,A4(a),4,1,3,0,"A1, A3, A4"
+2026-09-04,A4(b),4,4,0,0,
+2026-09-04,A4(c),4,3,1,0,C1 ($0.22$ at $2.0$ SE)
+2026-09-05,RH1,4,4,0,0,
+2026-09-05,RH2,9,8,1,0,T3 (reproduction at $10^{-3}$)
+2026-09-05,RH3,13,11,2,0,E2 (non-modal); E10a
+2026-09-05,RH4,16,11,5,0,"F2a (non-modal); F4a; F6a, F6b, F7 (the capped attempt)"
+2026-09-05,RH5,4,4,0,0,
+2026-09-05,RH7,20,13,7,0,"G1 (non-modal); G11, G12, G13, G14, G15, G15b (reproductions at $10^{-6}$)"
+2026-09-05,RH8,6,5,1,0,T1
+2026-09-05,RH9,5,4,1,0,U3
+2026-09-05,RH10,6,2,3,1,"K1b, K2b, K2c; unev.\ K2a"
+2026-09-05,RH11,6,6,0,0,
+2026-09-05,RH4b (cond.),3,2,1,0,F6a-L
+2026-09-05,AP1,47,46,1,0,V9b
+2026-09-05,AP2,16,14,2,0,"A5, A9"
+2026-09-05,AP4,12,6,0,6,"unev.\ L1a, L1b, L1c, L2a, L2b, L2c (the $8192$-row cap)"
+2026-09-05,AP5 (cond.),3,2,1,0,R1
+2026-09-07,AP6,12,11,1,0,X4
+2026-09-10,TW,6,5,1,0,P2

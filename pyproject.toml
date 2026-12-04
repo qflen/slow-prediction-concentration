@@ -1,0 +1,79 @@
+[project]
+name = "tabular-influence-audit"
+version = "1.0.0"
+description = "Measurement code for Slow Concentration in Shipped Tabular Foundation Models."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "Apache-2.0" }
+keywords = [
+    "tabular",
+    "in-context-learning",
+    "tabicl",
+    "tabpfn",
+]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.4",
+    "tabicl",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "openml",
+    "hydra-core",
+    "omegaconf",
+    "matplotlib",
+    "tqdm",
+    "rich",
+]
+
+[project.optional-dependencies]
+analysis = ["numpy==2.4.4", "scipy==1.17.1", "matplotlib==3.10.9"]
+dev = [
+    "pytest>=8",
+    "pytest-cov",
+    "ruff",
+]
+baselines = [
+    "catboost",
+    "xgboost",
+]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ticp"]
+force-include = { "ticp/py.typed" = "ticp/py.typed" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP", "ANN001", "ANN201", "ANN202"]
+ignore = ["E501"]
+
+# Type annotations are required on the public package API.
+[tool.ruff.lint.flake8-annotations]
+allow-star-arg-any = true
+suppress-dummy-args = true
+
+# Tests can stay loosely typed; the ANN rules guard the public API in ticp/.
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["ANN001", "ANN201", "ANN202"]
+"scripts/**" = ["ANN001", "ANN201", "ANN202"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+markers = [
+    "slow: tests that hit the network, download checkpoints, or otherwise take more than a second",
+]

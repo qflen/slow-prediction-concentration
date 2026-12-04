@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-09-21T03:14:22.756138+00:00",
+  "change": "Validation-only completion: explicit CUDA precision/runtime gates; 192-requested vs96-primary completion; fixed GPU-shard cohort checks; actual per-call device/estimator ledger validation; matching synthetic fixtures. Statistical endpoints, exponent formulas, tests, Holm family and inference plan unchanged.",
+  "outcome_access": "No actual efficacy outcomes or prediction arrays inspected before this receipt; grid completion status known.",
+  "prior_receipt_sha256": "de6ae5d7db9188f477f2436c03203abc9925b4332c64e0b638443defb5e80b8a",
+  "old_hashes": {
+    "analyze_common_query.py": "84431b5570091bab713eea008132b9569a288ed3a77949313c644167ea99f906",
+    "test_common_analysis.py": "91034f043ba55682f14a5db31b7ea20ed0f74c1bce02f5983c9b3e81b0c4ae30"
+  },
+  "new_hashes": {
+    "analyze_common_query.py": "adf92a2b7b97cc0522325854443bf71e13e5ac3d82bdd0beaa4c007d7c208f79",
+    "test_common_analysis.py": "75ba61472f8b55b71c61061cf951a41eac44e1bbc23fb898bdbc2b7b7196c614"
+  },
+  "tests_log_sha256": "d371e05269de4f054df8afc0e59c446f84d1b7cc57728b8d743a0cd48e821004",
+  "tests": "8 synthetic unittest methods pass"
+}

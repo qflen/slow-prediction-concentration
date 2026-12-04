@@ -1,0 +1,14 @@
+2026-09-21T02:31:06.586405+00:00 higgs n=64 seed=0 arm=0: 8/32 deletions
+2026-09-21T02:31:11.282628+00:00 higgs n=64 seed=0 arm=0: 16/32 deletions
+2026-09-21T02:31:16.053822+00:00 higgs n=64 seed=0 arm=0: 24/32 deletions
+2026-09-21T02:31:23.203042+00:00 higgs n=64 seed=0 arm=0: 32/32 deletions
+2026-09-21T02:31:23.210781+00:00 COMPLETE higgs n=64 seed=0 arm=0 seconds=23.47
+2026-09-21T02:31:36.043446+00:00 higgs n=64 seed=0 arm=A: 8/32 deletions
+2026-09-21T02:31:43.167623+00:00 higgs n=64 seed=0 arm=A: 16/32 deletions
+2026-09-21T02:31:48.476508+00:00 higgs n=64 seed=0 arm=A: 24/32 deletions
+2026-09-21T02:31:54.012760+00:00 higgs n=64 seed=0 arm=A: 32/32 deletions
+2026-09-21T02:31:54.018882+00:00 COMPLETE higgs n=64 seed=0 arm=A seconds=30.80
+2026-09-21T02:31:59.724279+00:00 higgs n=64 seed=0 arm=D: 8/32 deletions
+2026-09-21T02:32:03.919591+00:00 higgs n=64 seed=0 arm=D: 16/32 deletions
+2026-09-21T02:32:08.390745+00:00 higgs n=64 seed=0 arm=D: 24/32 deletions
+2026-09-21T02:32:13.448868+00:00 FAILED higgs n=64 seed=0 arm=D: KeyboardInterrupt: 

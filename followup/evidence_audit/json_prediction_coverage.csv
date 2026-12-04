@@ -1,0 +1,422 @@
+path,cells,probability_matrix_cells,influence_summary_cells,raw_file_reference_cells,probability_shapes
+runs/2026-08-01T0952_k0-order-tabicl/metrics.json,1,0,0,0,[]
+runs/2026-08-01T1006_influence-adult/metrics.json,18,0,0,0,[]
+runs/2026-08-01T1025_influence-bank/metrics.json,18,0,0,0,[]
+runs/2026-08-01T1031_influence-credit-g/metrics.json,12,0,0,0,[]
+runs/2026-08-01T1044_influence-adult-shuf/metrics.json,18,0,0,0,[]
+runs/2026-08-01T1201_k3-tabicl-higgs-k128/metrics.json,15,0,0,0,[]
+runs/2026-08-01T1210_k3-tabicl-higgs-shuf-k128/metrics.json,15,0,0,0,[]
+runs/2026-08-01T1657_k3b-tabicl/metrics.json,24,0,0,0,[]
+runs/2026-08-01T1701_k3b-tabicl-shuf/metrics.json,24,0,0,0,[]
+runs/2026-08-01T1810_repl-magic-tabicl/metrics.json,24,0,0,0,[]
+runs/2026-08-01T1816_repl-magic-tabicl-shuf/metrics.json,24,0,0,0,[]
+runs/2026-08-01T1823_repl-spambase-tabicl/metrics.json,24,0,0,0,[]
+runs/2026-08-01T1831_repl-spambase-tabicl-shuf/metrics.json,24,0,0,0,[]
+runs/2026-08-01T1845_mitra-noisefloor-diag/metrics.json,1,0,0,0,[]
+runs/2026-08-01T1911_mitra-noisefloor-diag/metrics.json,1,0,0,0,[]
+runs/2026-08-01T1913_k0-order-mitra/metrics.json,1,0,0,0,[]
+runs/2026-08-01T1956_k3c-mitra-trained/metrics.json,24,0,0,0,[]
+runs/2026-08-01T2115_k3c-mitra-shuf/metrics.json,24,0,0,0,[]
+runs/2026-08-01T2119_mitra-readout-verify/metrics.json,1,0,0,0,[]
+runs/2026-08-01T2144_repl-magic-mitra/metrics.json,24,0,0,0,[]
+runs/2026-08-01T2321_repl-spambase-mitra/metrics.json,24,0,0,0,[]
+runs/2026-08-01T2344_repl-magic-mitra-shuf/metrics.json,24,0,0,0,[]
+runs/2026-08-02T0115_repl-spambase-mitra-shuf/metrics.json,24,0,0,0,[]
+runs/2026-08-02T1152_ssmax-control/metrics.json,1,0,0,0,[]
+runs/2026-08-02T1155_k3d-higgs-tabicl/metrics.json,12,0,0,0,[]
+runs/2026-08-02T1200_k3d-higgs-tabicl-shuf/metrics.json,12,0,0,0,[]
+runs/2026-08-02T1210_k3d-magic-tabicl/metrics.json,12,0,0,0,[]
+runs/2026-08-02T1213_k3d-magic-tabicl-shuf/metrics.json,12,0,0,0,[]
+runs/2026-08-02T1216_transfer-depth-tabicl/metrics.json,1,0,0,0,[]
+runs/2026-08-02T1222_transfer-depth-tabfm/metrics.json,1,0,0,0,[]
+runs/2026-08-02T1233_transfer-depth-mitra/metrics.json,1,0,0,0,[]
+runs/2026-08-02T1324_k4-higgs-tabfm/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1417_k4-higgs-tabfm-shuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1459_k4-magic-tabfm/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1547_k4-magic-tabfm-shuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1631_k5-depth12-shuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1703_k5-depth6-shuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1812_k5-depth24-shuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1907_k5-depth18-shuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T1942_k5-depth3-shuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T2046_k6-higgs-fullshuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T2146_k6b-higgs-colshuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T2240_k6b-magic-fullshuf/metrics.json,36,0,0,0,[]
+runs/2026-08-02T2246_k3d-higgs-mitra/metrics.json,12,0,0,0,[]
+runs/2026-08-03T0131_k6b-magic-colshuf/metrics.json,36,0,0,0,[]
+runs/2026-08-03T0144_k7-higgs-tabfm/metrics.json,24,0,24,0,[]
+runs/2026-08-03T0158_k7-higgs-tabfm-fullshuf/metrics.json,24,0,24,0,[]
+runs/2026-08-03T0234_k7-higgs-mitra/metrics.json,24,0,24,0,[]
+runs/2026-08-03T0338_k7-higgs-mitra-shuf/metrics.json,24,0,24,0,[]
+runs/2026-08-03T0932_k7-higgs-tabicl/metrics.json,24,0,24,0,[]
+runs/2026-08-03T1015_attention-vs-n/metrics.json,5,0,0,0,[]
+runs/2026-08-03T1030_k7-refit-reference/metrics.json,72,0,72,0,[]
+runs/2026-08-03T1048_k7-higgs-tabicl-shuf/metrics.json,24,0,24,0,[]
+runs/2026-08-03T1059_k8-higgs-tabpfn25/metrics.json,24,0,24,0,[]
+runs/2026-08-03T1124_k8-higgs-tabpfn25-shuf/metrics.json,24,0,24,0,[]
+runs/2026-08-03T1209_control-validity-tabfm/metrics.json,6,0,0,0,[]
+runs/2026-08-03T1210_control-validity-tabicl/metrics.json,6,0,0,0,[]
+runs/2026-08-03T1212_control-validity-mitra/metrics.json,6,0,0,0,[]
+runs/2026-08-03T1353_k10-tabicl/metrics.json,5,0,0,0,[]
+runs/2026-08-03T1354_k10-tabicl-shuf/metrics.json,5,0,0,0,[]
+runs/2026-08-03T1408_k9-mitra-shuf-ext/metrics.json,12,0,12,0,[]
+runs/2026-08-03T1421_control-validity-tabpfn/metrics.json,6,0,0,0,[]
+runs/2026-08-03T1428_k11-magic-tabicl/metrics.json,24,0,24,0,[]
+runs/2026-08-03T1442_k11-magic-tabfm/metrics.json,24,0,24,0,[]
+runs/2026-08-03T1444_k10-mitra/metrics.json,5,0,0,0,[]
+runs/2026-08-03T1445_k11-magic-tabpfn25/metrics.json,24,0,24,0,[]
+runs/2026-08-03T1456_k10-mitra-shuf/metrics.json,5,0,0,0,[]
+runs/2026-08-03T1459_k11-magic-refit/metrics.json,72,0,72,0,[]
+runs/2026-08-03T1523_k11-magic-mitra/metrics.json,24,0,24,0,[]
+runs/2026-08-04T0605_k0-order-tabfm/metrics.json,1,0,0,0,[]
+runs/2026-08-04T0635_k0-order-tabpfn/metrics.json,1,0,0,0,[]
+runs/2026-08-04T0644_k12-magic-tabpfn3-B/metrics.json,24,0,24,0,[]
+runs/2026-08-04T0650_k8-tabpfn25-B/metrics.json,24,0,24,0,[]
+runs/2026-08-04T0656_k11-magic-tabpfn25-B/metrics.json,24,0,24,0,[]
+runs/2026-08-04T1016_k10c-v25-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-04T1017_k10c-v25-magic/metrics.json,5,0,0,0,[]
+runs/2026-08-04T1018_k10c-v3-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-04T1101_r3-tabicl-trained/metrics.json,5,0,0,0,[]
+runs/2026-08-04T1102_r3-tabicl-shuf/metrics.json,5,0,0,0,[]
+runs/2026-08-04T1113_r4-tabpfn-fixedq-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-04T1116_r3-mitra-trained/metrics.json,5,0,0,0,[]
+runs/2026-08-04T1128_r3-mitra-shuf/metrics.json,5,0,0,0,[]
+runs/2026-08-04T1139_r2-tabpfn-default-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-04T1141_r1-accuracy-all/metrics.json,540,0,0,0,[]
+runs/2026-08-04T1144_r1b-refit-knn-rf/metrics.json,96,0,96,0,[]
+runs/2026-08-04T1227_r4-mitra-fixedq-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-04T1329_k13-tabpfn-higgs/metrics.json,36,0,36,0,[]
+runs/2026-08-04T1344_k13-tabpfn-magic/metrics.json,36,0,36,0,[]
+runs/2026-08-04T1356_k13-tabicl-higgs/metrics.json,36,0,36,0,[]
+runs/2026-08-04T1407_k13-tabicl-magic/metrics.json,36,0,36,0,[]
+runs/2026-08-04T1433_k13-refit-higgs/metrics.json,108,0,108,0,[]
+runs/2026-08-04T1438_k13-refit-magic/metrics.json,108,0,108,0,[]
+runs/2026-08-04T1439_k13-mitra-higgs-merged/metrics.json,24,0,24,0,[]
+runs/2026-08-04T1509_k13-mitra-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0406_spectral-audit-mitra/metrics.json,1,0,0,0,[]
+runs/2026-08-05T0429_t9l-arm0-inf-higgs/metrics.json,36,0,36,0,[]
+runs/2026-08-05T0432_t9l-arm0-var-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0433_t9l-arm0-probe-higgs/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0452_t6-0-diagnostics/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0452_t9l-arm0-inf-magic/metrics.json,36,0,36,0,[]
+runs/2026-08-05T0453_t9l-arm0-probe-magic/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0453_t9l-arm0-var-magic/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0523_t9l-armA-inf-higgs/metrics.json,36,0,36,0,[]
+runs/2026-08-05T0525_t9l-armA-probe-higgs/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0525_t9l-armA-var-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0537_t9l-armA-inf-magic/metrics.json,36,0,36,0,[]
+runs/2026-08-05T0538_t9l-armA-probe-magic/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0538_t9l-armA-var-magic/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0544_t9l-armB-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0546_t9l-armB-probe-higgs/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0546_t9l-armB-var-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0550_t9l-armB-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0551_t9l-armB-probe-magic/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0551_t9l-armB-var-magic/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0557_t9l-armC-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0559_t9l-armC-probe-higgs/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0559_t9l-armC-var-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0603_t9l-armC-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0604_t9l-armC-probe-magic/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0604_t9l-armC-var-magic/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0612_t9l-armD-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0614_t9l-armD-probe-higgs/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0614_t9l-armD-var-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0618_t9l-armD-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0619_t9l-armD-var-magic/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0620_t9l-armD-probe-magic/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0621_g8-full-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0622_g8-trunk-cpu-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0623_g8-labelflip-full/metrics.json,6,0,0,0,[]
+runs/2026-08-05T0623_g8-trained-cpu-higgs/metrics.json,5,0,0,0,[]
+runs/2026-08-05T0623_pilot-electricity-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0626_t9-p2-diagnosis/metrics.json,1,0,0,0,[]
+runs/2026-08-05T0627_pilot-electricity-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0629_strip-jm1-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0634_strip-jm1-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0634_strip-phoneme-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0637_strip-numerai-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0637_strip-phoneme-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0642_strip-numerai-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0643_strip-churn-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0648_strip-churn-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0648_strip-wilt-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0651_strip-credit_gmsc-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0651_strip-wilt-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0655_strip-covertype_b-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0655_strip-credit_gmsc-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0659_strip-covertype_b-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0700_strip-pol-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0706_strip-pol-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0707_strip-house_16h-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0712_strip-house_16h-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0712_strip-miniboone-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0723_strip-miniboone-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-05T0724_strip-eye_movements-probe/metrics.json,2,0,0,0,[]
+runs/2026-08-05T0729_strip-eye_movements-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-08T1738_spectral-audit-tabicl/metrics.json,1,0,0,0,[]
+runs/2026-08-08T1814_k0-order-tabpfn-floors/metrics.json,5,0,0,0,[]
+runs/2026-08-09T1025_ask1-v1-inf-higgs/metrics.json,30,0,30,0,[]
+runs/2026-08-09T1027_ask1-v1-inf-magic/metrics.json,30,0,30,0,[]
+runs/2026-08-09T1030_ask1-v1-inf-synthetic/metrics.json,30,0,30,0,[]
+runs/2026-08-09T1031_ask1-v1-var-higgs/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-09T1031_ask1-v1-var-magic/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-09T1036_ask1-v1-var-synthetic/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 500, ""queries"": 100}, {""n"": 128, ""rows"": 500, ""queries"": 100}, {""n"": 256, ""rows"": 500, ""queries"": 100}, {""n"": 512, ""rows"": 500, ""queries"": 100}, {""n"": 1024, ""rows"": 500, ""queries"": 100}]"
+runs/2026-08-09T1744_ask2-exact-v25-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-09T1826_ask2-exact-v25-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-10T0155_ask2-exact-v25A-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-10T0240_ask2-exact-tabicl-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-10T0311_ask2-exact-tabicl-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-10T0320_ask3-mitra-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-10T0322_ask4-v25-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-10T0323_ask4-v25-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-10T0324_ask4-v3-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-10T0344_ask4-mitra-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-10T0345_ask4-tabicl-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-10T0346_ask4-g8full-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-10T0358_amd1-v1-var-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-10T0406_amd1-v1-var-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-10T0439_amd1-v1-var-synthetic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 200, ""queries"": 100}, {""n"": 128, ""rows"": 200, ""queries"": 100}, {""n"": 256, ""rows"": 200, ""queries"": 100}, {""n"": 512, ""rows"": 200, ""queries"": 100}, {""n"": 1024, ""rows"": 200, ""queries"": 100}, {""n"": 2048, ""rows"": 200, ""queries"": 100}, {""n"": 4096, ""rows"": 200, ""queries"": 100}, {""n"": 8192, ""rows"": 200, ""queries"": 100}]"
+runs/2026-08-10T0452_n6-tabpfn-higgs/metrics.json,12,0,0,0,[]
+runs/2026-08-10T0510_n6-tabicl-higgs/metrics.json,12,0,0,0,[]
+runs/2026-08-10T0823_n6-mitra-higgs/metrics.json,9,0,0,0,[]
+runs/2026-08-10T1659_n6-tabfm-higgs/metrics.json,12,0,0,0,[]
+runs/2026-08-11T0615_v3defp-armA-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-11T1114_ext1-v25-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-11T1125_ext1-v25-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-11T1129_ext1-tabicl-higgs/metrics.json,7,7,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-11T1347_ext1-mitra-higgs/metrics.json,6,6,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-11T1351_wit1-a250-flip/metrics.json,6,0,0,0,[]
+runs/2026-08-11T1422_wit1-a250-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-11T1425_wit1-a500-flip/metrics.json,6,0,0,0,[]
+runs/2026-08-11T1503_wit1-a500-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-11T1506_wit1-a750-flip/metrics.json,6,0,0,0,[]
+runs/2026-08-11T1547_wit1-a750-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-11T1551_wit1-a125-flip/metrics.json,6,0,0,0,[]
+runs/2026-08-11T1619_wit1-a125-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-11T2046_mex1-mitra-magic/metrics.json,18,0,18,0,[]
+runs/2026-08-11T2127_sc1-mitra-shuf-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-11T2128_sc1-tabicl-shuf-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-15T1534_dstrip-electricity-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1539_dstrip-jm1-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1542_dstrip-phoneme-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1547_dstrip-churn-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1549_dstrip-wilt-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1552_dstrip-credit_gmsc-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1555_dstrip-covertype_b-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1601_dstrip-pol-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1605_dstrip-eye_movements-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1609_dstrip-house_16h-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1619_dstrip-miniboone-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-15T1627_dstrip-numerai-inf/metrics.json,24,0,24,0,[]
+runs/2026-08-18T0107_ovl-v25-magic/metrics.json,4,4,0,0,"[{""n"": 512, ""rows"": 4, ""queries"": 29}, {""n"": 1024, ""rows"": 7, ""queries"": 14}, {""n"": 2048, ""rows"": 14, ""queries"": 7}, {""n"": 4096, ""rows"": 32, ""queries"": 3}]"
+runs/2026-08-18T0110_ovl-v1-magic/metrics.json,4,4,0,0,"[{""n"": 512, ""rows"": 4, ""queries"": 29}, {""n"": 1024, ""rows"": 7, ""queries"": 14}, {""n"": 2048, ""rows"": 14, ""queries"": 7}, {""n"": 4096, ""rows"": 32, ""queries"": 3}]"
+runs/2026-08-18T0121_ovl-v25-higgs/metrics.json,3,3,0,0,"[{""n"": 2048, ""rows"": 6, ""queries"": 19}, {""n"": 4096, ""rows"": 11, ""queries"": 9}, {""n"": 8192, ""rows"": 12, ""queries"": 4}]"
+runs/2026-08-18T0127_ovl-v1-higgs/metrics.json,3,3,0,0,"[{""n"": 2048, ""rows"": 6, ""queries"": 19}, {""n"": 4096, ""rows"": 11, ""queries"": 9}, {""n"": 8192, ""rows"": 12, ""queries"": 4}]"
+runs/2026-08-18T0133_tfs-tabfm-higgs/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-18T0136_tfs-tabfm-magic/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-18T0155_ens-tabpfn-default-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-18T0156_dacc-churn-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-churn-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-electricity-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-electricity-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-jm1-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-jm1-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-phoneme-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-phoneme-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0156_dacc-wilt-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-covertype_b-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-covertype_b-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-credit_gmsc-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-credit_gmsc-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-eye_movements-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-eye_movements-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-house_16h-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-pol-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-pol-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0157_dacc-wilt-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0158_dacc-house_16h-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0158_dacc-miniboone-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0158_dacc-miniboone-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0158_dacc-numerai-0/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0158_dacc-numerai-A/metrics.json,24,0,0,0,[]
+runs/2026-08-18T0545_c7-tabicl-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-18T0550_c7-v25A-magic-var/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-18T0601_c7-v25A-higgs-var/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-18T0724_c7-exact-tabfm-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-18T0804_c7-mitra-higgs-4096/metrics.json,1,1,0,0,"[{""n"": 4096, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T0514_ca-knn-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0514_ca-knnsqrt-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0514_ca-logreg-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0514_ca-xgb-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0517_ca-rf-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0524_ca-knn-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0524_ca-knnsqrt-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0524_ca-logreg-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0524_ca-mlp-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0524_ca-xgb-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0527_ca-rf-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0532_ca-mlp-magic/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-22T0542_ds-v1-var-synthetic-d10/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 100}, {""n"": 128, ""rows"": 48, ""queries"": 100}, {""n"": 256, ""rows"": 48, ""queries"": 100}, {""n"": 512, ""rows"": 48, ""queries"": 100}, {""n"": 1024, ""rows"": 48, ""queries"": 100}, {""n"": 2048, ""rows"": 48, ""queries"": 100}, {""n"": 4096, ""rows"": 48, ""queries"": 100}, {""n"": 8192, ""rows"": 48, ""queries"": 100}]"
+runs/2026-08-22T0547_ds-v1-var-synthetic-d28/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 100}, {""n"": 128, ""rows"": 48, ""queries"": 100}, {""n"": 256, ""rows"": 48, ""queries"": 100}, {""n"": 512, ""rows"": 48, ""queries"": 100}, {""n"": 1024, ""rows"": 48, ""queries"": 100}, {""n"": 2048, ""rows"": 48, ""queries"": 100}, {""n"": 4096, ""rows"": 48, ""queries"": 100}, {""n"": 8192, ""rows"": 48, ""queries"": 100}]"
+runs/2026-08-22T1648_dh-logreg-higgs/metrics.json,11,11,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 48, ""queries"": 50}, {""n"": 32768, ""rows"": 48, ""queries"": 50}, {""n"": 65536, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1655_dh-tabicl-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1837_dh-v25-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-08-22T1838_sa-electricity/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1839_sa-jm1/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1840_sa-numerai/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1840_sa-phoneme/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1841_sa-churn/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1841_sa-wilt/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1842_sa-credit_gmsc/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1843_sa-covertype_b/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1843_sa-pol/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1844_sa-house_16h/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1844_sa-miniboone/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1845_sa-eye_movements/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1902_ve-v25ens-higgs/metrics.json,7,7,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1913_ve-v25ens-magic/metrics.json,7,7,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T1958_rms-tabicl-higgs/metrics.json,24,0,24,0,[]
+runs/2026-08-22T2030_rms-tabicl-magic/metrics.json,24,0,24,0,[]
+runs/2026-08-22T2129_dh-mitra-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2218_ve-mitravs-higgs/metrics.json,3,3,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2247_sb-electricity/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2249_sb-jm1/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2250_sb-phoneme/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2251_sb-numerai/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2252_sb-churn/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2253_sb-wilt/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2255_sb-credit_gmsc/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2256_sb-covertype_b/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2257_sb-pol/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2258_sb-house_16h/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2300_sb-miniboone/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-22T2301_sb-eye_movements/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0039_ve-mitravs-magic/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-churn/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-covertype_b/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-credit_gmsc/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-electricity/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-eye_movements/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-house_16h/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-jm1/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-miniboone/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-numerai/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-phoneme/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-pol/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-knnsqrt-wilt/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-churn/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-covertype_b/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-credit_gmsc/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-electricity/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-eye_movements/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-house_16h/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-jm1/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-miniboone/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-numerai/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-phoneme/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-pol/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-logreg-wilt/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-xgb-electricity/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0551_rs-xgb-jm1/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-churn/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-covertype_b/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-credit_gmsc/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-eye_movements/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-house_16h/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-miniboone/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-numerai/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-phoneme/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-pol/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0552_rs-xgb-wilt/metrics.json,4,4,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}]"
+runs/2026-08-23T0554_ma-c1e6-magic/metrics.json,7,7,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-23T0554_ma-cn-magic/metrics.json,7,7,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}]"
+runs/2026-08-23T0602_es-gate-higgs/metrics.json,1,0,1,0,[]
+runs/2026-08-23T0722_es-tabicl-higgs/metrics.json,18,0,18,0,[]
+runs/2026-09-01T1631_t9-p2-diagnosis-850/metrics.json,1,0,0,0,[]
+runs/2026-09-01T1638_t9l850-arm0-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-01T1641_t9l850-armA-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-04T1327_kn-refit-higgs/metrics.json,48,0,48,0,[]
+runs/2026-09-04T1328_dacc-higgs-0/metrics.json,24,0,0,0,[]
+runs/2026-09-04T1328_dacc-higgs-A/metrics.json,24,0,0,0,[]
+runs/2026-09-04T1328_dacc-magic-0/metrics.json,24,0,0,0,[]
+runs/2026-09-04T1328_dacc-magic-A/metrics.json,24,0,0,0,[]
+runs/2026-09-04T1328_kn-refit-magic/metrics.json,48,0,48,0,[]
+runs/2026-09-04T1408_a4c-exact-v25A-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0809_rh-v3-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-05T0819_rh-tabicl-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-05T0832_rh-tabfm-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-05T0835_rh-tabfm-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0837_rh-tabfm-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0837_rh-v3-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T0839_rh-v3-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0852_rh-v3A-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0855_rh-tabfm-exact-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0858_rh-logreg-c1e6-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}]"
+runs/2026-09-05T0859_rh-logreg-c1e6-dh-higgs/metrics.json,11,11,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 48, ""queries"": 50}, {""n"": 32768, ""rows"": 48, ""queries"": 50}, {""n"": 65536, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T0904_rh-v3-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0911_rh-refit-kn-higgs-rms/metrics.json,48,0,48,0,[]
+runs/2026-09-05T0912_rh-refit-kn-magic-rms/metrics.json,48,0,48,0,[]
+runs/2026-09-05T0919_rh-v3A-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0923_rh-mitra-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0927_rh-v25-exact-higgs-rms/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0931_rh-tabfm-exact-magic-rms/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0943_rh-mitra-exact-magic-rms/metrics.json,18,0,18,0,[]
+runs/2026-09-05T0955_rh-mitra-shuf-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T0958_rh-v25-exact-magic-rms/metrics.json,24,0,24,0,[]
+runs/2026-09-05T0959_rh-tabicl-fullshuf-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T1003_rh-tabicl-fullshuf-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-05T1029_rh-v25A-exact-higgs-rms/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1054_rh-v25-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1101_rh-v25-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1120_rh-v25A-exact-magic-rms/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1132_rh-v1-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-05T1138_rh-v3A-exact-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1203_rh-v3-exact-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1310_rh-mitra-exact-higgs/metrics.json,16,0,16,0,[]
+runs/2026-09-05T1356_rh-v3A-exact-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1409_rh-v3-exact-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T1626_rh-mitra-shuf-dh-higgs/metrics.json,8,8,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T2034_rh-mitra-exact-higgs-laptop/metrics.json,18,0,18,0,[]
+runs/2026-09-05T2315_ap-acc-dh-v3/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-05T2317_ap-acc-dh-v25/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-05T2320_ap-tabicl-fullshuf-inf-higgs/metrics.json,24,0,24,0,[]
+runs/2026-09-05T2325_ap-tabicl-fullshuf-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T2331_ap-tabicl-vd-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T2333_ap-tabicl-vd-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T2334_ap-tabicl-vd-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T2339_ap-mitra-acc-higgs-det/metrics.json,30,0,0,0,[]
+runs/2026-09-05T2339_ap-tabfm-vd-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T2342_ap-mitra-acc-higgs-vs/metrics.json,30,0,0,0,[]
+runs/2026-09-05T2343_ap-tabicl-vd-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-05T2345_ap-acc-dh-tabicl/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-05T2349_ap-tabfm-vd-inf-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-05T2349_ap-tabfm-vd-magic-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-05T2357_ap-acc-dh-tabfm/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-06T0023_ap-acc-dh-knnsqrt/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-06T0023_ap-acc-dh-logreg/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-06T0023_ap-acc-dh-logreg-c1e6/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-06T0023_ap-acc-dh-xgb/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-06T0023_ap3-descriptives/metrics.json,1,0,0,0,[]
+runs/2026-09-06T0109_ap3-descriptives-addendum/metrics.json,1,0,0,0,[]
+runs/2026-09-06T0120_ap-remainder-mitra-higgs/metrics.json,30,0,0,0,[]
+runs/2026-09-06T0139_ap-mitra-acc-higgs-ft/metrics.json,26,0,0,0,[]
+runs/2026-09-06T0141_ap-acc-dh-mitra/metrics.json,4,4,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-06T0145_ap-mitra-acc-magic-det/metrics.json,30,0,0,0,[]
+runs/2026-09-06T0146_ap-mitra-acc-magic-vs/metrics.json,30,0,0,0,[]
+runs/2026-09-06T0152_ap-tabfm-vd-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}, {""n"": 2048, ""rows"": 24, ""queries"": 50}, {""n"": 4096, ""rows"": 24, ""queries"": 50}, {""n"": 8192, ""rows"": 24, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-06T0257_ap-mitra-vs-higgs-var/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 24, ""queries"": 50}, {""n"": 128, ""rows"": 24, ""queries"": 50}, {""n"": 256, ""rows"": 24, ""queries"": 50}, {""n"": 512, ""rows"": 24, ""queries"": 50}, {""n"": 1024, ""rows"": 24, ""queries"": 50}]"
+runs/2026-09-06T0307_ap-mitra-acc-magic-ft/metrics.json,30,0,0,0,[]
+runs/2026-09-06T0602_ap-mitra-exact-magic/metrics.json,24,0,24,0,[]
+runs/2026-09-07T0053_ap-knnsqrt-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-07T0054_ap-knn5-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-07T0054_ap-xgb-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-10T0240_v25synth-dh-higgs/metrics.json,10,10,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-10T0303_v25synth-acc-dh/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 8, ""queries"": 2000}, {""n"": 2048, ""rows"": 8, ""queries"": 2000}, {""n"": 4096, ""rows"": 8, ""queries"": 2000}, {""n"": 8192, ""rows"": 8, ""queries"": 2000}, {""n"": 16384, ""rows"": 8, ""queries"": 2000}, {""n"": 32768, ""rows"": 8, ""queries"": 2000}]"
+runs/2026-09-10T0304_v25synth-k10c-higgs/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}]"
+runs/2026-09-10T0305_v25synth-k10c-magic/metrics.json,5,5,0,0,"[{""n"": 64, ""rows"": 48, ""queries"": 50}, {""n"": 128, ""rows"": 48, ""queries"": 50}, {""n"": 256, ""rows"": 48, ""queries"": 50}, {""n"": 512, ""rows"": 48, ""queries"": 50}, {""n"": 1024, ""rows"": 48, ""queries"": 50}]"
+runs/2026-09-10T0310_v25synth-k8-higgs-B/metrics.json,24,0,24,0,[]
+runs/2026-09-10T0315_v25synth-k11-magic-B/metrics.json,24,0,24,0,[]
+runs/2026-09-21T0127_xgb-exact-dh-higgs/metrics.json,6,6,0,0,"[{""n"": 1024, ""rows"": 48, ""queries"": 50}, {""n"": 2048, ""rows"": 48, ""queries"": 50}, {""n"": 4096, ""rows"": 48, ""queries"": 50}, {""n"": 8192, ""rows"": 48, ""queries"": 50}, {""n"": 16384, ""rows"": 24, ""queries"": 50}, {""n"": 32768, ""rows"": 16, ""queries"": 50}]"
+runs/2026-09-21T0213_kn-classical-higgs/metrics.json,48,0,48,48,[]
+runs/2026-09-21T0213_kn-classical-magic/metrics.json,48,0,48,48,[]

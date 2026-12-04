@@ -1,0 +1,19 @@
+\paragraph{Post hoc query and support sensitivities.}
+Joint resampling of queries and supports preserves the disjoint-HIGGS
+contrast over $1{,}024$--$16{,}384$ rows
+(Table~\ref{tab:posthoc-joint-spread}). We retain the recorded query pairing
+across sizes and compare the historical support resampling rule with
+independent support resampling at every size. Neither has calibrated
+coverage for the finite pool design. Reusing the stored 2,000-query accuracy
+matrices gives probability spread slopes of $-0.109$, $-0.158$, $-0.139$,
+and $-0.137$ for v2.5, v3, TabICLv2, and TabFM, versus $-0.509$ for logistic
+regression and $-0.366$ for exact tree XGBoost. These matrices use only eight
+supports at each size, whose stored indices match the first eight main
+supports exactly. The comparison also changes support count and, for some
+models, execution platform or query batch, so it does not isolate query count
+alone. In particular, TabICLv2's main 50-query slope is $-0.100$ using all
+24 supports and $-0.145$ using only their first eight. These checks support
+the finite range contrast without establishing an asymptotic rate or a
+relationship between concentration and predictive quality. Reproduction
+details and the support count decomposition are supplied in
+\texttt{followup/robustness/}.

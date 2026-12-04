@@ -1,0 +1,93 @@
+{
+  "recorded_utc": "2026-09-21T02:46:42.018934+00:00",
+  "workers": [
+    {
+      "worker": 0,
+      "physical_gpu": 0,
+      "dataset": "higgs",
+      "support_seeds": [
+        0,
+        1,
+        2
+      ],
+      "sizes": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "arms": [
+        "0",
+        "A",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "worker": 1,
+      "physical_gpu": 1,
+      "dataset": "higgs",
+      "support_seeds": [
+        3,
+        4,
+        5
+      ],
+      "sizes": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "arms": [
+        "0",
+        "A",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "worker": 2,
+      "physical_gpu": 2,
+      "dataset": "magic",
+      "support_seeds": [
+        0,
+        1,
+        2
+      ],
+      "sizes": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "arms": [
+        "0",
+        "A",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "worker": 3,
+      "physical_gpu": 3,
+      "dataset": "magic",
+      "support_seeds": [
+        3,
+        4,
+        5
+      ],
+      "sizes": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "arms": [
+        "0",
+        "A",
+        "D",
+        "B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "dataset": "higgs",
+  "status": "verified_against_historical_split_array_hashes",
+  "npz_sha256": "d6b1bec77a61084a262794cbce42811567da73021c73662d73266ab2e2dbebb3",
+  "source_cache_filename": "dataset_23512.pq",
+  "source_cache_sha256": "945dcec513d93f9a51d4382cb151a09072c29c6367f7c9a68e751cf00400b7b0",
+  "source_openml_id": 23512,
+  "columns": [
+    "lepton_pT",
+    "lepton_eta",
+    "lepton_phi",
+    "missing_energy_magnitude",
+    "missing_energy_phi",
+    "jet1pt",
+    "jet1eta",
+    "jet1phi",
+    "jet1b-tag",
+    "jet2pt",
+    "jet2eta",
+    "jet2phi",
+    "jet2b-tag",
+    "jet3pt",
+    "jet3eta",
+    "jet3phi",
+    "jet3b-tag",
+    "jet4pt",
+    "jet4eta",
+    "jet4phi",
+    "jet4b-tag",
+    "m_jj",
+    "m_jjj",
+    "m_lv",
+    "m_jlv",
+    "m_bb",
+    "m_wbb",
+    "m_wwbb"
+  ],
+  "target": "class",
+  "original_classes": [
+    "0",
+    "1"
+  ],
+  "arrays": {
+    "X_train": {
+      "shape": [
+        40000,
+        28
+      ],
+      "dtype": "<f8",
+      "sha256": "81a0f13d7cccc00f2b367ec81776ac6a0d6e7f62bbde008c44dd88c1f183e3b4"
+    },
+    "y_train": {
+      "shape": [
+        40000
+      ],
+      "dtype": "<i8",
+      "sha256": "810117c942da06c48b38e540a6a50feb5dec2072dd8b36eb8e0e276dde6b49ca"
+    },
+    "X_test": {
+      "shape": [
+        10000,
+        28
+      ],
+      "dtype": "<f8",
+      "sha256": "f60273edcc2a3389eab99092bba0a6b1b633db9597cf227094ceea484371e523"
+    },
+    "y_test": {
+      "shape": [
+        10000
+      ],
+      "dtype": "<i8",
+      "sha256": "1e5fc10063ac3393ee5be022cbf478e4d8d3a14589f8e4e96c3b09b71555b889"
+    },
+    "train_row_ids": {
+      "shape": [
+        40000
+      ],
+      "dtype": "<i8",
+      "sha256": "c74522077119f7de457ab1c305e9567e775d9566445b8894a5110db46dc207e8"
+    },
+    "test_row_ids": {
+      "shape": [
+        10000
+      ],
+      "dtype": "<i8",
+      "sha256": "2c8c5001d5b70dda05e5092450eed35d74a7dd149ce081f6a920f8650076047a"
+    },
+    "train_cleaned_row_ids": {
+      "shape": [
+        40000
+      ],
+      "dtype": "<i8",
+      "sha256": "c74522077119f7de457ab1c305e9567e775d9566445b8894a5110db46dc207e8"
+    },
+    "test_cleaned_row_ids": {
+      "shape": [
+        10000
+      ],
+      "dtype": "<i8",
+      "sha256": "2c8c5001d5b70dda05e5092450eed35d74a7dd149ce081f6a920f8650076047a"
+    }
+  },
+  "row_identity": "zero-based row ordinal in original cached parquet; cleaned-row indices also saved; MAGIC original ID column retained separately",
+  "selection": "drop rows with missing features/target; HIGGS first50000; stratified80/20 random_state0; first50 unfiltered test queries",
+  "source_script_sha256": "abdf1e5b48899e8e8d50111b9ee5b6cef1419591f38e79f8aca8f474939ac6e7"
+}

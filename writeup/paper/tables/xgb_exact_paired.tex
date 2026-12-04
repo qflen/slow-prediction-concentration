@@ -1,0 +1,18 @@
+\begin{table}[t]\centering\scriptsize
+\caption{Paired spread-slope differences, checkpoint minus XGBoost exact-tree, on the same first $\min(R_{\rm checkpoint},R_{\rm exact})$ supports per size. Positive differences mean flatter checkpoint slopes. The same draw indices are resampled for both arms within each size, independently across sizes ($10^4$ resamples). Intervals are support-only and have no simultaneous-coverage claim; $32{,}768$-endpoint comparisons are descriptive. Checkpoint hardware follows Table~\ref{tab:spreaddh}; the exact-tree refit uses the laptop CPU.}
+\label{tab:xgb-exact-paired}
+\begin{tabular}{llrrl}\toprule
+Checkpoint & Window & Difference & $95\%$ CI & Reading\\\midrule
+Mitra & $1024$--$8,192$ & $-0.034$ & $[-0.073,+0.004]$ & unresolved \\
+TabICLv2 & $1024$--$16,384$ & $+0.272$ & $[+0.249,+0.294]$ & flatter \\
+TabICLv2 & $1024$--$32,768$ & $+0.255$ & $[+0.234,+0.275]$ & flatter \\
+TabPFN v2.5 & $1024$--$16,384$ & $+0.287$ & $[+0.266,+0.308]$ & flatter \\
+TabPFN v2.5 & $1024$--$32,768$ & $+0.243$ & $[+0.219,+0.265]$ & flatter \\
+TabPFN v3 & $1024$--$16,384$ & $+0.232$ & $[+0.205,+0.257]$ & flatter \\
+TabPFN v3 & $1024$--$32,768$ & $+0.236$ & $[+0.212,+0.258]$ & flatter \\
+TabPFN v1 & $1024$--$16,384$ & $-0.040$ & $[-0.064,-0.015]$ & steeper \\
+TabPFN v1 & $1024$--$32,768$ & $-0.059$ & $[-0.083,-0.035]$ & steeper \\
+TabFM & $1024$--$16,384$ & $+0.250$ & $[+0.223,+0.276]$ & flatter \\
+TabFM & $1024$--$32,768$ & $+0.234$ & $[+0.210,+0.258]$ & flatter \\
+\bottomrule\end{tabular}
+\end{table}

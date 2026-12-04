@@ -1,0 +1,14 @@
+{
+  "source": "runs/2026-09-07T0054_ap-xgb-dh-higgs/metrics.json",
+  "sha256": "59b37fc7654ac7604247e8242ff3590ca8c8d32f074e094df6f902be565de61f",
+  "histogram_window": [
+    1024,
+    32768
+  ],
+  "excluded_sizes": [
+    16384,
+    32768
+  ],
+  "fit_shown": false,
+  "all_deletion_predictions_reconstructed": false
+}

@@ -1,0 +1,1072 @@
+{
+ "batch": "rh4",
+ "arms": {
+  "rh-tabfm-inf-higgs": {
+   "spec": {
+    "path": "scripts/exp/rh_tabfm_inf_higgs.json",
+    "k": "32",
+    "dataset": "higgs",
+    "config": "1 view, fp32",
+    "platform_ref": "runs/2026-08-03T0144_k7-higgs-tabfm/metrics.json",
+    "_ns_full": [
+     64,
+     128,
+     256,
+     512
+    ]
+   },
+   "rows": 24,
+   "ns": [
+    64,
+    128,
+    256,
+    512
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.6099651605575072,
+     "se": 0.08427246338387587,
+     "t": 1.3048765414225112,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.6445434482779243,
+     "se": 0.08496478991075046,
+     "t": 1.70121586164995,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.6100360075933992,
+     "se": 0.08486137947764222,
+     "t": 1.2966558907092656,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.6910573390077236,
+     "se": 0.08128768330822853,
+     "t": 2.350384845921466,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.6493726874113886,
+     "se": 0.0635445679844427,
+     "t": 2.350675945235143,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.6890469968413026,
+     "se": 0.06530580245513201,
+     "t": 2.894796323361714,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.6509196843416507,
+     "se": 0.06778822286321355,
+     "t": 2.226340770817727,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.7361060641099563,
+     "se": 0.060578272460902666,
+     "t": 3.897537095702747,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "registered": {
+    "Q_pair_max": {
+     "alpha": 0.5883878211421137,
+     "se": 0.06649274826997317,
+     "t": 1.3292851241949335,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.6657136410343375,
+     "se": 0.12113331050935511,
+     "t": 1.368027013688687,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.6062129683469751,
+     "se": 0.06406337391064129,
+     "t": 1.6579359135084915,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.7351160092253156,
+     "se": 0.15063482222205257,
+     "t": 1.5608343791764718,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.6745683748402921,
+     "se": 0.07053667551259858,
+     "t": 2.4748596892564403,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.7508558512601294,
+     "se": 0.12228047496898947,
+     "t": 2.051479202413524,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.6896045679012608,
+     "se": 0.05832661612687909,
+     "t": 3.2507383505466882,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.8188061752716139,
+     "se": 0.15072703028256645,
+     "t": 2.1151227797293637,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "rms": {},
+   "levels_Q_mean": {
+    "64": 0.14867383315848806,
+    "128": 0.09819770677325627,
+    "256": 0.05752395949016015,
+    "512": 0.03390489990202089
+   },
+   "sec_per_call_mean": 0.13924493143955866,
+   "matrices": null,
+   "platform": {
+    "ref": "runs/2026-08-03T0144_k7-higgs-tabfm/metrics.json",
+    "z": {
+     "Q_pair_max": 2.1707607668181027e-05,
+     "Q_pair": 1.83061410674007e-05,
+     "Q_max": 3.8612346031685526e-05,
+     "Q_mean": 2.120220445560531e-05
+    },
+    "mps": {
+     "Q_pair_max": {
+      "alpha": 0.6099677476412435,
+      "se": 0.08427162322488504,
+      "t": 1.3049202499373538,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_pair": {
+      "alpha": 0.6445456479019397,
+      "se": 0.08496387518404608,
+      "t": 1.7012600659848607,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_max": {
+      "alpha": 0.6100406415391428,
+      "se": 0.08486125049765364,
+      "t": 1.2967124676319186,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_mean": {
+      "alpha": 0.6910597763484577,
+      "se": 0.08128599290365979,
+      "t": 2.35046370873395,
+      "cls": "unclassified",
+      "seeds": 6
+     }
+    },
+    "cell_rel_max": 2.1463900774209774e-05,
+    "cell_rel_median": 3.826791106403358e-06
+   }
+  },
+  "rh-tabfm-inf-magic": {
+   "spec": {
+    "path": "scripts/exp/rh_tabfm_inf_magic.json",
+    "k": "32",
+    "dataset": "magic",
+    "config": "1 view, fp32",
+    "platform_ref": "runs/2026-08-03T1442_k11-magic-tabfm/metrics.json",
+    "_ns_full": [
+     64,
+     128,
+     256,
+     512
+    ]
+   },
+   "rows": 24,
+   "ns": [
+    64,
+    128,
+    256,
+    512
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.7362112801798663,
+     "se": 0.05681938543776141,
+     "t": 4.157230465623504,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.7635266781409046,
+     "se": 0.08199748948495536,
+     "t": 3.213838372323041,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.7349295152571602,
+     "se": 0.05392685014400284,
+     "t": 4.356447940679259,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.8056563041550593,
+     "se": 0.0977977537135946,
+     "t": 3.1253918678969703,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 1.0174117097362838,
+     "se": 0.03636866439696461,
+     "t": 14.226854857487368,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 1.0700296876587363,
+     "se": 0.0601488579425991,
+     "t": 9.476982725137086,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.9964538117216378,
+     "se": 0.040444480040695806,
+     "t": 12.274946079714686,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 1.1175022757255357,
+     "se": 0.07149553088113737,
+     "t": 8.636935317707405,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "registered": {
+    "Q_pair_max": {
+     "alpha": 0.8527749471636373,
+     "se": 0.2459053947520584,
+     "t": 1.434596209324051,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.9040476966630333,
+     "se": 0.28066975450177994,
+     "t": 1.4395840313476702,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.8588888256730022,
+     "se": 0.24799634677362078,
+     "t": 1.4471536792459596,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.9977983388895709,
+     "se": 0.2897250806897332,
+     "t": 1.718174821815525,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.892473217514106,
+     "se": 0.23782471654609372,
+     "t": 1.6502625261745631,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.9910839144927962,
+     "se": 0.2820173501380534,
+     "t": 1.7413251853206915,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.858701653491139,
+     "se": 0.254066933541296,
+     "t": 1.4118391893482498,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 1.0797542227227073,
+     "se": 0.29504904378596075,
+     "t": 1.9649418797753568,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "rms": {},
+   "levels_Q_mean": {
+    "64": 0.2757448699946205,
+    "128": 0.1362872102856636,
+    "256": 0.09396450782194733,
+    "512": 0.0481088629551232
+   },
+   "sec_per_call_mean": 0.11435545142740011,
+   "matrices": null,
+   "platform": {
+    "ref": "runs/2026-08-03T1442_k11-magic-tabfm/metrics.json",
+    "z": {
+     "Q_pair_max": 1.3272734407690658e-05,
+     "Q_pair": 1.3787451201840464e-05,
+     "Q_max": 2.3232324527591144e-05,
+     "Q_mean": 1.6553167940140763e-05
+    },
+    "mps": {
+     "Q_pair_max": {
+      "alpha": 0.7362123466889333,
+      "se": 0.05681745385126352,
+      "t": 4.157390567118494,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_pair": {
+      "alpha": 0.7635282769505038,
+      "se": 0.08199643410467339,
+      "t": 3.213899236326474,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_max": {
+      "alpha": 0.734931286986323,
+      "se": 0.05392302972364716,
+      "t": 4.356789449523407,
+      "cls": "above",
+      "seeds": 6
+     },
+     "Q_mean": {
+      "alpha": 0.8056585935489183,
+      "se": 0.09779573368475272,
+      "t": 3.1254798346747656,
+      "cls": "above",
+      "seeds": 6
+     }
+    },
+    "cell_rel_max": 1.4021524202223257e-05,
+    "cell_rel_median": 4.495734949242849e-06
+   }
+  },
+  "rh-tabfm-exact-higgs": {
+   "spec": {
+    "path": "scripts/exp/rh_tabfm_exact_higgs.json",
+    "k": "n",
+    "dataset": "higgs",
+    "config": "1 view, fp32",
+    "ref": "rh-tabfm-inf-higgs",
+    "mats": "scripts/exp/rh_tabfm_exact_higgs_mats",
+    "_ns_full": [
+     64,
+     128,
+     256,
+     512
+    ]
+   },
+   "rows": 24,
+   "ns": [
+    64,
+    128,
+    256,
+    512
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.31479061000118946,
+     "se": 0.07939863888346597,
+     "t": -2.332651952266384,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.6505473800439773,
+     "se": 0.08524297443211927,
+     "t": 1.7660972185322,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.3351413498026499,
+     "se": 0.07442904654871908,
+     "t": -2.2149773219174373,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.6952165258054223,
+     "se": 0.08115280227285994,
+     "t": 2.405542634856231,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.3543252811738109,
+     "se": 0.05811159983464332,
+     "t": -2.506809642837348,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.6960021439063081,
+     "se": 0.06289787976116948,
+     "t": 3.1161963590911315,
+     "cls": "above",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.3821144494413519,
+     "se": 0.056737496083645395,
+     "t": -2.077736218476314,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.7419623466284188,
+     "se": 0.057730975965219346,
+     "t": 4.191204852905858,
+     "cls": "above",
+     "seeds": 6
+    }
+   },
+   "registered": {
+    "Q_pair_max": {
+     "alpha": 0.2188779102627506,
+     "se": 0.0684311939920686,
+     "t": -4.108098563497699,
+     "cls": "below",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.698946280931457,
+     "se": 0.10281060910817406,
+     "t": 1.9350754037662794,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.21668199554004874,
+     "se": 0.07370981400953079,
+     "t": -3.843694469549439,
+     "cls": "below",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.7372479567165643,
+     "se": 0.13160383538546463,
+     "t": 1.802743484045662,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.293518726266641,
+     "se": 0.06515898598429044,
+     "t": -3.1688840858134406,
+     "cls": "below",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.7794213986069152,
+     "se": 0.10572949875713279,
+     "t": 2.6427950750883955,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.29972443047257663,
+     "se": 0.07557907208930745,
+     "t": -2.6498812963828033,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.8166982780460191,
+     "se": 0.1359317199210781,
+     "t": 2.329833523992001,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "rms": {
+    "Q_pair_rms": {
+     "alpha": 0.630294678880274,
+     "se": 0.08474161413035243,
+     "t": 1.5375524789963324,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_rms_p": {
+     "alpha": 0.6745399500963765,
+     "se": 0.06283550620475765,
+     "t": 2.7777280814387866,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "levels_Q_mean": {
+    "64": 0.14714319392417866,
+    "128": 0.09798911536034817,
+    "256": 0.05614615198380004,
+    "512": 0.03322380487360836
+   },
+   "sec_per_call_mean": 0.1394632885737034,
+   "matrices": 24,
+   "paired_delta": {
+    "Q_pair_max": [
+     -0.2951745505563177,
+     0.025178332113100593
+    ],
+    "Q_pair": [
+     0.006003931766052943,
+     0.018141291158760096
+    ],
+    "Q_max": [
+     -0.2748946577907491,
+     0.03567289814920438
+    ],
+    "Q_mean": [
+     0.004159186797698629,
+     0.017489867349747033
+    ],
+    "Q_pair_max_p": [
+     -0.29504740623757786,
+     0.022989155460771356
+    ],
+    "Q_pair_p": [
+     0.006955147065005413,
+     0.01699012594589558
+    ],
+    "Q_max_p": [
+     -0.2688052349002988,
+     0.03349493425806075
+    ],
+    "Q_mean_p": [
+     0.005856282518462578,
+     0.01681311139264147
+    ]
+   }
+  },
+  "rh-mitra-inf-higgs": {
+   "spec": {
+    "path": "scripts/exp/rh_mitra_inf_higgs.json",
+    "k": "32",
+    "dataset": "higgs",
+    "config": "det. harness, CPU",
+    "platform_ref": "runs/2026-08-04T1439_k13-mitra-higgs-merged/metrics.json",
+    "_ns_full": [
+     64,
+     128,
+     256,
+     512
+    ]
+   },
+   "rows": 24,
+   "ns": [
+    64,
+    128,
+    256,
+    512
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.2921021799619954,
+     "se": 0.14049355277240222,
+     "t": -1.4797676899437262,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.33914197699711246,
+     "se": 0.1370708310390161,
+     "t": -1.173539415961523,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.26604525938010776,
+     "se": 0.14818300886780766,
+     "t": -1.578822986571966,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.34407874376098274,
+     "se": 0.1407125132121843,
+     "t": -1.1080837992275732,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.362696425008528,
+     "se": 0.13226292610603993,
+     "t": -1.0381108223886624,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.4145531712107097,
+     "se": 0.13142879744465594,
+     "t": -0.6501377966672147,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.3305647881565365,
+     "se": 0.13679385344811307,
+     "t": -1.2386171423099177,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.42012371854493846,
+     "se": 0.1351307893561943,
+     "t": -0.5911034919252477,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "registered": {
+    "Q_pair_max": {
+     "alpha": 0.5943715021350232,
+     "se": 0.1607641983988174,
+     "t": 0.5870181487852797,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.6134036343156062,
+     "se": 0.17384448276479986,
+     "t": 0.6523280607589591,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.5655705723469987,
+     "se": 0.19848818434692778,
+     "t": 0.33035000326463315,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.6306441657431673,
+     "se": 0.18804662737047828,
+     "t": 0.6947434663945338,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.7103453390527833,
+     "se": 0.1625577442269471,
+     "t": 1.293973043567336,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.7212696879404837,
+     "se": 0.18676249782624868,
+     "t": 1.1847650921136117,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.6869841849423294,
+     "se": 0.19595368549730593,
+     "t": 0.9542264258403046,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.7331857265262675,
+     "se": 0.20173235936977227,
+     "t": 1.155916320290696,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "rms": {},
+   "levels_Q_mean": {
+    "64": 0.05993150701125463,
+    "128": 0.029057486404975255,
+    "256": 0.034779993360862134,
+    "512": 0.022236956292763354
+   },
+   "sec_per_call_mean": 6.976793382627268,
+   "matrices": null,
+   "platform": {
+    "ref": "runs/2026-08-04T1439_k13-mitra-higgs-merged/metrics.json",
+    "z": {
+     "Q_pair_max": 4.91318866587044e-06,
+     "Q_pair": 2.5479201038706527e-05,
+     "Q_max": 4.900281787409294e-06,
+     "Q_mean": 3.7128351197302794e-05
+    },
+    "mps": {
+     "Q_pair_max": {
+      "alpha": 0.29210120377379994,
+      "se": 0.14049272300627635,
+      "t": -1.479783377939884,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_pair": {
+      "alpha": 0.3391370378995427,
+      "se": 0.13707193970094977,
+      "t": -1.173565957054467,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_max": {
+      "alpha": 0.26604423246236636,
+      "se": 0.14818382478092337,
+      "t": -1.578821223460229,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_mean": {
+      "alpha": 0.3440713553334866,
+      "se": 0.14071162851938596,
+      "t": -1.1081432736387595,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_pair_max_p": {
+      "alpha": 0.3626957482349511,
+      "se": 0.1322625667908962,
+      "t": -1.0381187594984715,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_pair_p": {
+      "alpha": 0.41454840727148623,
+      "se": 0.13143040880653684,
+      "t": -0.650166072710745,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_max_p": {
+      "alpha": 0.33056428728700676,
+      "se": 0.13679491717931996,
+      "t": -1.238611172159895,
+      "cls": "unclassified",
+      "seeds": 6
+     },
+     "Q_mean_p": {
+      "alpha": 0.42011716110168207,
+      "se": 0.13513021438984782,
+      "t": -0.5911545338621134,
+      "cls": "unclassified",
+      "seeds": 6
+     }
+    },
+    "cell_rel_max": 2.650776423271335e-05,
+    "cell_rel_median": 7.189928538086113e-06
+   }
+  },
+  "rh-mitra-exact-higgs": {
+   "spec": {
+    "path": "scripts/exp/rh_mitra_exact_higgs.json",
+    "k": "n",
+    "dataset": "higgs",
+    "config": "det. harness, CPU",
+    "ref": "rh-mitra-inf-higgs",
+    "mats": "scripts/exp/rh_mitra_exact_higgs_mats",
+    "_ns_full": [
+     64,
+     128
+    ],
+    "capped": {
+     "window": [
+      64,
+      128
+     ],
+     "dropped": [
+      [
+       256,
+       4
+      ]
+     ]
+    }
+   },
+   "rows": 12,
+   "ns": [
+    64,
+    128,
+    256
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.37059518575498734,
+     "se": 0.36754156738266225,
+     "t": -0.35208212003483164,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.8464389936203939,
+     "se": 0.25474423907458227,
+     "t": 1.3599482951171502,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.24014173369693856,
+     "se": 0.41532177739790765,
+     "t": -0.6256793658428819,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.8934385852959338,
+     "se": 0.2487499411280683,
+     "t": 1.5816630287899158,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.3709388800706806,
+     "se": 0.28576402317200783,
+     "t": -0.45163529858212625,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.8321692051963737,
+     "se": 0.20146602018738397,
+     "t": 1.648760445495585,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.23904727472480505,
+     "se": 0.3156115271874046,
+     "t": -0.8268162053543938,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.8788410016753678,
+     "se": 0.19570581121955305,
+     "t": 1.9357677695649216,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "registered": {},
+   "rms": {
+    "Q_pair_rms": {
+     "alpha": 0.7638110587946718,
+     "se": 0.2886320775183732,
+     "t": 0.9140046423907219,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_rms_p": {
+     "alpha": 0.757766497197038,
+     "se": 0.21941240115975724,
+     "t": 1.17480368399667,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "levels_Q_mean": {
+    "64": 0.05917522801396748,
+    "128": 0.030976686627448846,
+    "256": NaN
+   },
+   "sec_per_call_mean": 4.059139827421556,
+   "matrices": 12,
+   "paired_delta": {
+    "Q_pair_max": [
+     -0.5031454983459757,
+     0.18570238498147199
+    ],
+    "Q_pair": [
+     -0.08670893696164243,
+     0.10875886353622867
+    ],
+    "Q_max": [
+     -0.6177501087113165,
+     0.25168702742116345
+    ],
+    "Q_mean": [
+     -0.06042405571289532,
+     0.08018817250983327
+    ],
+    "Q_pair_max_p": [
+     -0.45738643368408255,
+     0.15090956119770454
+    ],
+    "Q_pair_p": [
+     -0.07263060330316011,
+     0.09952561163651276
+    ],
+    "Q_max_p": [
+     -0.5526154446536692,
+     0.20159516862111196
+    ],
+    "Q_mean_p": [
+     -0.05139356022750919,
+     0.07440559754694108
+    ]
+   }
+  }
+ },
+ "units": [
+  {
+   "id": "F2a",
+   "text": "TabFM higgs alpha_p(Q_pair) (probability scale) three-way (above .45, unclassified .45, below .10)",
+   "kind": "threeway",
+   "measured": {
+    "alpha": 0.6890469968413026,
+    "se": 0.06530580245513201,
+    "t": 2.894796323361714,
+    "cls": "unclassified",
+    "seeds": 6
+   },
+   "outcome": "UNCLASSIFIED (non-modal branch; priors {'above': 0.45, 'unclassified': 0.45, 'below': 0.1})"
+  },
+  {
+   "id": "F3a",
+   "text": "TabFM magic alpha_p(Q_pair) three-way (above .65, unclassified .30, below .05)",
+   "kind": "threeway",
+   "measured": {
+    "alpha": 1.0700296876587363,
+    "se": 0.0601488579425991,
+    "t": 9.476982725137086,
+    "cls": "above",
+    "seeds": 6
+   },
+   "outcome": "ABOVE (modal HIT; priors {'above': 0.65, 'unclassified': 0.3, 'below': 0.05})"
+  },
+  {
+   "id": "F2b",
+   "text": "platform: TabFM higgs instance vs k7-higgs-tabfm (MPS), z <= 0.01 on alpha(Q_pair_max) and alpha(Q_pair)",
+   "kind": "platform_z",
+   "measured": {
+    "Q_pair_max": 2.1707607668181027e-05,
+    "Q_pair": 1.83061410674007e-05
+   },
+   "outcome": "HIT"
+  },
+  {
+   "id": "F3b",
+   "text": "platform: TabFM magic instance vs k11-magic-tabfm (MPS), z <= 0.01",
+   "kind": "platform_z",
+   "measured": {
+    "Q_pair_max": 1.3272734407690658e-05,
+    "Q_pair": 1.3787451201840464e-05
+   },
+   "outcome": "HIT"
+  },
+  {
+   "id": "F4a",
+   "text": "TabFM higgs alpha(Q_pair_max) at k = n below 1/2 at >= 3 SE",
+   "kind": "below",
+   "measured": {
+    "alpha": 0.31479061000118946,
+    "se": 0.07939863888346597,
+    "t": -2.332651952266384,
+    "cls": "unclassified",
+    "seeds": 6
+   },
+   "outcome": "MISS (unclassified)"
+  },
+  {
+   "id": "F4b",
+   "text": "k-invariance |alpha_exact(Q_pair) - alpha_sampled(Q_pair)| <= 0.05, TabFM higgs",
+   "kind": "kinv",
+   "measured": [
+    0.006003931766052943,
+    0.018141291158760096
+   ],
+   "outcome": "HIT"
+  },
+  {
+   "id": "F4c",
+   "text": "TabFM higgs alpha(Q_pair) at k = n three-way (above .35, unclassified .55, below .10)",
+   "kind": "threeway",
+   "measured": {
+    "alpha": 0.6505473800439773,
+    "se": 0.08524297443211927,
+    "t": 1.7660972185322,
+    "cls": "unclassified",
+    "seeds": 6
+   },
+   "outcome": "UNCLASSIFIED (modal HIT; priors {'above': 0.35, 'unclassified': 0.55, 'below': 0.1})"
+  },
+  {
+   "id": "F5a",
+   "text": "platform: Mitra higgs instance CPU vs k13-mitra-higgs-merged (laptop CPU), z <= 0.01",
+   "kind": "platform_z",
+   "measured": {
+    "Q_pair_max": 4.91318866587044e-06,
+    "Q_pair": 2.5479201038706527e-05
+   },
+   "outcome": "HIT"
+  },
+  {
+   "id": "F6a",
+   "text": "Mitra higgs alpha(Q_pair_max) at k = n (its window) below 1/2 at >= 3 SE",
+   "kind": "below",
+   "measured": {
+    "alpha": 0.37059518575498734,
+    "se": 0.36754156738266225,
+    "t": -0.35208212003483164,
+    "cls": "unclassified",
+    "seeds": 6
+   },
+   "outcome": "MISS (unclassified)"
+  },
+  {
+   "id": "F6b",
+   "text": "k-invariance, Mitra higgs on the exact arm's window",
+   "kind": "kinv",
+   "measured": [
+    -0.08670893696164243,
+    0.10875886353622867
+   ],
+   "outcome": "MISS"
+  },
+  {
+   "id": "F7",
+   "text": "every arm complete and gated (6 rows per n of its window; k = n on exact rows; matrices reproduce the JSON)",
+   "kind": "complete",
+   "measured": {
+    "rh-tabfm-inf-higgs": 24,
+    "rh-tabfm-inf-magic": 24,
+    "rh-tabfm-exact-higgs": 24,
+    "rh-mitra-inf-higgs": 24,
+    "rh-mitra-exact-higgs": 12
+   },
+   "outcome": "MISS"
+  }
+ ]
+}

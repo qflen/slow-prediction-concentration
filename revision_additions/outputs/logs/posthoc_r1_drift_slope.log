@@ -1,0 +1,8 @@
+all 70 points: Spearman(drift, slope) = 0.14 (p=2.6e-01)
+within-dataset Spearman over 5 learners: median 0.70, positive in 12 of 14
+v25 median slope -0.32, median drift 0.25
+tabicl median slope -0.36, median drift 0.22
+rf median slope -0.21, median drift 0.24
+hgb median slope -0.09, median drift 0.37
+logreg median slope -0.46, median drift 0.11
+flatter than logreg: v25 10/14, tabicl 10/14

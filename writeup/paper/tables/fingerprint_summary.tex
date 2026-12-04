@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Historical TabPFN v2.5 fingerprint comparison, one estimator. Magic influence exponents over $64$--$512$ rows are means (SE) over six seeds; larger $\alpha$ means faster decay. $\Delta$ is the seed-paired fingerprint-off minus shipped conditional contrast: each configuration selects its own correctly classified queries. It is not an effect on common queries. Mean pair influence is the principal descriptive endpoint here; the historical registered primary was a sampled maximum. The all-deletion maximum remains distinct on both scales. Accuracy pools paired changes over fourteen datasets (336 cells, 200 fixed queries per dataset); its SE and $95\%$ $t$ interval use dataset means. No equivalence test was performed; the vendor-default ensemble was not tested fingerprint-off.}
+\label{tab:fingerprint-summary}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccc}\toprule
+Influence statistic & Scale & Shipped & Fingerprint off & $\Delta$ (SE)\\\midrule
+Mean pair, $k=32$ & log-odds & $0.285$ (0.046) & $0.830$ (0.053) & $+0.545$ (0.056) \\
+Mean pair, $k=32$ & probability & $0.534$ (0.053) & $1.116$ (0.091) & $+0.583$ (0.052) \\
+Maximum pair, $k=n$ & log-odds & $0.034$ (0.022) & $0.216$ (0.056) & $+0.182$ (0.048) \\
+Maximum pair, $k=n$ & probability & $0.289$ (0.045) & $0.509$ (0.058) & $+0.220$ (0.035) \\
+\midrule
+\multicolumn{5}{l}{Paired accuracy change, fourteen datasets: $+0.13$ (0.10) percentage points.}\\
+\multicolumn{5}{l}{Dataset-level $95\%$ interval: $[-0.09,+0.34]$ percentage points.}\\
+\bottomrule\end{tabular}
+\end{table}

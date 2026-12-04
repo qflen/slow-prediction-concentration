@@ -1,0 +1,299 @@
+{
+  "status": "post_hoc_audit_of_historical_summaries_no_new_model_measurements",
+  "uncertainty": "Unadjusted t intervals over six paired seed slopes; exploratory two-sided t tests with Holm adjustment over all 12 arm/dataset/scale contrasts. No confirmatory or simultaneous interval claim.",
+  "estimand": "0/A/B condition on each arm's own first 50 correctly classified queries; D matches the shipped base query selection. Matching signs alone cannot prove query identity. Exact base arrays and unchanged preselection source path corroborate D pairing, but no actual query IDs survive.",
+  "query_comparison": {
+    "higgs": {
+      "A": {
+        "cells": 24,
+        "sign_sequence_mismatches": 23,
+        "base_margins_identical_cells": 0,
+        "base_probability_identical_cells": 0,
+        "deletion_indices_equal_cells": 24
+      },
+      "B": {
+        "cells": 24,
+        "sign_sequence_mismatches": 19,
+        "base_margins_identical_cells": 0,
+        "base_probability_identical_cells": 0,
+        "deletion_indices_equal_cells": 24
+      },
+      "D": {
+        "cells": 24,
+        "sign_sequence_mismatches": 0,
+        "base_margins_identical_cells": 24,
+        "base_probability_identical_cells": 24,
+        "deletion_indices_equal_cells": 24
+      }
+    },
+    "magic": {
+      "A": {
+        "cells": 24,
+        "sign_sequence_mismatches": 20,
+        "base_margins_identical_cells": 0,
+        "base_probability_identical_cells": 0,
+        "deletion_indices_equal_cells": 24
+      },
+      "B": {
+        "cells": 24,
+        "sign_sequence_mismatches": 12,
+        "base_margins_identical_cells": 0,
+        "base_probability_identical_cells": 0,
+        "deletion_indices_equal_cells": 24
+      },
+      "D": {
+        "cells": 24,
+        "sign_sequence_mismatches": 0,
+        "base_margins_identical_cells": 24,
+        "base_probability_identical_cells": 24,
+        "deletion_indices_equal_cells": 24
+      }
+    }
+  },
+  "mlp": [
+    {
+      "dataset": "higgs",
+      "mlp_cells": 24,
+      "fits": 5784,
+      "stored_iteration_counts": 5784,
+      "iterations_equal_600": 4531,
+      "convergence_warnings": 4502
+    },
+    {
+      "dataset": "magic",
+      "mlp_cells": 24,
+      "fits": 5784,
+      "stored_iteration_counts": 5784,
+      "iterations_equal_600": 5719,
+      "convergence_warnings": 5719
+    }
+  ],
+  "mlp_totals": {
+    "mlp_cells": 48,
+    "fits": 11568,
+    "stored_iteration_counts": 11568,
+    "iterations_equal_600": 10250,
+    "convergence_warnings": 10221
+  },
+  "historical_cpu_runtime": [
+    {
+      "dataset": "higgs",
+      "arm": "0",
+      "cells": 24,
+      "wall_seconds": 461.3308758735657
+    },
+    {
+      "dataset": "higgs",
+      "arm": "A",
+      "cells": 24,
+      "wall_seconds": 475.28827142715454
+    },
+    {
+      "dataset": "higgs",
+      "arm": "B",
+      "cells": 24,
+      "wall_seconds": 384.02038049697876
+    },
+    {
+      "dataset": "higgs",
+      "arm": "D",
+      "cells": 24,
+      "wall_seconds": 459.84728741645813
+    },
+    {
+      "dataset": "magic",
+      "arm": "0",
+      "cells": 24,
+      "wall_seconds": 287.5706350803375
+    },
+    {
+      "dataset": "magic",
+      "arm": "A",
+      "cells": 24,
+      "wall_seconds": 199.5891501903534
+    },
+    {
+      "dataset": "magic",
+      "arm": "B",
+      "cells": 24,
+      "wall_seconds": 208.30552864074707
+    },
+    {
+      "dataset": "magic",
+      "arm": "D",
+      "cells": 24,
+      "wall_seconds": 245.1092870235443
+    }
+  ],
+  "npz_counts": {
+    "total": 102,
+    "classical_deletion": 96,
+    "prior_match_data": 6
+  },
+  "inputs": [
+    {
+      "path": "runs/2026-08-05T0429_t9l-arm0-inf-higgs/metrics.json",
+      "sha256": "70ccc1f74cb49398d7b602e9c4cde50f9af5c36b92621f208d540039aced8304"
+    },
+    {
+      "path": "runs/2026-08-05T0523_t9l-armA-inf-higgs/metrics.json",
+      "sha256": "8709ff708ccc784dbfcd0f0e42e126f65eca6c3b7e12ebc1eedde2992e0e15f0"
+    },
+    {
+      "path": "runs/2026-08-05T0544_t9l-armB-inf-higgs/metrics.json",
+      "sha256": "3f64da37a7a81f267bcda796f4e9f1b82acb107fa49e005461f1b407874a195a"
+    },
+    {
+      "path": "runs/2026-08-05T0612_t9l-armD-inf-higgs/metrics.json",
+      "sha256": "9fe5a37e26ae74dcfa4c4d0bdbc222179a85e27c9173fbd31354cae4c310cf78"
+    },
+    {
+      "path": "runs/2026-08-05T0452_t9l-arm0-inf-magic/metrics.json",
+      "sha256": "4cfff6a8d8741a9b23052c133b1e0bd5784617d6555d89b0e7fb46c97233cb20"
+    },
+    {
+      "path": "runs/2026-08-05T0537_t9l-armA-inf-magic/metrics.json",
+      "sha256": "aab911e58bd3fe6803f5e9ec10e884be0acadb41d51371b87201d8031585a5fd"
+    },
+    {
+      "path": "runs/2026-08-05T0550_t9l-armB-inf-magic/metrics.json",
+      "sha256": "33f007c16ac4b74f95e0c14ac01421f0895497f7d210a7e48b08e6371decf8f5"
+    },
+    {
+      "path": "runs/2026-08-05T0618_t9l-armD-inf-magic/metrics.json",
+      "sha256": "d366b1840caf3e247034a897540371f61cd994626206537b7a2d2a8ba84dd771"
+    }
+  ],
+  "source_coverage": [
+    {
+      "run": "2026-08-05T0429_t9l-arm0-inf-higgs",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-05T0523_t9l-armA-inf-higgs",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-05T0544_t9l-armB-inf-higgs",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-05T0612_t9l-armD-inf-higgs",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-05T0452_t9l-arm0-inf-magic",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-05T0537_t9l-armA-inf-magic",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-05T0550_t9l-armB-inf-magic",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-05T0618_t9l-armD-inf-magic",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay_tabpfn.py",
+      "recorded_runner_sha256": "d2f00307168c6fe3af45680fafc7a481c0911933ab8d528c4c2df22c876aafaf",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-22T1958_rms-tabicl-higgs",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay.py",
+      "recorded_runner_sha256": "47cb44202e1e6a53f967bd1c37aa5b1236ebd5b23d0b3247e3f38a0c4a3a1968",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    },
+    {
+      "run": "2026-08-22T2030_rms-tabicl-magic",
+      "files": [
+        "config.json",
+        "log.txt",
+        "metrics.json",
+        "provenance.json"
+      ],
+      "recorded_runner": "scripts/exp/influence_decay.py",
+      "recorded_runner_sha256": "47cb44202e1e6a53f967bd1c37aa5b1236ebd5b23d0b3247e3f38a0c4a3a1968",
+      "run_time_source_snapshot_present": false,
+      "raw_deletion_matrices_present": false
+    }
+  ]
+}

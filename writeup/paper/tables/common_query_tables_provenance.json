@@ -1,0 +1,9 @@
+{
+  "analysis_sha256": "3ae951974919c8e3620828bc990f4f9981b590df82dbeae938ff4d75d254d25f",
+  "source": "archived probability-derived analysis; no expected-output substitution",
+  "tables": [
+    "common_query_primary.tex",
+    "common_query_controls.tex",
+    "common_query_quality.tex"
+  ]
+}

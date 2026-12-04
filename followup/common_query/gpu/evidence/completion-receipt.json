@@ -1,0 +1,23 @@
+{
+  "completed_and_verified_utc": "2026-09-21T03:12:48.305230+00:00",
+  "complete_cells": 192,
+  "full_status": [
+    {
+      "worker": 0,
+      "exit_code": 0
+    },
+    {
+      "worker": 1,
+      "exit_code": 0
+    },
+    {
+      "worker": 2,
+      "exit_code": 0
+    },
+    {
+      "worker": 3,
+      "exit_code": 0
+    }
+  ],
+  "no_efficacy_statistics_read": true
+}

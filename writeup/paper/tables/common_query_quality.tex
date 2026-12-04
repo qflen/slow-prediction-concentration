@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrr}
+\toprule
+Dataset & Metric & Shipped & Off minus shipped & 95\% CI \\
+\midrule
+higgs & accuracy & 0.5933 & -0.0067 & [-0.0256,+0.0123] \\
+higgs & log loss & 0.6546 & +0.0020 & [-0.0051,+0.0091] \\
+higgs & brier & 0.2310 & +0.0012 & [-0.0016,+0.0040] \\
+magic & accuracy & 0.8550 & +0.0025 & [-0.0119,+0.0169] \\
+magic & log loss & 0.3486 & +0.0051 & [-0.0007,+0.0109] \\
+magic & brier & 0.1090 & +0.0008 & [-0.0006,+0.0022] \\
+\bottomrule
+\end{tabular}
+\caption{Exploratory original-base prediction quality on the same 50 unfiltered queries. Average the four sizes within each seed before paired inference over six seeds. Accuracy is a fraction; lower log loss and Brier score are better. Intervals are ordinary unadjusted $t_5$ intervals and do not establish equivalence. D and B equal shipped on the original base by construction. All per-cell and per-seed scores are archived.}
+\label{tab:common-query-quality}
+\end{table}

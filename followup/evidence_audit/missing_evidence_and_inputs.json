@@ -1,0 +1,857 @@
+{
+  "missing_rms_files": [
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n64_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n64_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n64_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n64_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n64_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n64_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n128_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n128_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n128_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n128_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n128_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n128_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n256_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n256_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n256_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n256_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n256_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n256_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n512_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n512_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n512_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n512_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n512_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_higgs_mats/n512_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n64_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n64_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n64_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n64_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n64_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n64_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n128_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n128_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n128_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n128_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n128_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n128_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n256_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n256_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n256_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n256_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n256_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n256_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n512_s0.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n512_s1.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n512_s2.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n512_s3.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n512_s4.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    },
+    {
+      "path": "scripts/exp/rms_tabicl_magic_mats/n512_s5.npz",
+      "status": "absent_from_supplied_artifacts",
+      "role": "TabICLv2 RMS raw deletion matrices",
+      "existence_evidence": "Exact filename required by included rms_score.py; original runner used --store-matrix, provenance lists directory.",
+      "required_fields": [
+        "D",
+        "DP",
+        "base",
+        "basep",
+        "ki",
+        "si",
+        "sel"
+      ]
+    }
+  ],
+  "fingerprint_matrix_status": "Principal August ladder never requested --store-matrix. No original raw matrix pathname or existence is established. Later runner would write scripts/exp/t9l_arm{arm}_inf_{dataset}_mats/n{n}_s{seed}.npz, but these are hypothetical targets only, not asserted recoverable evidence.",
+  "new_common_query_experiment_requirements": [
+    {
+      "role": "TabPFN v2.5 checkpoint",
+      "filename": "tabpfn-v2.5-classifier-v2.5_default.ckpt",
+      "sha256": "5d7170e2d3af01f9c501bb09ec3bd12e9944f8604de18002c647873c6ec04a12",
+      "status": "absent",
+      "absolute_local_path": "not established from supplied artifacts"
+    },
+    {
+      "role": "higgs input data",
+      "cache_relative_path": "org/openml/www/datasets/23512/dataset_23512.pq",
+      "cache_sha256": "945dcec513d93f9a51d4382cb151a09072c29c6367f7c9a68e751cf00400b7b0",
+      "alternative_snapshot": "<private-work>/split_arrays/higgs.npz",
+      "alternative_array_manifest": {
+        "X_train": {
+          "shape": [
+            40000,
+            28
+          ],
+          "dtype": "<f8",
+          "sha256": "81a0f13d7cccc00f2b367ec81776ac6a0d6e7f62bbde008c44dd88c1f183e3b4"
+        },
+        "y_train": {
+          "shape": [
+            40000
+          ],
+          "dtype": "<i8",
+          "sha256": "810117c942da06c48b38e540a6a50feb5dec2072dd8b36eb8e0e276dde6b49ca"
+        },
+        "X_test": {
+          "shape": [
+            10000,
+            28
+          ],
+          "dtype": "<f8",
+          "sha256": "f60273edcc2a3389eab99092bba0a6b1b633db9597cf227094ceea484371e523"
+        },
+        "y_test": {
+          "shape": [
+            10000
+          ],
+          "dtype": "<i8",
+          "sha256": "1e5fc10063ac3393ee5be022cbf478e4d8d3a14589f8e4e96c3b09b71555b889"
+        }
+      },
+      "columns": [
+        "lepton_pT",
+        "lepton_eta",
+        "lepton_phi",
+        "missing_energy_magnitude",
+        "missing_energy_phi",
+        "jet1pt",
+        "jet1eta",
+        "jet1phi",
+        "jet1b-tag",
+        "jet2pt",
+        "jet2eta",
+        "jet2phi",
+        "jet2b-tag",
+        "jet3pt",
+        "jet3eta",
+        "jet3phi",
+        "jet3b-tag",
+        "jet4pt",
+        "jet4eta",
+        "jet4phi",
+        "jet4b-tag",
+        "m_jj",
+        "m_jjj",
+        "m_lv",
+        "m_jlv",
+        "m_bb",
+        "m_wbb",
+        "m_wwbb"
+      ],
+      "status": "absent",
+      "absolute_local_path": "not established from supplied artifacts"
+    },
+    {
+      "role": "magic input data",
+      "cache_relative_path": "org/openml/www/datasets/1120/dataset_1120.pq",
+      "cache_sha256": "2f697b3e6b4ebd90db3c3f242da1cc434918686999e8e5a705138ecbd68ba5a7",
+      "alternative_snapshot": "<private-work>/split_arrays/magic.npz",
+      "alternative_array_manifest": {
+        "X_train": {
+          "shape": [
+            15216,
+            10
+          ],
+          "dtype": "<f8",
+          "sha256": "90b2f1013866f14796f563ce853efad567bd8dc3847a359596265585bba155ec"
+        },
+        "y_train": {
+          "shape": [
+            15216
+          ],
+          "dtype": "<i8",
+          "sha256": "625b0887616c9daeb9e7cda406539690b9505c840d8779b19a95f15c4029247c"
+        },
+        "X_test": {
+          "shape": [
+            3804,
+            10
+          ],
+          "dtype": "<f8",
+          "sha256": "329169c0fe27b4ddb3feb9e27fa63d0227d3608d8912010ea186bfab0849cd86"
+        },
+        "y_test": {
+          "shape": [
+            3804
+          ],
+          "dtype": "<i8",
+          "sha256": "ced1adaf3c559cd156f3a805c125c7b493208611fbce9cfff88561ce7e26cfb0"
+        }
+      },
+      "columns": [
+        "fLength:",
+        "fWidth:",
+        "fSize:",
+        "fConc:",
+        "fConc1:",
+        "fAsym:",
+        "fM3Long:",
+        "fM3Trans:",
+        "fAlpha:",
+        "fDist:"
+      ],
+      "status": "absent",
+      "absolute_local_path": "not established from supplied artifacts"
+    }
+  ],
+  "scope_note": "Historical pre-execution input inventory. The current release includes prepared HIGGS/MAGIC arrays, new CUDA prediction records, and all 48 original TabICLv2 RMS deletion matrices. The 48 missing_rms_files entries describe their status during the original audit; they have since been resolved. Other historical deletion matrices and model weights remain outside the ZIP."
+}

@@ -1,0 +1,9 @@
+magic  v25A    L(near/far flipped)=3.05  R(flipped/unflipped)=2.08  [784 near, 7016 far]
+magic  tabicl  L(near/far flipped)=3.41  R(flipped/unflipped)=2.07  [784 near, 7016 far]
+magic  v25     L(near/far flipped)=1.53  R(flipped/unflipped)=1.07  [784 near, 7016 far]
+magic  logreg  L(near/far flipped)=2.88  R(flipped/unflipped)=2.11  [784 near, 7016 far]
+pol    v25A    L(near/far flipped)=2.69  R(flipped/unflipped)=1.99  [786 near, 7014 far]
+pol    tabicl  L(near/far flipped)=3.64  R(flipped/unflipped)=2.61  [786 near, 7014 far]
+pol    v25     L(near/far flipped)=2.13  R(flipped/unflipped)=1.25  [786 near, 7014 far]
+pol    logreg  L(near/far flipped)=4.74  R(flipped/unflipped)=3.22  [786 near, 7014 far]
+scored: {'P3a_tfm': [('magic_v25A', 3.050318307444125), ('magic_tabicl', 3.406208174727493), ('pol_v25A', 2.6906855716759073), ('pol_tabicl', 3.6448195321943775)], 'P3a_ctrl': [('magic_v25', 1.5289342673402935), ('magic_logreg', 2.8810930741385365), ('pol_v25', 2.1348837018809736), ('pol_logreg', 4.735648804052759)], 'P3b': [('magic_v25A', 2.080963735048937), ('magic_tabicl', 2.069913646148614), ('pol_v25A', 1.9907822614701733), ('pol_tabicl', 2.6149368354767644)], 'P3c': 0, 'P3c_cases': 0}

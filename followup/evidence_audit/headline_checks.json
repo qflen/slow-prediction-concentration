@@ -1,0 +1,579 @@
+{
+  "status": "independent verification from stored probabilities",
+  "query_label_scope": "Exact-tree included labels plus recorded common held-out row order; historical query feature identities cannot be freshly verified without absent feature arrays",
+  "accuracy_cells": [
+    {
+      "model": "v25",
+      "n": 1024,
+      "accuracy": 0.688,
+      "accuracy_sd": 0.010281745265969465,
+      "logloss": 0.5813217810039193,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v25",
+      "n": 2048,
+      "accuracy": 0.7038125,
+      "accuracy_sd": 0.009011649206919438,
+      "logloss": 0.5640451294557582,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v25",
+      "n": 4096,
+      "accuracy": 0.7124999999999999,
+      "accuracy_sd": 0.003565709706956779,
+      "logloss": 0.5512276176252489,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v25",
+      "n": 8192,
+      "accuracy": 0.71575,
+      "accuracy_sd": 0.007842193570679067,
+      "logloss": 0.5411373483476907,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v25",
+      "n": 16384,
+      "accuracy": 0.7195624999999999,
+      "accuracy_sd": 0.006327025367421888,
+      "logloss": 0.5350913272598956,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v25",
+      "n": 32768,
+      "accuracy": 0.7280625,
+      "accuracy_sd": 0.004451624903977677,
+      "logloss": 0.52864110832356,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v3",
+      "n": 1024,
+      "accuracy": 0.6928749999999999,
+      "accuracy_sd": 0.008314144574157918,
+      "logloss": 0.5798473185493387,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v3",
+      "n": 2048,
+      "accuracy": 0.7118125,
+      "accuracy_sd": 0.007411080025398288,
+      "logloss": 0.5577141251216688,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v3",
+      "n": 4096,
+      "accuracy": 0.7153125,
+      "accuracy_sd": 0.0033159517056624644,
+      "logloss": 0.5449306315983637,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v3",
+      "n": 8192,
+      "accuracy": 0.7272500000000001,
+      "accuracy_sd": 0.003835920452027864,
+      "logloss": 0.5320176126849696,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v3",
+      "n": 16384,
+      "accuracy": 0.73225,
+      "accuracy_sd": 0.005063877678504602,
+      "logloss": 0.5236769392748318,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "v3",
+      "n": 32768,
+      "accuracy": 0.7390625000000001,
+      "accuracy_sd": 0.008707293740635749,
+      "logloss": 0.5182970256392933,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabicl",
+      "n": 1024,
+      "accuracy": 0.68875,
+      "accuracy_sd": 0.010911985546701765,
+      "logloss": 0.5789649599705431,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabicl",
+      "n": 2048,
+      "accuracy": 0.7099375,
+      "accuracy_sd": 0.007287158470311219,
+      "logloss": 0.5594496351428356,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabicl",
+      "n": 4096,
+      "accuracy": 0.717625,
+      "accuracy_sd": 0.0049262416853882865,
+      "logloss": 0.5445682006571455,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabicl",
+      "n": 8192,
+      "accuracy": 0.7243125,
+      "accuracy_sd": 0.003022977482076729,
+      "logloss": 0.5341053263782751,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabicl",
+      "n": 16384,
+      "accuracy": 0.729625,
+      "accuracy_sd": 0.0045414755311462465,
+      "logloss": 0.5253850135443805,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabicl",
+      "n": 32768,
+      "accuracy": 0.7358125000000001,
+      "accuracy_sd": 0.005713002087969421,
+      "logloss": 0.5155770007387495,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabfm",
+      "n": 1024,
+      "accuracy": 0.694625,
+      "accuracy_sd": 0.00872496418330757,
+      "logloss": 0.570744692079575,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabfm",
+      "n": 2048,
+      "accuracy": 0.7145625,
+      "accuracy_sd": 0.009009667426873045,
+      "logloss": 0.5494426575471814,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabfm",
+      "n": 4096,
+      "accuracy": 0.7265625,
+      "accuracy_sd": 0.006779367332470762,
+      "logloss": 0.5330835187408958,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabfm",
+      "n": 8192,
+      "accuracy": 0.7350625,
+      "accuracy_sd": 0.0047617336278772855,
+      "logloss": 0.5191931383826958,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabfm",
+      "n": 16384,
+      "accuracy": 0.7398750000000001,
+      "accuracy_sd": 0.003125357122451312,
+      "logloss": 0.5080403385354011,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "tabfm",
+      "n": 32768,
+      "accuracy": 0.7477499999999999,
+      "accuracy_sd": 0.005756983337031384,
+      "logloss": 0.4983664765911282,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "mitra",
+      "n": 1024,
+      "accuracy": 0.6841875,
+      "accuracy_sd": 0.012264750594400882,
+      "logloss": 0.5842515889436974,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "mitra",
+      "n": 2048,
+      "accuracy": 0.699125,
+      "accuracy_sd": 0.007130167299179311,
+      "logloss": 0.5692419497037301,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "mitra",
+      "n": 4096,
+      "accuracy": 0.7030625,
+      "accuracy_sd": 0.006940756957483594,
+      "logloss": 0.5661364379065709,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "mitra",
+      "n": 8192,
+      "accuracy": 0.7036875,
+      "accuracy_sd": 0.002313585652494539,
+      "logloss": 0.562729201872776,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg",
+      "n": 1024,
+      "accuracy": 0.6134375,
+      "accuracy_sd": 0.009397710587462997,
+      "logloss": 0.6571896530153185,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg",
+      "n": 2048,
+      "accuracy": 0.627,
+      "accuracy_sd": 0.01159433359139589,
+      "logloss": 0.6480159341621605,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg",
+      "n": 4096,
+      "accuracy": 0.633,
+      "accuracy_sd": 0.00695906397646776,
+      "logloss": 0.6439674688750544,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg",
+      "n": 8192,
+      "accuracy": 0.6378125,
+      "accuracy_sd": 0.00647488278989335,
+      "logloss": 0.6411586403552976,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg",
+      "n": 16384,
+      "accuracy": 0.6390625000000001,
+      "accuracy_sd": 0.00522656333413403,
+      "logloss": 0.6404803166114892,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg",
+      "n": 32768,
+      "accuracy": 0.638,
+      "accuracy_sd": 0.0020354009783964157,
+      "logloss": 0.6402222100324325,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg-c1e6",
+      "n": 1024,
+      "accuracy": 0.6140625,
+      "accuracy_sd": 0.009155160527577547,
+      "logloss": 0.65773534562969,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg-c1e6",
+      "n": 2048,
+      "accuracy": 0.6274375,
+      "accuracy_sd": 0.011533917374422267,
+      "logloss": 0.6481908102434086,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg-c1e6",
+      "n": 4096,
+      "accuracy": 0.6326875,
+      "accuracy_sd": 0.006953609032109033,
+      "logloss": 0.6440243207390242,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg-c1e6",
+      "n": 8192,
+      "accuracy": 0.63775,
+      "accuracy_sd": 0.006734771180756107,
+      "logloss": 0.6411871764672752,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg-c1e6",
+      "n": 16384,
+      "accuracy": 0.63925,
+      "accuracy_sd": 0.004832922806867806,
+      "logloss": 0.6404889713837889,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "logreg-c1e6",
+      "n": 32768,
+      "accuracy": 0.638125,
+      "accuracy_sd": 0.002310689445660255,
+      "logloss": 0.6402284835779158,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "knnsqrt",
+      "n": 1024,
+      "accuracy": 0.580875,
+      "accuracy_sd": 0.0035531676008879794,
+      "logloss": 0.674919089361758,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "knnsqrt",
+      "n": 2048,
+      "accuracy": 0.5936875,
+      "accuracy_sd": 0.005202592073737306,
+      "logloss": 0.6665068410620796,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "knnsqrt",
+      "n": 4096,
+      "accuracy": 0.6065625,
+      "accuracy_sd": 0.008997767580270774,
+      "logloss": 0.6580016144928402,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "knnsqrt",
+      "n": 8192,
+      "accuracy": 0.6128125,
+      "accuracy_sd": 0.007759498787200852,
+      "logloss": 0.6517737639422998,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "knnsqrt",
+      "n": 16384,
+      "accuracy": 0.624125,
+      "accuracy_sd": 0.004146857674363625,
+      "logloss": 0.6462914801137722,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "knnsqrt",
+      "n": 32768,
+      "accuracy": 0.6268125,
+      "accuracy_sd": 0.004795366066765459,
+      "logloss": 0.641315834516618,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb",
+      "n": 1024,
+      "accuracy": 0.661375,
+      "accuracy_sd": 0.006566962768281838,
+      "logloss": 0.6224110679849683,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb",
+      "n": 2048,
+      "accuracy": 0.6806875,
+      "accuracy_sd": 0.007819104351339918,
+      "logloss": 0.5928985226207221,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb",
+      "n": 4096,
+      "accuracy": 0.6930000000000001,
+      "accuracy_sd": 0.005631543812693436,
+      "logloss": 0.574326285642613,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb",
+      "n": 8192,
+      "accuracy": 0.704375,
+      "accuracy_sd": 0.008830749846821766,
+      "logloss": 0.5619704564756556,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb",
+      "n": 16384,
+      "accuracy": 0.7141875,
+      "accuracy_sd": 0.007936972704645384,
+      "logloss": 0.5520142577848479,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb",
+      "n": 32768,
+      "accuracy": 0.7164375000000001,
+      "accuracy_sd": 0.0035800788099864876,
+      "logloss": 0.5504211678641295,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb-exact",
+      "n": 1024,
+      "accuracy": 0.6596249999999999,
+      "accuracy_sd": 0.01125277743492692,
+      "logloss": 0.6224965781278619,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb-exact",
+      "n": 2048,
+      "accuracy": 0.6806875,
+      "accuracy_sd": 0.006070640705183305,
+      "logloss": 0.5939694562227007,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb-exact",
+      "n": 4096,
+      "accuracy": 0.696125,
+      "accuracy_sd": 0.008891207534894856,
+      "logloss": 0.5747541212271738,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb-exact",
+      "n": 8192,
+      "accuracy": 0.70075,
+      "accuracy_sd": 0.00760169154107915,
+      "logloss": 0.5641472704455609,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb-exact",
+      "n": 16384,
+      "accuracy": 0.7113125,
+      "accuracy_sd": 0.007610788864687886,
+      "logloss": 0.5546238029121888,
+      "supports": 8,
+      "queries": 2000
+    },
+    {
+      "model": "xgb-exact",
+      "n": 32768,
+      "accuracy": 0.7161875,
+      "accuracy_sd": 0.00522314560394406,
+      "logloss": 0.5498398966623759,
+      "supports": 8,
+      "queries": 2000
+    }
+  ],
+  "principal_spread": [
+    {
+      "tag": "dh-v25-higgs",
+      "slope": -0.08206469695903296,
+      "n16384_spread": 0.07357325894834457
+    },
+    {
+      "tag": "rh-v3-dh-higgs",
+      "slope": -0.14074574194889208,
+      "n16384_spread": 0.07200854296504598
+    },
+    {
+      "tag": "rh-tabicl-dh-higgs",
+      "slope": -0.1004739721205296,
+      "n16384_spread": 0.07495383760214797
+    },
+    {
+      "tag": "rh-tabfm-dh-higgs",
+      "slope": -0.12219754001527769,
+      "n16384_spread": 0.07379195411395074
+    },
+    {
+      "tag": "dh-logreg-higgs",
+      "slope": -0.5056578406535903,
+      "n16384_spread": 0.01873623095368836
+    },
+    {
+      "tag": "xgb-exact-dh-higgs",
+      "slope": -0.36908221028677135,
+      "n16384_spread": 0.05670083646693534
+    }
+  ],
+  "inputs": {
+    "runs/2026-09-21T0127_xgb-exact-dh-higgs/queries.json": "c83b4c612dddab658f77e546fcf827d95243b73409b0c0fcb7665b085e2e10a6",
+    "runs/2026-09-05T2317_ap-acc-dh-v25/metrics.json": "13f3b3ccb7abb774df9ba81ec95ef9d6693cc54b2c860a2cedc5a0e306938b2d",
+    "runs/2026-09-05T2315_ap-acc-dh-v3/metrics.json": "3faabf1821326e91cc4741dfa6f913b4664ff4068dc359dd0e149725dff37a63",
+    "runs/2026-09-05T2345_ap-acc-dh-tabicl/metrics.json": "c9b78a9f2b3f2d7a7a5c18aeb7068c2d72db9c51c7c1d5c4acb757d1a1977b96",
+    "runs/2026-09-05T2357_ap-acc-dh-tabfm/metrics.json": "779003bc1ff1d6920bd0b41bf597e2ae8e2eb820a565665036bb90d2f2e1c772",
+    "runs/2026-09-06T0141_ap-acc-dh-mitra/metrics.json": "75422202b5a797f92e7a0eeb34865d60a710668633af2db0fd06962c77e4cb40",
+    "runs/2026-09-06T0023_ap-acc-dh-logreg/metrics.json": "4879614afc1449018e1c854f240954009b807279eb7061138a09bf489a1fdf23",
+    "runs/2026-09-06T0023_ap-acc-dh-logreg-c1e6/metrics.json": "8ef989f2476faa0d1dcbc3d3228f92eeecc7aa2a358e181a01affd8c2854175f",
+    "runs/2026-09-06T0023_ap-acc-dh-knnsqrt/metrics.json": "16f0d4dfa72ed97dbcaf1f952043b4a0f3d9fc1d3d4d0b9a436781900983d2dc",
+    "runs/2026-09-06T0023_ap-acc-dh-xgb/metrics.json": "0d8a3bcbdb37ecf2c071f30a509b4b8b331b63addc5c7d8de2cf98e855ce6227",
+    "runs/2026-09-21T0127_xgb-exact-dh-higgs/accuracy.json": "b11b171a51b3238ae2af90163849616069419dd6dea14ad76aa31dbecfe7d8b6",
+    "runs/2026-08-22T1837_dh-v25-higgs/metrics.json": "8361c577ea7170680910d31856226af5cf02b79247bc946ef02dd4fcf3bdd550",
+    "runs/2026-09-05T0809_rh-v3-dh-higgs/metrics.json": "93266ffbd5b16834bedf0c9e2340dc51b6f72cc422eeac87dcec8bd8bcc6e9b2",
+    "runs/2026-09-05T0819_rh-tabicl-dh-higgs/metrics.json": "0c4ab5302566517dfbb4d201b9ee9a059eae0d6091c2f362897c61035e86fbd8",
+    "runs/2026-09-05T0832_rh-tabfm-dh-higgs/metrics.json": "21ed829b7dc2b3d117dfe5c2fa0bebbd44684f661e2cb1daa78eef1d5e4b52fb",
+    "runs/2026-08-22T1648_dh-logreg-higgs/metrics.json": "ff308cb1bb2082907a3766c4073a074b9e7dd0bdfd04b9b8a09f9648a2824866",
+    "runs/2026-09-21T0127_xgb-exact-dh-higgs/metrics.json": "e6830da38588a397e76f84c305eea99df724b88d35901aabae1714536dfc9307"
+  }
+}

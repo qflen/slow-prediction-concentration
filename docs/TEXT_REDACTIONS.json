@@ -1,0 +1,50 @@
+{
+  "purpose": "Transparent record of non-scientific public-text redactions. Numerical arrays, registered predictions, outcomes, resource bounds, stopping rules, and timestamps were not changed.",
+  "records": [
+    {
+      "paths": [
+        "registrations/preregister_all_deletion_classical_2026-09-21.md",
+        "../runref_bundle/runs/2026-09-21T0213_kn-classical-higgs/preregister_all_deletion_classical_2026-09-21.md",
+        "../runref_bundle/runs/2026-09-21T0213_kn-classical-magic/preregister_all_deletion_classical_2026-09-21.md"
+      ],
+      "source_archive_sha256": "074519ac43a2eb9a843b944c21f1c4f7420cc8b02cb6ebf0093a91111af6061c",
+      "distributed_sha256": "f7e9ca124d54bf289551ec293173fd593e6a900ac30ff06120f47a0035e496f9",
+      "receipt_binding": "The two run-local registration receipts retain the source_archive_sha256.",
+      "scope": "Removed requester, paid-provider, backup, private-report, page-limit, packaging, and submission-service instructions; retained the complete measurement design, dependencies, resources, stopping rules, analyses, and outcome-independent reporting requirement."
+    },
+    {
+      "paths": [
+        "followup/common_query/history/initial-unexecuted/PROTOCOL.md",
+        "followup/common_query/history/cpu-pilot/protocol/original-unexecuted.md"
+      ],
+      "source_archive_sha256": "333973c7e8b2a4e82d8e35bcf9daa7b0e1f6728fba30581ab40fb10f17122d98",
+      "distributed_sha256": "a135efd25ceb76c60b2ffce6f61aac72d5cc487dbaaafa020f01db11efaae46f",
+      "earlier_receipt_sha256": "7208e02b748a88d7e462a2556870e90065681509c9e325ebd29f56d0429c6a35",
+      "scope": "Rephrased the historical non-execution status without request or authorization conversation; retained missing-input facts and the absence of model estimates."
+    },
+    {
+      "paths": [
+        "followup/common_query/history/cpu-pilot/cpu-pilot-stop-record.json"
+      ],
+      "source_archive_sha256": "cab28c642b9c45adf79bf03e34395b77e1e6c25871546a425af341554260339d",
+      "distributed_sha256": "dc093f5e4525fa096a8f0dc41cb408ec36e1f00196ed3b46e87c325e76ea1670",
+      "scope": "Rephrased the stop reason objectively; retained every cell status, elapsed time, completed-call count, error, and analysis-exclusion flag."
+    },
+    {
+      "paths": [
+        "followup/common_query/gpu/evidence/hardware-after.txt"
+      ],
+      "source_archive_sha256": "5d198e8b6aee8d739ab7b138719d56f2edd92718449ad720ba103b19e4869006",
+      "distributed_sha256": "d4638030831a03ab73da31aed2714fd17342c13faee92d28ce9a1e72d2c73c3a",
+      "scope": "Replaced four device UUIDs with stable device labels; retained device count, model, driver, and memory."
+    },
+    {
+      "paths": [
+        "followup/common_query/gpu/analysis/INTERPRETATION.md"
+      ],
+      "source_archive_sha256": "88b0249f8791865fd193e2c48836bd52c1f1973048511837d2ad584cf44aab78",
+      "distributed_sha256": "5c7c12e9583f7551ef8ae2d28a4340c98e33f319a583341c37d3f3055b4ace80",
+      "scope": "Condensed validation chronology while retaining protocol/source preservation, unchanged endpoints, physical-assignment limits, and call-level verification."
+    }
+  ]
+}

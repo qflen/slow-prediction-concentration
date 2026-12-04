@@ -1,0 +1,3 @@
+dataset,mlp_cells,fits,stored_iteration_counts,iterations_equal_600,convergence_warnings
+higgs,24,5784,5784,4531,4502
+magic,24,5784,5784,5719,5719

@@ -1,0 +1,91 @@
+{
+  "recorded_utc": "2026-09-21T02:47:33.581231+00:00",
+  "reason": "CPU pilot stopped; the complete matched grid was rerun on CUDA",
+  "complete_cpu_pilot_cells": 6,
+  "interrupted_cells": [
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 0,
+      "arm": "D",
+      "cell_status": "failed",
+      "elapsed_seconds": 19.416284957987955,
+      "completed_calls": 65,
+      "error_type": "KeyboardInterrupt"
+    }
+  ],
+  "cpu_outputs_used_in_gpu_primary_analysis": false,
+  "efficacy_analysis_before_gpu_amendment": false,
+  "cells": [
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 0,
+      "arm": "0",
+      "cell_status": "complete",
+      "elapsed_seconds": 23.472536332992604,
+      "completed_calls": null,
+      "error_type": null
+    },
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 0,
+      "arm": "A",
+      "cell_status": "complete",
+      "elapsed_seconds": 30.798908500000834,
+      "completed_calls": null,
+      "error_type": null
+    },
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 0,
+      "arm": "D",
+      "cell_status": "failed",
+      "elapsed_seconds": 19.416284957987955,
+      "completed_calls": 65,
+      "error_type": "KeyboardInterrupt"
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 0,
+      "arm": "0",
+      "cell_status": "complete",
+      "elapsed_seconds": 13.054658707987983,
+      "completed_calls": null,
+      "error_type": null
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 0,
+      "arm": "A",
+      "cell_status": "complete",
+      "elapsed_seconds": 15.474971249990631,
+      "completed_calls": null,
+      "error_type": null
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 0,
+      "arm": "B",
+      "cell_status": "complete",
+      "elapsed_seconds": 13.371338458993705,
+      "completed_calls": null,
+      "error_type": null
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 0,
+      "arm": "D",
+      "cell_status": "complete",
+      "elapsed_seconds": 18.518309875013074,
+      "completed_calls": null,
+      "error_type": null
+    }
+  ]
+}

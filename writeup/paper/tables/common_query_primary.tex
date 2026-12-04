@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Dataset & Scale & Shipped $\alpha$ & Off $\alpha$ & Paired $\Delta$ [95\% CI] & Holm $p$ \\
+\midrule
+higgs & probability & 0.383 (0.096) & 0.611 (0.110) & +0.228 [+0.152,+0.304] & 0.00105 \\
+higgs & margin & 0.369 (0.124) & 0.608 (0.141) & +0.239 [+0.161,+0.317] & 0.00105 \\
+magic & probability & 0.574 (0.023) & 1.128 (0.051) & +0.554 [+0.412,+0.695] & 0.00062 \\
+magic & margin & 0.272 (0.049) & 0.822 (0.046) & +0.550 [+0.411,+0.688] & 0.00062 \\
+\bottomrule
+\end{tabular}
+\caption{Prospective common-query TabPFN v2.5 follow-up: primary mean-pair influence exponents over $n=64,128,256,512$, $k=32$, six paired seeds, and the same 50 unfiltered queries per dataset. Exponents are means (SE); $\Delta$ is fingerprint off minus shipped. Intervals are ordinary $t_5$ intervals, not simultaneous. The four two-sided contrasts form one Holm family. CUDA fp32, one estimator; all 96 primary and 96 exploratory-control cells completed. Larger $\alpha$ means faster decay in this window, not an asymptotic guarantee or improved accuracy.}
+\label{tab:common-query}
+\end{table}

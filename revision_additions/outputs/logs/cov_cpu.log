@@ -1,0 +1,25 @@
+[logreg] covertype n=1024 0s acc=0.625
+[logreg] covertype n=2048 0s acc=0.623
+[logreg] covertype n=4096 0s acc=0.625
+[logreg] covertype n=8192 1s acc=0.628
+[logreg] covertype n=16384 1s acc=0.627
+complete
+[knnsqrt] covertype n=1024 1s acc=0.679
+[knnsqrt] covertype n=2048 1s acc=0.703
+[knnsqrt] covertype n=4096 3s acc=0.718
+[knnsqrt] covertype n=8192 5s acc=0.731
+[knnsqrt] covertype n=16384 8s acc=0.740
+complete
+[hgb] covertype n=1024 18s acc=0.738
+[hgb] covertype n=2048 44s acc=0.759
+[hgb] covertype n=4096 87s acc=0.778
+[hgb] covertype n=8192 175s acc=0.799
+[hgb] covertype n=16384 447s acc=0.828
+complete
+[rf] covertype n=1024 17s acc=0.749
+[rf] covertype n=2048 43s acc=0.768
+[rf] covertype n=4096 84s acc=0.788
+[rf] covertype n=8192 169s acc=0.810
+[rf] covertype n=16384 346s acc=0.836
+complete
+CPU_DONE

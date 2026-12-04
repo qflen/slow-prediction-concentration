@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "execution_variant": "fresh_cuda_grid_no_cpu_cells",
+  "protocol_sha256": "362051858a657701a1a85b307a4e81bf4359e1efcd54c7fe0e086591498fb6dd",
+  "checkpoint_sha256": "5d7170e2d3af01f9c501bb09ec3bd12e9944f8604de18002c647873c6ec04a12",
+  "intended_sizes": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "intended_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "intended_arms": [
+    "0",
+    "A",
+    "D",
+    "B"
+  ],
+  "primary_arms": [
+    "0",
+    "A"
+  ],
+  "datasets": [
+    "higgs",
+    "magic"
+  ],
+  "k": 32,
+  "n_query": 50,
+  "query_rule": "first 50 held-out rows without correctness filtering",
+  "rng_rule": "default_rng(support seed): support draw; unused historical 240-query candidate draw; 32 deletion indices",
+  "classifier_random_state": 0,
+  "global_random_seeds": 0,
+  "precision": "torch.float32",
+  "device": "cuda",
+  "n_estimators": 1,
+  "n_preprocessing_jobs": 1,
+  "native_threads": 1,
+  "ignore_pretraining_limits": true,
+  "margin_clip": [
+    1e-12,
+    0.999999999999
+  ],
+  "source_hashes": {
+    "run_common_query.py": "689f2afca01044d20cb276f9f4015edfbd20028b77d6855ac395b2fe953721e4",
+    "common_query_arms.py": "c8549ac07580959f65e5767354c50bd0d60f1008f5d7198a3c3b4adaabd528ed"
+  },
+  "package_source_hashes": {
+    "add_fingerprint_features_step.py": "6dcf5c6723f1cd0bf418b83090e551ca6c93434e5831a8b356a9a3b35c822dce",
+    "pipeline_interface.py": "19cb24b567514a501e1ce67cdb002321cd2198ab82c88e48422207781a66fa6b",
+    "steps.py": "7d249393b0d7763837894b8123597e0f3102abc2df2bcba9b6f9738f27845706",
+    "classifier.py": "1e0e5eacc0d9a22e82213aefb55635524a5e4b6bf666160dca782b029732bde0"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "system": "Linux",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "2.4.4",
+      "tabpfn": "8.2.0",
+      "torch": "2.9.1+cu128",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.1"
+    },
+    "torch_deterministic_algorithms": true,
+    "cuda": {
+      "torch_version": "2.9.1+cu128",
+      "linked_cuda_version": "12.8",
+      "cudnn_version": 91002,
+      "selected_logical_device": 0,
+      "visible_device_count": 1,
+      "gpu_name": "NVIDIA H100 80GB HBM3",
+      "total_memory_bytes": 85017493504,
+      "compute_capability": [
+        9,
+        0
+      ],
+      "multiprocessor_count": 132,
+      "nvidia_smi_gpu_driver_rows": [
+        "0, NVIDIA H100 80GB HBM3, 580.126.09, 81559",
+        "1, NVIDIA H100 80GB HBM3, 580.126.09, 81559",
+        "2, NVIDIA H100 80GB HBM3, 580.126.09, 81559",
+        "3, NVIDIA H100 80GB HBM3, 580.126.09, 81559"
+      ],
+      "cublas_workspace_config": ":4096:8",
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": false,
+      "float32_matmul_precision": "highest",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true
+    }
+  },
+  "inputs": {
+    "higgs": {
+      "npz_sha256": "d6b1bec77a61084a262794cbce42811567da73021c73662d73266ab2e2dbebb3",
+      "validation_sha256": "261ebe7545af7f7e7652178aaded7c507d55ad1275297448415214ab1f18c84f"
+    },
+    "magic": {
+      "npz_sha256": "a74e63ecd6b8159898ebbfe160c1936c4997f2b88ca977837883f7693a66230b",
+      "validation_sha256": "ad91e467538d3090ef0e7a3a7bfc2251662b7c087629f193483a68acf439df93"
+    }
+  },
+  "control_scope": "D freezes original CPU preprocessing and torch soft clip once; B pins base n_cells_; both differ from historical controls"
+}

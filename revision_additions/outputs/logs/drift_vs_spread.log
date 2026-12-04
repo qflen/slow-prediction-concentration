@@ -1,0 +1,21 @@
+model     scale   D/S at n=1k->2k  2k->4k  4k->8k  8k->16k   mean
+v25       prob      0.30    0.31    0.26    0.17   0.26
+v25       margin    0.38    0.33    0.33    0.27   0.33
+v3        prob      0.27    0.31    0.32    0.15   0.26
+v3        margin    0.31    0.34    0.43    0.23   0.33
+tabicl    prob      0.29    0.35    0.26    0.19   0.27
+tabicl    margin    0.36    0.40    0.36    0.24   0.34
+tabfm     prob      0.28    0.33    0.40    0.27   0.32
+tabfm     margin    0.38    0.39    0.51    0.37   0.41
+mitra     prob      0.28    0.24    0.12      0.21
+mitra     margin    0.28    0.20    0.05      0.18
+rf        prob      0.32    0.27    0.25    0.20   0.26
+rf        margin    0.34    0.29    0.32    0.23   0.30
+hgb_es    prob      0.00    0.14    0.17    0.06   0.09
+hgb_es    margin    0.00    0.16    0.18    0.00   0.08
+xgb       prob      0.00    0.13    0.19    0.00   0.08
+xgb       margin    0.00    0.11    0.21    0.00   0.08
+knnsqrt   prob      0.00    0.20    0.19    0.18   0.14
+knnsqrt   margin    0.00    0.20    0.19    0.18   0.14
+logreg    prob      0.00    0.24    0.23    0.05   0.13
+logreg    margin    0.00    0.22    0.21    0.00   0.11

@@ -1,0 +1,42 @@
+[
+  {
+    "path": "ticp/__init__.py",
+    "source_sha256": "50f1d80a68e84d089a261404783210ccc7fee409b051b522c282cd019d6693c8",
+    "release_sha256": "d056d8615995db592b27aebbea33259720e1616121c9c77c75ec0e39fdf86f79"
+  },
+  {
+    "path": "ticp/data/__init__.py",
+    "source_sha256": "09b1dd29e9f3a44e42d9d4098a9f5d3b8b4bf60b65bbc22e3fd3968e031a97ae",
+    "release_sha256": "09b1dd29e9f3a44e42d9d4098a9f5d3b8b4bf60b65bbc22e3fd3968e031a97ae"
+  },
+  {
+    "path": "ticp/data/loaders.py",
+    "source_sha256": "babdf6a9a827ccc6308f3909e3935763cbbf5593d004d3563fabef77d769afa5",
+    "release_sha256": "babdf6a9a827ccc6308f3909e3935763cbbf5593d004d3563fabef77d769afa5"
+  },
+  {
+    "path": "ticp/models/__init__.py",
+    "source_sha256": "9cd1135d7b39040aba73a579245a36371d1cedfc9cf0a88ecc30b35e87ad1306",
+    "release_sha256": "9cd1135d7b39040aba73a579245a36371d1cedfc9cf0a88ecc30b35e87ad1306"
+  },
+  {
+    "path": "ticp/models/_baseline_runner_xgb.py",
+    "source_sha256": "d09f9776a1776bb58752c60ec5078324da97aaef9ffcad97546f479bead8436b",
+    "release_sha256": "d09f9776a1776bb58752c60ec5078324da97aaef9ffcad97546f479bead8436b"
+  },
+  {
+    "path": "ticp/models/baselines.py",
+    "source_sha256": "8d1723f32cd2f4add9b61daa65b1cd3c5bff882772e991bcb1452000335b0966",
+    "release_sha256": "8d1723f32cd2f4add9b61daa65b1cd3c5bff882772e991bcb1452000335b0966"
+  },
+  {
+    "path": "ticp/models/tabicl.py",
+    "source_sha256": "dbdbd5f870f47c4b7c686dc712787e61dfa6c9deae38e80459fd30a66deb2afb",
+    "release_sha256": "50f92947c9851505a0de2c74a48334c3cccdbfc6b2542d76b6c8866c77eb7b38"
+  },
+  {
+    "path": "ticp/py.typed",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

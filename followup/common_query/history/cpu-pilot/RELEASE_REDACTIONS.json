@@ -1,0 +1,14 @@
+[
+  {
+    "path": "pilot-higgs.log",
+    "original_sha256": "d065122ba7a2633a07c5f0a7bcc24e00470c04cd66c2036c25cb04c6f8e5b3e2",
+    "release_sha256": "bf3bd0e88bae1dc89e6322aace3c1aacc9ef7d13e10d590edb692e8eeb5a372b",
+    "change": "identity-bearing local root paths replaced; traceback and scientific arrays retained"
+  },
+  {
+    "path": "runs/higgs/cells/higgs/n64/seed0/D/attempt-0001/traceback.txt",
+    "original_sha256": "abc59ff68d1d895dd2381dff9a84b499ae7617bd146298e8c1af2fe129d954e4",
+    "release_sha256": "9adb967c34c18259cf7aabf9b0db011ceae5f048e11f1f7f326741a1110985f7",
+    "change": "identity-bearing local root paths replaced; traceback and scientific arrays retained"
+  }
+]

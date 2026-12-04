@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-09-21T02:48:19.203801+00:00",
+  "basis": "pilot timing only, no efficacy analysis; historical size ratios with2xallowance",
+  "worker_projections": [
+    {
+      "worker": 0,
+      "dataset": "higgs",
+      "pilot_four_arm_seconds": 42.92130473005818,
+      "conservative_full_worker_seconds": 2009.0322065284436
+    },
+    {
+      "worker": 1,
+      "dataset": "higgs",
+      "pilot_four_arm_seconds": 43.039324942976236,
+      "conservative_full_worker_seconds": 2014.556419043998
+    },
+    {
+      "worker": 2,
+      "dataset": "magic",
+      "pilot_four_arm_seconds": 42.34855231200345,
+      "conservative_full_worker_seconds": 1399.8670926746315
+    },
+    {
+      "worker": 3,
+      "dataset": "magic",
+      "pilot_four_arm_seconds": 41.54844815598335,
+      "conservative_full_worker_seconds": 1373.4189753819119
+    }
+  ],
+  "parallel_wall_seconds": 2014.556419043998,
+  "decision": "complete_all_four_arms_full_grid"
+}

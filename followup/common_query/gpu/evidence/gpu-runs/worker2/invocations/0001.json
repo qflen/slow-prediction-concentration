@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-09-21T02:46:52.954330+00:00",
+  "arms": [
+    "0",
+    "A",
+    "D",
+    "B"
+  ],
+  "datasets": [
+    "magic"
+  ],
+  "sizes": [
+    64
+  ],
+  "seeds": [
+    0
+  ],
+  "settings_sha256": "a96b4e8380a10f5af642955e00569a44c2fed145f8c56e04fd0770656494def7",
+  "resume": false,
+  "status": "complete",
+  "completed_utc": "2026-09-21T02:47:35.321073+00:00"
+}

@@ -1,0 +1,248 @@
+{
+ "batch": "rh4b",
+ "arms": {
+  "rh-mitra-exact-higgs-laptop": {
+   "spec": {
+    "path": "scripts/exp/rh_mitra_exact_higgs_laptop.json",
+    "k": "n",
+    "dataset": "higgs",
+    "config": "det. harness, laptop CPU",
+    "ns_full": [
+     64,
+     128,
+     256
+    ],
+    "ref": "k13-mitra-higgs",
+    "mats": "scripts/exp/rh_mitra_exact_higgs_laptop_mats",
+    "_ns_full": [
+     64,
+     128,
+     256
+    ]
+   },
+   "rows": 18,
+   "ns": [
+    64,
+    128,
+    256
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": -0.05394147466049659,
+     "se": 0.1967424500633775,
+     "t": -2.8155666175858487,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.29986096856090755,
+     "se": 0.15227545515841748,
+     "t": -1.314322332715281,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": -0.06769501314637277,
+     "se": 0.210764168931907,
+     "t": -2.6935081803671372,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.31074017152034183,
+     "se": 0.14872530117313243,
+     "t": -1.2725462781839596,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": -0.009366505657293767,
+     "se": 0.17607823909023443,
+     "t": -2.8928418882941003,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.3541854633667081,
+     "se": 0.13717315736078228,
+     "t": -1.0629961388858444,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": -0.021261829921183778,
+     "se": 0.18443953299119406,
+     "t": -2.826193611898112,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.3673368342684448,
+     "se": 0.1347178233332132,
+     "t": -0.9847484352788569,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "registered": {},
+   "rms": {
+    "Q_pair_rms": {
+     "alpha": 0.27028898021682685,
+     "se": 0.16673083281876316,
+     "t": -1.3777356947102257,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_rms_p": {
+     "alpha": 0.32074405194249567,
+     "se": 0.14825521907217631,
+     "t": -1.2091037953290242,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "levels_Q_mean": {
+    "64": 0.05917512974236161,
+    "128": 0.030976696366754666,
+    "256": 0.03435691252117977
+   },
+   "sec_per_call_mean": 2.3029524735175073,
+   "matrices": 18
+  },
+  "k13-mitra-higgs": {
+   "spec": {
+    "path": "runs/2026-08-04T1439_k13-mitra-higgs-merged/metrics.json",
+    "k": "32",
+    "dataset": "higgs",
+    "config": "det. harness, laptop CPU",
+    "ns_full": [
+     64,
+     128,
+     256
+    ],
+    "_ns_full": [
+     64,
+     128,
+     256
+    ],
+    "capped": {
+     "window": [
+      64,
+      128,
+      256
+     ],
+     "dropped": []
+    }
+   },
+   "rows": 18,
+   "ns": [
+    64,
+    128,
+    256,
+    512
+   ],
+   "full": {
+    "Q_pair_max": {
+     "alpha": 0.25145624921026777,
+     "se": 0.18553470263200147,
+     "t": -1.3396078860929104,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair": {
+     "alpha": 0.3105443195411489,
+     "se": 0.15750075259746477,
+     "t": -1.202887461389189,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max": {
+     "alpha": 0.2277026386809422,
+     "se": 0.1990288145887394,
+     "t": -1.3681303477675628,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean": {
+     "alpha": 0.31282760147171246,
+     "se": 0.1585065497179865,
+     "t": -1.18084961701143,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_max_p": {
+     "alpha": 0.29053211981500987,
+     "se": 0.16430005754897525,
+     "t": -1.2749105709993502,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_pair_p": {
+     "alpha": 0.3608150246629243,
+     "se": 0.14258741931170746,
+     "t": -0.9761378388706667,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_max_p": {
+     "alpha": 0.2545434620856147,
+     "se": 0.17179076800160317,
+     "t": -1.4288109935691928,
+     "cls": "unclassified",
+     "seeds": 6
+    },
+    "Q_mean_p": {
+     "alpha": 0.36647824041170146,
+     "se": 0.14516295577970337,
+     "t": -0.919806012981223,
+     "cls": "unclassified",
+     "seeds": 6
+    }
+   },
+   "registered": {},
+   "rms": {},
+   "levels_Q_mean": {
+    "64": 0.05993159602706632,
+    "128": 0.029057366040845713,
+    "256": 0.03478075119356314,
+    "512": NaN
+   },
+   "sec_per_call_mean": 4.483009426130189,
+   "matrices": null
+  }
+ },
+ "units": [
+  {
+   "id": "F6a-L",
+   "text": "Mitra higgs alpha(Q_pair_max) at k = n over 64-256 below 1/2 at >= 3 SE (laptop)",
+   "kind": "below",
+   "measured": {
+    "alpha": -0.05394147466049659,
+    "se": 0.1967424500633775,
+    "t": -2.8155666175858487,
+    "cls": "unclassified",
+    "seeds": 6
+   },
+   "outcome": "MISS (unclassified)"
+  },
+  {
+   "id": "F6b-L",
+   "text": "k-invariance |alpha_exact(Q_pair) - alpha_k32(Q_pair)| <= 0.05 over 64-256, against the laptop's k13 arm",
+   "kind": "kinv",
+   "measured": [
+    -0.010683350980241339,
+    0.022705740435343787
+   ],
+   "outcome": "HIT"
+  },
+  {
+   "id": "F7-L",
+   "text": "the laptop arm complete (18 rows, k = n on every row, matrices reproduce the JSON at 1e-6)",
+   "kind": "complete",
+   "measured": {
+    "rh-mitra-exact-higgs-laptop": 18
+   },
+   "outcome": "HIT"
+  }
+ ]
+}

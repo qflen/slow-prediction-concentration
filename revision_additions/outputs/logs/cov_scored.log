@@ -1,0 +1,21 @@
+full window [1024, 2048, 4096, 8192, 16384] models ['v25', 'rf', 'knnsqrt', 'hgb', 'logreg'] | short window [1024, 2048, 4096] for all
+v25      1k-16k slope +0.020 [-0.104,+0.121] drift 0.79 acc@16k 0.884
+rf       1k-16k slope -0.137 [-0.189,-0.090] drift 0.33 acc@16k 0.836
+knnsqrt  1k-16k slope -0.269 [-0.306,-0.236] drift 0.28 acc@16k 0.740
+hgb      1k-16k slope -0.170 [-0.243,-0.102] drift 0.34 acc@16k 0.828
+logreg   1k-16k slope -0.515 [-0.564,-0.461] drift 0.00 acc@16k 0.627
+diff 1k-16k logreg-v25 [-0.646, -0.394]
+diff 1k-16k hgb-v25 [-0.28, -0.091]
+diff 1k-16k rf-v25 [-0.245, -0.048]
+v25      1k-4k  slope +0.089 [-0.044,+0.228] drift 0.77 acc@4096 0.811
+tabicl   1k-4k  slope +0.221 [+0.076,+0.362] drift 0.56 acc@4096 0.817
+rf       1k-4k  slope -0.141 [-0.223,-0.060] drift 0.29 acc@4096 0.788
+knnsqrt  1k-4k  slope -0.295 [-0.375,-0.216] drift 0.22 acc@4096 0.718
+hgb      1k-4k  slope -0.223 [-0.322,-0.128] drift 0.27 acc@4096 0.778
+logreg   1k-4k  slope -0.503 [-0.614,-0.394] drift 0.00 acc@4096 0.625
+diff 1k-4k logreg-v25 [-0.757, -0.43]
+diff 1k-4k hgb-v25 [-0.448, -0.168]
+diff 1k-4k rf-v25 [-0.369, -0.094]
+diff 1k-4k logreg-tabicl [-0.898, -0.54]
+diff 1k-4k hgb-tabicl [-0.584, -0.296]
+diff 1k-4k rf-tabicl [-0.502, -0.23]

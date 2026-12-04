@@ -1,0 +1,441 @@
+{
+ "registration": "registrations/preregister_ap3_descriptives_2026-09-05_addendum_0044.md",
+ "c_paired_fingerprint_deltas": {
+  "v2.5 | higgs | mean-type margin (k=32)": {
+   "stat": "Q_pair",
+   "a": "runs/2026-08-05T0523_t9l-armA-inf-higgs/metrics.json",
+   "b": "runs/2026-08-05T0429_t9l-arm0-inf-higgs/metrics.json",
+   "machine": "laptop",
+   "delta": 0.18885780779545006,
+   "se": 0.023098849862669746,
+   "t0": 8.176069757510517,
+   "seeds": 6,
+   "a_alpha": 0.5626207098141607,
+   "b_alpha": 0.3737629020187106
+  },
+  "v2.5 | magic | mean-type margin (k=32)": {
+   "stat": "Q_pair",
+   "a": "runs/2026-08-05T0537_t9l-armA-inf-magic/metrics.json",
+   "b": "runs/2026-08-05T0452_t9l-arm0-inf-magic/metrics.json",
+   "machine": "laptop",
+   "delta": 0.5451897882410471,
+   "se": 0.05592344700041973,
+   "t0": 9.748858796864852,
+   "seeds": 6,
+   "a_alpha": 0.8298556559927337,
+   "b_alpha": 0.2846658677516866
+  },
+  "v2.5 | higgs | exact supremum (k=n)": {
+   "stat": "Q_pair_max",
+   "a": "scripts/exp/a4c_exact_v25A_higgs.json",
+   "b": "runs/2026-08-09T1744_ask2-exact-v25-higgs/metrics.json",
+   "machine": "laptop",
+   "delta": 0.15947370153021087,
+   "se": 0.057921423526359796,
+   "t0": 2.7532766258349133,
+   "seeds": 6,
+   "a_alpha": 0.22033947258522835,
+   "b_alpha": 0.060865771055017504
+  },
+  "v2.5 | magic | exact supremum (k=n)": {
+   "stat": "Q_pair_max",
+   "a": "runs/2026-08-10T0155_ask2-exact-v25A-magic/metrics.json",
+   "b": "runs/2026-08-09T1826_ask2-exact-v25-magic/metrics.json",
+   "machine": "laptop",
+   "delta": 0.1821160826080033,
+   "se": 0.04801446413138571,
+   "t0": 3.7929421040639943,
+   "seeds": 6,
+   "a_alpha": 0.21639367827319064,
+   "b_alpha": 0.034277595665187295
+  },
+  "v2.5 | higgs | mean-type probability (k=32)": {
+   "stat": "Q_pair_p",
+   "a": "runs/2026-08-05T0523_t9l-armA-inf-higgs/metrics.json",
+   "b": "runs/2026-08-05T0429_t9l-arm0-inf-higgs/metrics.json",
+   "machine": "laptop",
+   "delta": 0.1824347911917686,
+   "se": 0.020571532775058465,
+   "t0": 8.868312983121896,
+   "seeds": 6,
+   "a_alpha": 0.5888654065117166,
+   "b_alpha": 0.406430615319948
+  },
+  "v2.5 | magic | mean-type probability (k=32)": {
+   "stat": "Q_pair_p",
+   "a": "runs/2026-08-05T0537_t9l-armA-inf-magic/metrics.json",
+   "b": "runs/2026-08-05T0452_t9l-arm0-inf-magic/metrics.json",
+   "machine": "laptop",
+   "delta": 0.5826808829568348,
+   "se": 0.05183706475612261,
+   "t0": 11.240622625879157,
+   "seeds": 6,
+   "a_alpha": 1.1162465179765442,
+   "b_alpha": 0.5335656350197092
+  },
+  "v3 | higgs | mean-type margin (k=32)": {
+   "stat": "Q_pair",
+   "a": "scripts/exp/rh_v3A_inf_higgs.json",
+   "b": "scripts/exp/rh_v3_inf_higgs.json",
+   "machine": "platform",
+   "delta": 0.2843631002254621,
+   "se": 0.094864427717184,
+   "t0": 2.9975735591134733,
+   "seeds": 6,
+   "a_alpha": 0.5360790070581861,
+   "b_alpha": 0.251715906832724
+  },
+  "v3 | magic | mean-type margin (k=32)": {
+   "stat": "Q_pair",
+   "a": "runs/2026-08-11T0615_v3defp-armA-inf-magic/metrics.json",
+   "b": "runs/2026-08-04T0644_k12-magic-tabpfn3-B/metrics.json",
+   "machine": "laptop",
+   "delta": 0.49983286512117386,
+   "se": 0.03982194781336546,
+   "t0": 12.551693037813049,
+   "seeds": 6,
+   "a_alpha": 0.8128813502581521,
+   "b_alpha": 0.31304848513697814
+  },
+  "v3 | higgs | exact supremum (k=n)": {
+   "stat": "Q_pair_max",
+   "a": "scripts/exp/rh_v3A_exact_higgs.json",
+   "b": "scripts/exp/rh_v3_exact_higgs.json",
+   "machine": "platform",
+   "delta": 0.06575723457629414,
+   "se": 0.13681786459383918,
+   "t0": 0.48061877570960965,
+   "seeds": 6,
+   "a_alpha": 0.169072386604572,
+   "b_alpha": 0.1033151520282779
+  },
+  "v3 | magic | exact supremum (k=n)": {
+   "stat": "Q_pair_max",
+   "a": "scripts/exp/rh_v3A_exact_magic.json",
+   "b": "scripts/exp/rh_v3_exact_magic.json",
+   "machine": "platform",
+   "delta": 0.16513712313720671,
+   "se": 0.0353426455229308,
+   "t0": 4.6724607253880714,
+   "seeds": 6,
+   "a_alpha": 0.2530075056453415,
+   "b_alpha": 0.0878703825081348
+  },
+  "v3 | higgs | mean-type probability (k=32)": {
+   "stat": "Q_pair_p",
+   "a": "scripts/exp/rh_v3A_inf_higgs.json",
+   "b": "scripts/exp/rh_v3_inf_higgs.json",
+   "machine": "platform",
+   "delta": 0.29688483381656505,
+   "se": 0.09031997866879247,
+   "t0": 3.287033923084232,
+   "seeds": 6,
+   "a_alpha": 0.6107418168403568,
+   "b_alpha": 0.3138569830237918
+  },
+  "v3 | magic | mean-type probability (k=32)": {
+   "dash": "one arm lacks the statistic",
+   "stat": "Q_pair_p",
+   "a": "runs/2026-08-11T0615_v3defp-armA-inf-magic/metrics.json",
+   "b": "runs/2026-08-04T0644_k12-magic-tabpfn3-B/metrics.json"
+  }
+ },
+ "d_mitra_matched_window": {
+  "harness_arm": "runs/2026-08-10T0344_ask4-mitra-higgs-var",
+  "harness_levels_64_256": {
+   "64": 0.09567988273596788,
+   "128": 0.11695240223354558,
+   "256": 0.11652228847240459
+  },
+  "harness_slope_64_256": 0.14215920729235718,
+  "harness_unconfounded_cells": [
+   64,
+   128,
+   256
+  ],
+  "harness_slope_full": -0.05601871191713667,
+  "harness_full_cells": [
+   64,
+   128,
+   256,
+   512,
+   1024
+  ],
+  "stack_levels_64_256": {
+   "64": 0.09304245740547698,
+   "128": 0.11468350325367299,
+   "256": 0.11633715411220312
+  },
+  "stack_slope_64_256": 0.16117540575552647
+ },
+ "e_duplicate_rows": {
+  "churn": {
+   "rows": 5000,
+   "duplicate_rows": 0,
+   "duplicate_share": 0.0,
+   "duplicate_groups": 0,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "covertype_b": {
+   "rows": 566602,
+   "duplicate_rows": 0,
+   "duplicate_share": 0.0,
+   "duplicate_groups": 0,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "credit_gmsc": {
+   "rows": 16714,
+   "duplicate_rows": 4,
+   "duplicate_share": 0.00023932033026205577,
+   "duplicate_groups": 2,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "electricity": {
+   "rows": 45312,
+   "duplicate_rows": 0,
+   "duplicate_share": 0.0,
+   "duplicate_groups": 0,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "eye_movements": {
+   "rows": 7608,
+   "duplicate_rows": 0,
+   "duplicate_share": 0.0,
+   "duplicate_groups": 0,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "house_16h": {
+   "rows": 13488,
+   "duplicate_rows": 2,
+   "duplicate_share": 0.0001482799525504152,
+   "duplicate_groups": 1,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "jm1": {
+   "rows": 10880,
+   "duplicate_rows": 2730,
+   "duplicate_share": 0.2509191176470588,
+   "duplicate_groups": 669,
+   "conflicting_groups": 88,
+   "rows_in_conflicting_groups": 889,
+   "conflicting_share": 0.08170955882352941
+  },
+  "miniboone": {
+   "rows": 72998,
+   "duplicate_rows": 173,
+   "duplicate_share": 0.0023699279432313216,
+   "duplicate_groups": 1,
+   "conflicting_groups": 1,
+   "rows_in_conflicting_groups": 173,
+   "conflicting_share": 0.0023699279432313216
+  },
+  "numerai": {
+   "rows": 96320,
+   "duplicate_rows": 0,
+   "duplicate_share": 0.0,
+   "duplicate_groups": 0,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "phoneme": {
+   "rows": 5404,
+   "duplicate_rows": 18,
+   "duplicate_share": 0.0033308660251665434,
+   "duplicate_groups": 9,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "pol": {
+   "rows": 10082,
+   "duplicate_rows": 60,
+   "duplicate_share": 0.005951200158698671,
+   "duplicate_groups": 30,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  },
+  "wilt": {
+   "rows": 4839,
+   "duplicate_rows": 40,
+   "duplicate_share": 0.008266170696424881,
+   "duplicate_groups": 20,
+   "conflicting_groups": 0,
+   "rows_in_conflicting_groups": 0,
+   "conflicting_share": 0.0
+  }
+ },
+ "f_prob_twins": {
+  "higgs Q_pair_max_p k=32": {
+   "alpha": 0.4090472829904197,
+   "se": 0.08409851892394946,
+   "t": -1.0815020070903878,
+   "seeds": 6
+  },
+  "higgs Q_pair_max_p k=n": {
+   "alpha": 0.08686330709870756,
+   "se": 0.06741833104014765,
+   "t": -6.127957879219368,
+   "seeds": 6
+  },
+  "higgs Q_pair_p k=32": {
+   "alpha": 0.406430615319948,
+   "se": 0.09996539878606503,
+   "t": -0.9360177202943882,
+   "seeds": 6
+  },
+  "higgs Q_pair_p k=n": {
+   "alpha": 0.39986050590620886,
+   "se": 0.10584817397896105,
+   "t": -0.9460672804208733,
+   "seeds": 6
+  },
+  "magic Q_pair_max_p k=32": {
+   "alpha": 0.5407535610863031,
+   "se": 0.047332236955724215,
+   "t": 0.8610106706857115,
+   "seeds": 6
+  },
+  "magic Q_pair_max_p k=n": {
+   "alpha": 0.2891568950225582,
+   "se": 0.04540302771272725,
+   "t": -4.643811560574381,
+   "seeds": 6
+  },
+  "magic Q_pair_p k=32": {
+   "alpha": 0.5335656350197092,
+   "se": 0.05336226422287318,
+   "t": 0.6290144451052295,
+   "seeds": 6
+  },
+  "magic Q_pair_p k=n": {
+   "alpha": 0.521551316775608,
+   "se": 0.056833476506615285,
+   "t": 0.37920109942771896,
+   "seeds": 6
+  }
+ },
+ "g_knn_gaps": {
+  "5-NN higgs": {
+   "Q_pair": {
+    "alpha": 0.8631534837259478,
+    "se": 0.1449852726400561,
+    "t": 2.504761187900245,
+    "seeds": 6
+   },
+   "Q_pair_max": {
+    "alpha": -0.17009851129364276,
+    "se": 0.06351905996235613,
+    "t": -10.54956593644127,
+    "seeds": 6
+   }
+  },
+  "5-NN magic": {
+   "Q_pair": {
+    "alpha": 1.2141949003773844,
+    "se": 0.08927131096591351,
+    "t": 8.000273465795587,
+    "seeds": 6
+   },
+   "Q_pair_max": {
+    "alpha": 0.14566333796969963,
+    "se": 0.09746918281178908,
+    "t": -3.6353712199938815,
+    "seeds": 6
+   }
+  },
+  "gaps": {
+   "higgs shipped Q_pair_max": {
+    "v25": 0.060865771055017504,
+    "v25_se": 0.0995122855347019,
+    "knn": -0.17009851129364276,
+    "knn_se": 0.06351905996235613,
+    "gap_pooled_se": 1.9563856633118644
+   },
+   "higgs shipped Q_pair": {
+    "v25": 0.3686083734368879,
+    "v25_se": 0.13154672321269684,
+    "knn": 0.8631534837259478,
+    "knn_se": 0.1449852726400561,
+    "gap_pooled_se": 2.5261742417913133
+   },
+   "higgs supported Q_pair_max": {
+    "v25": 0.22033947258522835,
+    "v25_se": 0.13667084332603527,
+    "knn": -0.17009851129364276,
+    "knn_se": 0.06351905996235613,
+    "gap_pooled_se": 2.590652526030524
+   },
+   "higgs supported Q_pair": {
+    "v25": 0.5608085572183963,
+    "v25_se": 0.14105541320164314,
+    "knn": 0.8631534837259478,
+    "knn_se": 0.1449852726400561,
+    "gap_pooled_se": 1.494682289971966
+   },
+   "magic shipped Q_pair_max": {
+    "v25": 0.034277595665187295,
+    "v25_se": 0.022016869330622135,
+    "knn": 0.14566333796969963,
+    "knn_se": 0.09746918281178908,
+    "gap_pooled_se": 1.1146946427710986
+   },
+   "magic shipped Q_pair": {
+    "v25": 0.27188701951637184,
+    "v25_se": 0.04166489192209817,
+    "knn": 1.2141949003773844,
+    "knn_se": 0.08927131096591351,
+    "gap_pooled_se": 9.565059277949366
+   },
+   "magic supported Q_pair_max": {
+    "v25": 0.21639367827319064,
+    "v25_se": 0.05641994109976033,
+    "knn": 0.14566333796969963,
+    "knn_se": 0.09746918281178908,
+    "gap_pooled_se": 0.6280395935498402
+   },
+   "magic supported Q_pair": {
+    "v25": 0.7998598892638329,
+    "v25_se": 0.06442452795994924,
+    "knn": 1.2141949003773844,
+    "knn_se": 0.08927131096591351,
+    "gap_pooled_se": 3.7635903940900617
+   }
+  }
+ },
+ "h_pins": {
+  ".venv": "2.11.0",
+  ".venv-tabpfn": "2.13.0",
+  ".venv-tabfm": "2.13.0",
+  ".venv-mitra": "2.9.1",
+  ".venv-tabpfn-v1": "2.5.1",
+  "v3_state_dict_count": "53158145 510 ['state_dict', 'optimizer_state', 'scaler_state', 'config', 'architecture_name', 'inference_config']"
+ },
+ "i_levels": {
+  "v2.5": {
+   "1024": 0.09532122218176874,
+   "8192": 0.08487616145900397,
+   "16384": 0.07357325894834457,
+   "32768": 0.06018100648952109
+  },
+  "logreg": {
+   "1024": 0.07566597696390828,
+   "8192": 0.026315760245373236,
+   "16384": 0.01873623095368836,
+   "32768": 0.01267281609111532
+  }
+ }
+}

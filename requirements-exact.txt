@@ -1,0 +1,8 @@
+# Registered CPU measurement and its integration tests, Python 3.12.
+-r requirements-analysis.txt
+xgboost==3.2.0
+scikit-learn==1.8.0
+pandas==3.0.2
+pyarrow==24.0.0
+openml==0.15.1
+pytest==9.0.3

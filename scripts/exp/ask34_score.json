@@ -1,0 +1,201 @@
+{
+ "ask3": {
+  "slope": -0.30081722036140685,
+  "cells": [
+   64,
+   128,
+   256,
+   512,
+   1024
+  ]
+ },
+ "predictions": {
+  "P3.1": {
+   "text": "Mitra-magic slope > -0.5 (non-attainment)",
+   "slope": -0.30081722036140685,
+   "cells": 5,
+   "outcome": "HIT"
+  },
+  "P3.2": {
+   "text": "all 5 cells unconfounded (V >= 3F)",
+   "unconfounded": 5,
+   "outcome": "HIT"
+  },
+  "P3.3": {
+   "text": "|slope_magic - slope_higgs| < 0.25",
+   "slope_magic": -0.30081722036140685,
+   "slope_higgs": -0.05601871191713667,
+   "diff": 0.24479850844427017,
+   "outcome": "HIT"
+  },
+  "P4.1": {
+   "text": "every rerun cell reproduces production sd_mean within 1e-3 relative",
+   "per_arm": {
+    "v25-higgs": {
+     "worst": 0.0,
+     "per_n": {
+      "64": 0.0,
+      "128": 0.0,
+      "256": 0.0,
+      "512": 0.0,
+      "1024": 0.0
+     },
+     "ok": true
+    },
+    "v25-magic": {
+     "worst": 0.0,
+     "per_n": {
+      "64": 0.0,
+      "128": 0.0,
+      "256": 0.0,
+      "512": 0.0,
+      "1024": 0.0
+     },
+     "ok": true
+    },
+    "v3-higgs": {
+     "worst": 0.0,
+     "per_n": {
+      "64": 0.0,
+      "128": 0.0,
+      "256": 0.0,
+      "512": 0.0,
+      "1024": 0.0
+     },
+     "ok": true
+    },
+    "mitra-higgs": {
+     "worst": 0.0,
+     "per_n": {
+      "64": 0.0,
+      "128": 0.0,
+      "256": 0.0,
+      "512": 0.0,
+      "1024": 0.0
+     },
+     "ok": true
+    },
+    "tabicl-higgs": {
+     "worst": 1.1753225741182578e-06,
+     "per_n": {
+      "64": 8.762951164689861e-07,
+      "128": 5.752174440767493e-08,
+      "256": 1.1684153720271722e-06,
+      "512": 1.1753225741182578e-06,
+      "1024": 1.1376052121427324e-06
+     },
+     "ok": true
+    },
+    "g8full-higgs": {
+     "worst": 0.0,
+     "per_n": {
+      "64": 0.0,
+      "128": 0.0,
+      "256": 0.0,
+      "512": 0.0,
+      "1024": 0.0
+     },
+     "ok": true
+    }
+   },
+   "outcome": "HIT"
+  },
+  "P4.2": {
+   "text": "v25-magic paired support CI above -0.5",
+   "ci": [
+    -0.371427428904898,
+    -0.3049500179932375
+   ],
+   "point": -0.3383517009566997,
+   "p_attain": 0.0,
+   "outcome": "HIT"
+  },
+  "P4.3a": {
+   "text": "v25-higgs paired support CI above -0.5",
+   "ci": [
+    -0.1613416852056888,
+    -0.07225252852315595
+   ],
+   "point": -0.11872533087314725,
+   "p_attain": 0.0,
+   "outcome": "HIT"
+  },
+  "P4.3b": {
+   "text": "mitra-higgs paired support CI above -0.5",
+   "ci": [
+    -0.11486881885128777,
+    0.015533630074868495
+   ],
+   "point": -0.05601871191713667,
+   "p_attain": 0.0,
+   "outcome": "HIT"
+  },
+  "P4.3c": {
+   "text": "tabicl-higgs paired support CI above -0.5",
+   "ci": [
+    -0.31493421562320395,
+    -0.23993295073468338
+   ],
+   "point": -0.27638357411096676,
+   "p_attain": 0.0,
+   "outcome": "HIT"
+  },
+  "P4.4": {
+   "text": "v3-higgs paired support CI above -0.5",
+   "ci": [
+    -0.14585688743502065,
+    -0.04429679956045278
+   ],
+   "point": -0.10004642309750382,
+   "p_attain": 0.0,
+   "outcome": "HIT"
+  },
+  "P4.5": {
+   "text": "g8full-higgs paired support CI contains -0.5",
+   "ci": [
+    -0.5955685418311939,
+    -0.4072422677266677
+   ],
+   "point": -0.5024201959868826,
+   "p_attain": 0.512,
+   "outcome": "HIT"
+  },
+  "P4.6": {
+   "text": "ask-A contract: raw per-support probabilities with seeds and indices, >= 24 draws in every flagship cell",
+   "per_arm": {
+    "v25-higgs": {
+     "fields": true,
+     "min_draws": 48,
+     "flagship": true
+    },
+    "v25-magic": {
+     "fields": true,
+     "min_draws": 48,
+     "flagship": true
+    },
+    "v3-higgs": {
+     "fields": true,
+     "min_draws": 24,
+     "flagship": false
+    },
+    "mitra-higgs": {
+     "fields": true,
+     "min_draws": 24,
+     "flagship": true
+    },
+    "tabicl-higgs": {
+     "fields": true,
+     "min_draws": 24,
+     "flagship": false
+    },
+    "g8full-higgs": {
+     "fields": true,
+     "min_draws": 24,
+     "flagship": false
+    }
+   },
+   "outcome": "HIT"
+  }
+ },
+ "halts": []
+}

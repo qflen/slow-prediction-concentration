@@ -1,0 +1,294 @@
+{
+  "historical_schedules_checked": 72,
+  "intended_grid_schedules_checked": 48,
+  "intended_grid": [
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 64,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 128,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 128,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 128,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 128,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 128,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 128,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 256,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 256,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 256,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 256,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 256,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 256,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 512,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 512,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 512,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 512,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 512,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "higgs",
+      "n": 512,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 64,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 128,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 128,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 128,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 128,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 128,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 128,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 256,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 256,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 256,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 256,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 256,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 256,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 512,
+      "seed": 0,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 512,
+      "seed": 1,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 512,
+      "seed": 2,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 512,
+      "seed": 3,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 512,
+      "seed": 4,
+      "deletion_schedule_matches_historical": true
+    },
+    {
+      "dataset": "magic",
+      "n": 512,
+      "seed": 5,
+      "deletion_schedule_matches_historical": true
+    }
+  ]
+}

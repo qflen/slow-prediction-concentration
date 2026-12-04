@@ -1,0 +1,78 @@
+Traceback (most recent call last):
+  File "/experiment/code/run_common_query.py", line 288, in run_cell
+    rp, rmargin, rtrace = predict(X[reorder], y[reorder], f'reordered_base_{j:02d}', mode)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/code/run_common_query.py", line 268, in predict
+    return call_model(clf, hooks, X, y, values['X_query'], attempt, label,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/code/run_common_query.py", line 172, in call_model
+    raw = np.asarray(clf.predict_proba(Xq))
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/classifier.py", line 1459, in predict_proba
+    return self._predict_proba(X)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/anonymous-user/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/classifier.py", line 1473, in _predict_proba
+    self._raw_predict(X, return_logits=False).float().detach().cpu().numpy()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/classifier.py", line 1385, in _raw_predict
+    return self.forward(
+           ^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/classifier.py", line 1719, in forward
+    for output, config in tqdm(
+                          ^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tqdm/std.py", line 1175, in __iter__
+    yield from iterable
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/inference.py", line 752, in iter_outputs
+    for output, ensemble_member in zip(
+                                   ^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/inference.py", line 70, in __next__
+    value = next(self._inner)
+            ^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/parallel_execute.py", line 86, in parallel_execute
+    yield from _execute_in_current_thread(devices[0], functions)
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/parallel_execute.py", line 97, in _execute_in_current_thread
+    yield function(device=device)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/inference.py", line 811, in _call_model
+    return model(
+           ^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/architectures/tabpfn_v2_5.py", line 861, in forward
+    x_BRCD, _ = block(
+                ^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/architectures/tabpfn_v2_5.py", line 498, in forward
+    x_BRCE = chunked_evaluate_maybe_inplace(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/architectures/shared/chunked_evaluate.py", line 49, in chunked_evaluate_maybe_inplace
+    result = f(x.flatten(0, batch_dims - 1), *args, **kwargs).view(x.shape)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/tabpfn/architectures/tabpfn_v2_5.py", line 327, in forward
+    return super().forward(input)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/modules/normalization.py", line 228, in forward
+    return F.layer_norm(
+           ^^^^^^^^^^^^^
+  File "/experiment/env/lib/python3.12/site-packages/torch/nn/functional.py", line 2993, in layer_norm
+    return torch.layer_norm(
+           ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

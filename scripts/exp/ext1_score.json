@@ -1,0 +1,417 @@
+{
+ "v25-higgs": {
+  "arm": "v25-higgs",
+  "cells": [
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   8192
+  ],
+  "reps": [
+   48
+  ],
+  "repro_max_rel": 0.0,
+  "repro_per_cell": [
+   [
+    64,
+    0.0
+   ],
+   [
+    128,
+    0.0
+   ],
+   [
+    256,
+    0.0
+   ],
+   [
+    512,
+    0.0
+   ],
+   [
+    1024,
+    0.0
+   ]
+  ],
+  "repro_pass": true,
+  "n_unconf": 8,
+  "confounded_cells": [],
+  "ext_cells_unconf": [
+   2048,
+   4096,
+   8192
+  ],
+  "ext_all_unconf": true,
+  "ext_slope": -0.12339233558242028,
+  "ext_ci95": [
+   -0.1498990291782408,
+   -0.09890402865231425
+  ],
+  "ext_p_attain": 0.0,
+  "ext_cells_fit": [
+   1024,
+   2048,
+   4096,
+   8192
+  ],
+  "ext_redrawn": 0,
+  "full_slope": -0.1258265570823344,
+  "full_ci95": [
+   -0.1464203940843445,
+   -0.1034486601286136
+  ],
+  "full_p_attain": 0.0,
+  "V_by_n": [
+   [
+    64,
+    0.134
+   ],
+   [
+    128,
+    0.13324
+   ],
+   [
+    256,
+    0.12215
+   ],
+   [
+    512,
+    0.10682
+   ],
+   [
+    1024,
+    0.09917
+   ],
+   [
+    2048,
+    0.08952
+   ],
+   [
+    4096,
+    0.08217
+   ],
+   [
+    8192,
+    0.07673
+   ]
+  ],
+  "minVF": 9.588770274121355
+ },
+ "v25-magic": {
+  "arm": "v25-magic",
+  "cells": [
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   8192
+  ],
+  "reps": [
+   48
+  ],
+  "repro_max_rel": 0.0,
+  "repro_per_cell": [
+   [
+    64,
+    0.0
+   ],
+   [
+    128,
+    0.0
+   ],
+   [
+    256,
+    0.0
+   ],
+   [
+    512,
+    0.0
+   ],
+   [
+    1024,
+    0.0
+   ]
+  ],
+  "repro_pass": true,
+  "n_unconf": 8,
+  "confounded_cells": [],
+  "ext_cells_unconf": [
+   2048,
+   4096,
+   8192
+  ],
+  "ext_all_unconf": true,
+  "ext_slope": -0.5083546350167837,
+  "ext_ci95": [
+   -0.5448221800077779,
+   -0.47034401560502814
+  ],
+  "ext_p_attain": 0.6578,
+  "ext_cells_fit": [
+   1024,
+   2048,
+   4096,
+   8192
+  ],
+  "ext_redrawn": 0,
+  "full_slope": -0.38385721884587354,
+  "full_ci95": [
+   -0.4001704711375502,
+   -0.36707256343101285
+  ],
+  "full_p_attain": 0.0,
+  "V_by_n": [
+   [
+    64,
+    0.13486
+   ],
+   [
+    128,
+    0.12158
+   ],
+   [
+    256,
+    0.08673
+   ],
+   [
+    512,
+    0.06519
+   ],
+   [
+    1024,
+    0.05701
+   ],
+   [
+    2048,
+    0.04452
+   ],
+   [
+    4096,
+    0.03126
+   ],
+   [
+    8192,
+    0.01982
+   ]
+  ],
+  "minVF": 208.16716200906075
+ },
+ "tabicl-higgs": {
+  "arm": "tabicl-higgs",
+  "cells": [
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096
+  ],
+  "reps": [
+   24
+  ],
+  "repro_max_rel": 0.0,
+  "repro_per_cell": [
+   [
+    64,
+    0.0
+   ],
+   [
+    128,
+    0.0
+   ],
+   [
+    256,
+    0.0
+   ],
+   [
+    512,
+    0.0
+   ],
+   [
+    1024,
+    0.0
+   ]
+  ],
+  "repro_pass": true,
+  "n_unconf": 7,
+  "confounded_cells": [],
+  "ext_cells_unconf": [
+   2048,
+   4096
+  ],
+  "ext_all_unconf": true,
+  "ext_slope": -0.12454098291453433,
+  "ext_ci95": [
+   -0.18414374238486994,
+   -0.066447029208141
+  ],
+  "ext_p_attain": 0.0,
+  "ext_cells_fit": [
+   1024,
+   2048,
+   4096
+  ],
+  "ext_redrawn": 0,
+  "full_slope": -0.22062585855167413,
+  "full_ci95": [
+   -0.24026916483893374,
+   -0.2014859978182785
+  ],
+  "full_p_attain": 0.0,
+  "V_by_n": [
+   [
+    64,
+    0.19546
+   ],
+   [
+    128,
+    0.17196
+   ],
+   [
+    256,
+    0.14377
+   ],
+   [
+    512,
+    0.10163
+   ],
+   [
+    1024,
+    0.09755
+   ],
+   [
+    2048,
+    0.09016
+   ],
+   [
+    4096,
+    0.08208
+   ]
+  ],
+  "minVF": 71335.21236056152
+ },
+ "mitra-higgs": {
+  "arm": "mitra-higgs",
+  "cells": [
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "reps": [
+   24
+  ],
+  "repro_max_rel": 0.0,
+  "repro_per_cell": [
+   [
+    64,
+    0.0
+   ],
+   [
+    128,
+    0.0
+   ],
+   [
+    256,
+    0.0
+   ],
+   [
+    512,
+    0.0
+   ],
+   [
+    1024,
+    0.0
+   ]
+  ],
+  "repro_pass": true,
+  "n_unconf": 6,
+  "confounded_cells": [],
+  "ext_cells_unconf": [
+   2048
+  ],
+  "ext_all_unconf": true,
+  "ext_slope": null,
+  "note": "fewer than 3 unconfounded extended-window cells: INCONCLUSIVE per registration",
+  "full_slope": -0.11983784164193799,
+  "full_ci95": [
+   -0.16338559801500835,
+   -0.06520612124511337
+  ],
+  "full_p_attain": 0.0,
+  "V_by_n": [
+   [
+    64,
+    0.09568
+   ],
+   [
+    128,
+    0.11695
+   ],
+   [
+    256,
+    0.11652
+   ],
+   [
+    512,
+    0.09583
+   ],
+   [
+    1024,
+    0.08705
+   ],
+   [
+    2048,
+    0.06641
+   ]
+  ],
+  "minVF": 111610.90770116463
+ },
+ "_units": [
+  {
+   "id": "E1",
+   "desc": "v25-higgs ext slope > -0.5",
+   "outcome": "HIT"
+  },
+  {
+   "id": "E3",
+   "desc": "v25-higgs ext CI entirely above -0.5",
+   "outcome": "HIT"
+  },
+  {
+   "id": "E2",
+   "desc": "v25-magic ext slope > -0.5",
+   "outcome": "MISS"
+  },
+  {
+   "id": "E4",
+   "desc": "v25-magic ext CI entirely above -0.5",
+   "outcome": "MISS"
+  },
+  {
+   "id": "E5",
+   "desc": "every v2.5 extension cell (n>=2048) unconfounded",
+   "outcome": "HIT"
+  },
+  {
+   "id": "E6",
+   "desc": "both v2.5 reproduction gates <= 1e-3",
+   "outcome": "HIT"
+  },
+  {
+   "id": "E7",
+   "desc": "tabicl-higgs ext slope > -0.5",
+   "outcome": "HIT"
+  }
+ ]
+}

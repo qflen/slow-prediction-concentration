@@ -1,0 +1,7 @@
+n=1024 raw=0.0702 corrected=0.0684 mc_floor=0.0152 9s
+n=2048 raw=0.0590 corrected=0.0569 mc_floor=0.0150 20s
+n=4096 raw=0.0523 corrected=0.0499 mc_floor=0.0149 39s
+n=8192 raw=0.0464 corrected=0.0437 mc_floor=0.0148 77s
+n=16384 raw=0.0421 corrected=0.0391 mc_floor=0.0147 158s
+slopes: raw -0.182  corrected -0.199
+corrected slope 95% boot [-0.269 -0.145]

@@ -1,0 +1,1302 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 0,
+  "uncertainty": "support-only; fixed queries",
+  "configuration": "XGBoost exact-tree, 3.2.0, local CPU",
+  "cells": [
+    {
+      "n": 1024,
+      "R": 48,
+      "spread": 0.1555497039405181,
+      "floor": 0.0,
+      "ratio": "inf",
+      "legacy_ratio": 155549703940.5181,
+      "eligible": true,
+      "accuracy": 0.6596249999999999,
+      "accuracy_sd": 0.01125277743492692,
+      "accuracy_ci_low": 0.6502174426379583,
+      "accuracy_ci_high": 0.6690325573620415
+    },
+    {
+      "n": 2048,
+      "R": 48,
+      "spread": 0.11981783683165194,
+      "floor": 0.0,
+      "ratio": "inf",
+      "legacy_ratio": 119817836831.65195,
+      "eligible": true,
+      "accuracy": 0.6806875,
+      "accuracy_sd": 0.006070640705183305,
+      "accuracy_ci_low": 0.6756123173627698,
+      "accuracy_ci_high": 0.6857626826372302
+    },
+    {
+      "n": 4096,
+      "R": 48,
+      "spread": 0.09258143382288031,
+      "floor": 0.0,
+      "ratio": "inf",
+      "legacy_ratio": 92581433822.88031,
+      "eligible": true,
+      "accuracy": 0.696125,
+      "accuracy_sd": 0.008891207534894856,
+      "accuracy_ci_low": 0.6886917644822762,
+      "accuracy_ci_high": 0.7035582355177238
+    },
+    {
+      "n": 8192,
+      "R": 48,
+      "spread": 0.06982850742854209,
+      "floor": 0.0,
+      "ratio": "inf",
+      "legacy_ratio": 69828507428.54208,
+      "eligible": true,
+      "accuracy": 0.70075,
+      "accuracy_sd": 0.00760169154107915,
+      "accuracy_ci_low": 0.6943948268318823,
+      "accuracy_ci_high": 0.7071051731681177
+    },
+    {
+      "n": 16384,
+      "R": 24,
+      "spread": 0.05670083646693534,
+      "floor": 0.0,
+      "ratio": "inf",
+      "legacy_ratio": 56700836466.93534,
+      "eligible": true,
+      "accuracy": 0.7113125,
+      "accuracy_sd": 0.007610788864687886,
+      "accuracy_ci_low": 0.7049497212790145,
+      "accuracy_ci_high": 0.7176752787209856
+    },
+    {
+      "n": 32768,
+      "R": 16,
+      "spread": 0.04442628266412488,
+      "floor": 0.0,
+      "ratio": "inf",
+      "legacy_ratio": 44426282664.12488,
+      "eligible": true,
+      "accuracy": 0.7161875,
+      "accuracy_sd": 0.00522314560394406,
+      "accuracy_ci_low": 0.7118208409983845,
+      "accuracy_ci_high": 0.7205541590016155
+    }
+  ],
+  "windows": [
+    {
+      "n_min": 1024,
+      "n_max": 8192,
+      "excluded_sizes": [],
+      "eligible": true,
+      "n_cells": 4,
+      "ns": [
+        1024,
+        2048,
+        4096,
+        8192
+      ],
+      "R_per_cell": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "paired_resampling": true,
+      "point": -0.38385107060146806,
+      "ci": [
+        -0.40197960955284984,
+        -0.3645023156992204
+      ],
+      "p_attain": 0.0,
+      "redrawn": 0,
+      "attains": false,
+      "resolved": true,
+      "status": "short, resolved"
+    },
+    {
+      "n_min": 1024,
+      "n_max": 16384,
+      "excluded_sizes": [],
+      "eligible": true,
+      "n_cells": 5,
+      "ns": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384
+      ],
+      "R_per_cell": [
+        48,
+        48,
+        48,
+        48,
+        24
+      ],
+      "paired_resampling": false,
+      "point": -0.3690822102867713,
+      "ci": [
+        -0.38981123688720265,
+        -0.35861356747842255
+      ],
+      "p_attain": 0.0,
+      "redrawn": 0,
+      "attains": false,
+      "resolved": true,
+      "status": "short, resolved"
+    },
+    {
+      "n_min": 1024,
+      "n_max": 32768,
+      "excluded_sizes": [],
+      "eligible": true,
+      "n_cells": 6,
+      "ns": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "R_per_cell": [
+        48,
+        48,
+        48,
+        48,
+        24,
+        16
+      ],
+      "paired_resampling": false,
+      "point": -0.36241601849889826,
+      "ci": [
+        -0.3895727381111491,
+        -0.3554959470915137
+      ],
+      "p_attain": 0.0,
+      "redrawn": 0,
+      "attains": false,
+      "resolved": true,
+      "status": "short, resolved"
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "checkpoint": "dh-mitra-higgs",
+      "n_min": 1024,
+      "n_max": 8192,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192
+      ],
+      "draw_counts": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "slope_exact": -0.39358387620075397,
+      "slope_checkpoint": -0.42760330737256746,
+      "difference": -0.0340194311718135,
+      "ci_low": -0.07265215459971076,
+      "ci_high": 0.0042543218224989025,
+      "redrawn": 0,
+      "verdict": "LEVEL"
+    },
+    {
+      "checkpoint": "rh-tabicl-dh-higgs",
+      "n_min": 1024,
+      "n_max": 16384,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384
+      ],
+      "draw_counts": [
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "slope_exact": -0.37259692458273136,
+      "slope_checkpoint": -0.10047397212052958,
+      "difference": 0.27212295246220175,
+      "ci_low": 0.24928279826862534,
+      "ci_high": 0.2937355464375373,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    },
+    {
+      "checkpoint": "rh-tabicl-dh-higgs",
+      "n_min": 1024,
+      "n_max": 32768,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "draw_counts": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        16
+      ],
+      "slope_exact": -0.36365203323734235,
+      "slope_checkpoint": -0.10891199985661151,
+      "difference": 0.2547400333807308,
+      "ci_low": 0.23433223401618414,
+      "ci_high": 0.2753493249103223,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    },
+    {
+      "checkpoint": "dh-v25-higgs",
+      "n_min": 1024,
+      "n_max": 16384,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384
+      ],
+      "draw_counts": [
+        48,
+        48,
+        48,
+        48,
+        24
+      ],
+      "slope_exact": -0.3690822102867713,
+      "slope_checkpoint": -0.08206469695903305,
+      "difference": 0.2870175133277382,
+      "ci_low": 0.26622813277166635,
+      "ci_high": 0.3080294501955148,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    },
+    {
+      "checkpoint": "dh-v25-higgs",
+      "n_min": 1024,
+      "n_max": 32768,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "draw_counts": [
+        48,
+        48,
+        48,
+        48,
+        24,
+        16
+      ],
+      "slope_exact": -0.36241601849889826,
+      "slope_checkpoint": -0.11961769556480369,
+      "difference": 0.2427983229340946,
+      "ci_low": 0.21887843341772825,
+      "ci_high": 0.2653632897203632,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    },
+    {
+      "checkpoint": "rh-v3-dh-higgs",
+      "n_min": 1024,
+      "n_max": 16384,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384
+      ],
+      "draw_counts": [
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "slope_exact": -0.37259692458273136,
+      "slope_checkpoint": -0.140745741948892,
+      "difference": 0.23185118263383936,
+      "ci_low": 0.20502244271406278,
+      "ci_high": 0.2570974196081441,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    },
+    {
+      "checkpoint": "rh-v3-dh-higgs",
+      "n_min": 1024,
+      "n_max": 32768,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "draw_counts": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        16
+      ],
+      "slope_exact": -0.36365203323734235,
+      "slope_checkpoint": -0.12814769573168472,
+      "difference": 0.23550433750565763,
+      "ci_low": 0.2122790303429455,
+      "ci_high": 0.2584872257334134,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    },
+    {
+      "checkpoint": "rh-v1-dh-higgs",
+      "n_min": 1024,
+      "n_max": 16384,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384
+      ],
+      "draw_counts": [
+        48,
+        48,
+        48,
+        48,
+        24
+      ],
+      "slope_exact": -0.3690822102867713,
+      "slope_checkpoint": -0.40927118132685697,
+      "difference": -0.040188971040085675,
+      "ci_low": -0.06422187971890768,
+      "ci_high": -0.014988482711669372,
+      "redrawn": 0,
+      "verdict": "STEEPER"
+    },
+    {
+      "checkpoint": "rh-v1-dh-higgs",
+      "n_min": 1024,
+      "n_max": 32768,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "draw_counts": [
+        48,
+        48,
+        48,
+        48,
+        24,
+        16
+      ],
+      "slope_exact": -0.36241601849889826,
+      "slope_checkpoint": -0.42141549500644104,
+      "difference": -0.05899947650754278,
+      "ci_low": -0.0825567621722276,
+      "ci_high": -0.034653941656771166,
+      "redrawn": 0,
+      "verdict": "STEEPER"
+    },
+    {
+      "checkpoint": "rh-tabfm-dh-higgs",
+      "n_min": 1024,
+      "n_max": 16384,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384
+      ],
+      "draw_counts": [
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "slope_exact": -0.37259692458273136,
+      "slope_checkpoint": -0.12219754001527783,
+      "difference": 0.25039938456745353,
+      "ci_low": 0.2226632409374602,
+      "ci_high": 0.2764446652543358,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    },
+    {
+      "checkpoint": "rh-tabfm-dh-higgs",
+      "n_min": 1024,
+      "n_max": 32768,
+      "eligible": true,
+      "sizes": [
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "draw_counts": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        16
+      ],
+      "slope_exact": -0.36365203323734235,
+      "slope_checkpoint": -0.1295647524170712,
+      "difference": 0.23408728082027117,
+      "ci_low": 0.21040602813206308,
+      "ci_high": 0.25822371945341127,
+      "redrawn": 0,
+      "verdict": "FLATTER"
+    }
+  ],
+  "leave_one_size_out": [
+    {
+      "n_max": 8192,
+      "fits": [
+        {
+          "omitted_n": null,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            8192
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            48
+          ],
+          "query_count": 50,
+          "n_cells": 4,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            8192
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            48
+          ],
+          "paired_resampling": true,
+          "point": -0.38385107060146806,
+          "ci": [
+            -0.40197960955284984,
+            -0.3645023156992204
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.0
+        },
+        {
+          "omitted_n": 1024,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            2048,
+            4096,
+            8192
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48
+          ],
+          "query_count": 50,
+          "n_cells": 3,
+          "ns": [
+            2048,
+            4096,
+            8192
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48
+          ],
+          "paired_resampling": true,
+          "point": -0.3894773259429289,
+          "ci": [
+            -0.4177006427819242,
+            -0.36237150589979744
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": -0.0056262553414608285
+        },
+        {
+          "omitted_n": 2048,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            4096,
+            8192
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48
+          ],
+          "query_count": 50,
+          "n_cells": 3,
+          "ns": [
+            1024,
+            4096,
+            8192
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48
+          ],
+          "paired_resampling": true,
+          "point": -0.3836093764596661,
+          "ci": [
+            -0.4026786067192981,
+            -0.36301437762292743
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.00024169414180197357
+        },
+        {
+          "omitted_n": 4096,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            8192
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48
+          ],
+          "query_count": 50,
+          "n_cells": 3,
+          "ns": [
+            1024,
+            2048,
+            8192
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48
+          ],
+          "paired_resampling": true,
+          "point": -0.3857789346070603,
+          "ci": [
+            -0.4052172141519966,
+            -0.36579430735146035
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": -0.0019278640055922502
+        },
+        {
+          "omitted_n": 8192,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48
+          ],
+          "query_count": 50,
+          "n_cells": 3,
+          "ns": [
+            1024,
+            2048,
+            4096
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48
+          ],
+          "paired_resampling": true,
+          "point": -0.3742904189111618,
+          "ci": [
+            -0.4011065893638464,
+            -0.3453490408195416
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.009560651690306232
+        }
+      ]
+    },
+    {
+      "n_max": 16384,
+      "fits": [
+        {
+          "omitted_n": null,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            8192,
+            16384
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            48,
+            24
+          ],
+          "query_count": 50,
+          "n_cells": 5,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            8192,
+            16384
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            48,
+            24
+          ],
+          "paired_resampling": false,
+          "point": -0.3690822102867713,
+          "ci": [
+            -0.38981123688720265,
+            -0.35861356747842255
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.0
+        },
+        {
+          "omitted_n": 1024,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            2048,
+            4096,
+            8192,
+            16384
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "query_count": 50,
+          "n_cells": 4,
+          "ns": [
+            2048,
+            4096,
+            8192,
+            16384
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "paired_resampling": false,
+          "point": -0.36451090780015283,
+          "ci": [
+            -0.3952046658867654,
+            -0.35101962992149516
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.004571302486618467
+        },
+        {
+          "omitted_n": 2048,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            4096,
+            8192,
+            16384
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "query_count": 50,
+          "n_cells": 4,
+          "ns": [
+            1024,
+            4096,
+            8192,
+            16384
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "paired_resampling": false,
+          "point": -0.36884051614496965,
+          "ci": [
+            -0.3903268445553737,
+            -0.3569897444542516
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.0002416941418016405
+        },
+        {
+          "omitted_n": 4096,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            8192,
+            16384
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "query_count": 50,
+          "n_cells": 4,
+          "ns": [
+            1024,
+            2048,
+            8192,
+            16384
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "paired_resampling": false,
+          "point": -0.3690822102867713,
+          "ci": [
+            -0.3898383339577456,
+            -0.35830507313061755
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.0
+        },
+        {
+          "omitted_n": 8192,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            16384
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "query_count": 50,
+          "n_cells": 4,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            16384
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24
+          ],
+          "paired_resampling": false,
+          "point": -0.3634967285268142,
+          "ci": [
+            -0.38814405380651085,
+            -0.3527011500592518
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.0055854817599571005
+        },
+        {
+          "omitted_n": 16384,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            8192
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            48
+          ],
+          "query_count": 50,
+          "n_cells": 4,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            8192
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            48
+          ],
+          "paired_resampling": true,
+          "point": -0.38385107060146806,
+          "ci": [
+            -0.40197960955284984,
+            -0.3645023156992204
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": -0.014768860314696763
+        }
+      ]
+    },
+    {
+      "n_max": 32768,
+      "fits": [
+        {
+          "omitted_n": null,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "query_count": 50,
+          "n_cells": 6,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "paired_resampling": false,
+          "point": -0.36241601849889826,
+          "ci": [
+            -0.3895727381111491,
+            -0.3554959470915137
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.0
+        },
+        {
+          "omitted_n": 1024,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            2048,
+            4096,
+            8192,
+            16384,
+            32768
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "query_count": 50,
+          "n_cells": 5,
+          "ns": [
+            2048,
+            4096,
+            8192,
+            16384,
+            32768
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "paired_resampling": false,
+          "point": -0.35700676029177864,
+          "ci": [
+            -0.39355106999699174,
+            -0.34781990514643796
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.005409258207119627
+        },
+        {
+          "omitted_n": 2048,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            4096,
+            8192,
+            16384,
+            32768
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "query_count": 50,
+          "n_cells": 5,
+          "ns": [
+            1024,
+            4096,
+            8192,
+            16384,
+            32768
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "paired_resampling": false,
+          "point": -0.36194000084623396,
+          "ci": [
+            -0.3896223190965122,
+            -0.35395738671852667
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.00047601765266430673
+        },
+        {
+          "omitted_n": 4096,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            8192,
+            16384,
+            32768
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "query_count": 50,
+          "n_cells": 5,
+          "ns": [
+            1024,
+            2048,
+            8192,
+            16384,
+            32768
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "paired_resampling": false,
+          "point": -0.3626154815268326,
+          "ci": [
+            -0.38902218107510306,
+            -0.35570243361439
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": -0.00019946302793433235
+        },
+        {
+          "omitted_n": 8192,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            16384,
+            32768
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "query_count": 50,
+          "n_cells": 5,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            16384,
+            32768
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            24,
+            16
+          ],
+          "paired_resampling": false,
+          "point": -0.36066455250007906,
+          "ci": [
+            -0.38910265429938407,
+            -0.3537804496853823
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": 0.0017514659988192016
+        },
+        {
+          "omitted_n": 16384,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            8192,
+            32768
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            48,
+            16
+          ],
+          "query_count": 50,
+          "n_cells": 5,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            8192,
+            32768
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            48,
+            16
+          ],
+          "paired_resampling": false,
+          "point": -0.36384643583343307,
+          "ci": [
+            -0.3955576962787527,
+            -0.3538073316992592
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": -0.001430417334534806
+        },
+        {
+          "omitted_n": 32768,
+          "omitted_was_floor_excluded": false,
+          "included_sizes": [
+            1024,
+            2048,
+            4096,
+            8192,
+            16384
+          ],
+          "excluded_sizes": [],
+          "draw_counts": [
+            48,
+            48,
+            48,
+            48,
+            24
+          ],
+          "query_count": 50,
+          "n_cells": 5,
+          "ns": [
+            1024,
+            2048,
+            4096,
+            8192,
+            16384
+          ],
+          "R_per_cell": [
+            48,
+            48,
+            48,
+            48,
+            24
+          ],
+          "paired_resampling": false,
+          "point": -0.3690822102867713,
+          "ci": [
+            -0.38981123688720265,
+            -0.35861356747842255
+          ],
+          "p_attain": 0.0,
+          "redrawn": 0,
+          "attains": false,
+          "resolved": true,
+          "status": "short, resolved",
+          "difference_from_full": -0.006666191787873033
+        }
+      ]
+    }
+  ]
+}

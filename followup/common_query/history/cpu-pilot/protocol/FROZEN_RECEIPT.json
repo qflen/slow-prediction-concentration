@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-09-21T02:30:28.225255+00:00",
+  "status": "recorded before first model call; local receipt is not independently witnessed preregistration",
+  "files": {
+    "protocol/PROTOCOL.md": "6c5ab187664393f3a1e825510c2230daf39b15bd84531006cb5105853882408b",
+    "protocol/historical-timing-profile.json": "31bdc5156bd6f3b5fef1470368f8ac3d872393c5904d9338af4fc0ee30d5181e",
+    "requirements.lock.txt": "f8f9dfdbac2a484b86739171ac1a2336363726374ee5a54913bc3610f17f64e0",
+    "code/run_common_query.py": "0555a76e5a044ab642da0ef334bddb9bd2e0d265232cd83f0e6e25f95cfb3ea4",
+    "code/common_query_arms.py": "c8549ac07580959f65e5767354c50bd0d60f1008f5d7198a3c3b4adaabd528ed",
+    "code/analyze_common_query.py": "d1a69da205806c5298a809550001f9a8e2fd8973270aee3a4985bee84cb61ec3",
+    "code/test_common_analysis.py": "86110c0222096abbe7211c93189899af94db0183b72f1cb2d29ecf308b6cd822",
+    "code/build_splits.py": "abdf1e5b48899e8e8d50111b9ee5b6cef1419591f38e79f8aca8f474939ac6e7"
+  }
+}

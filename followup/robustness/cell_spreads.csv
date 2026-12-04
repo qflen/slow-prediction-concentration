@@ -1,0 +1,61 @@
+model,matrix_source,n,R,Q,sd_mean,floor_ratio_recorded,path,support_indices_disjoint
+TabPFN v2.5,main50,1024,48,50,0.09532122218176874,32.96633302636011,runs/2026-08-22T1837_dh-v25-higgs/metrics.json,True
+TabPFN v2.5,main50,2048,48,50,0.08930707532404768,41.796020583222486,runs/2026-08-22T1837_dh-v25-higgs/metrics.json,True
+TabPFN v2.5,main50,4096,48,50,0.08668328006116521,42.39323307142526,runs/2026-08-22T1837_dh-v25-higgs/metrics.json,True
+TabPFN v2.5,main50,8192,48,50,0.08487616145900397,25.0732463002341,runs/2026-08-22T1837_dh-v25-higgs/metrics.json,True
+TabPFN v2.5,main50,16384,24,50,0.07357325894834457,61.54462944000414,runs/2026-08-22T1837_dh-v25-higgs/metrics.json,True
+TabPFN v2.5,accuracy2000,1024,8,2000,0.09798094706984593,not measured for 2000 queries,runs/2026-09-05T2317_ap-acc-dh-v25/metrics.json,True
+TabPFN v2.5,accuracy2000,2048,8,2000,0.08479651417554074,not measured for 2000 queries,runs/2026-09-05T2317_ap-acc-dh-v25/metrics.json,True
+TabPFN v2.5,accuracy2000,4096,8,2000,0.08234234334050515,not measured for 2000 queries,runs/2026-09-05T2317_ap-acc-dh-v25/metrics.json,True
+TabPFN v2.5,accuracy2000,8192,8,2000,0.07743189865657757,not measured for 2000 queries,runs/2026-09-05T2317_ap-acc-dh-v25/metrics.json,True
+TabPFN v2.5,accuracy2000,16384,8,2000,0.07031948945284351,not measured for 2000 queries,runs/2026-09-05T2317_ap-acc-dh-v25/metrics.json,True
+TabPFN v3,main50,1024,24,50,0.10790535832987301,14.925874358395609,runs/2026-09-05T0809_rh-v3-dh-higgs/metrics.json,True
+TabPFN v3,main50,2048,24,50,0.09196805908129113,14.964049483975653,runs/2026-09-05T0809_rh-v3-dh-higgs/metrics.json,True
+TabPFN v3,main50,4096,24,50,0.08357538644205534,12.612579001219792,runs/2026-09-05T0809_rh-v3-dh-higgs/metrics.json,True
+TabPFN v3,main50,8192,24,50,0.07785169919815481,13.05136586124823,runs/2026-09-05T0809_rh-v3-dh-higgs/metrics.json,True
+TabPFN v3,main50,16384,24,50,0.07200854296504598,14.705309627542583,runs/2026-09-05T0809_rh-v3-dh-higgs/metrics.json,True
+TabPFN v3,accuracy2000,1024,8,2000,0.1097191305312386,not measured for 2000 queries,runs/2026-09-05T2315_ap-acc-dh-v3/metrics.json,True
+TabPFN v3,accuracy2000,2048,8,2000,0.08819818839248011,not measured for 2000 queries,runs/2026-09-05T2315_ap-acc-dh-v3/metrics.json,True
+TabPFN v3,accuracy2000,4096,8,2000,0.07958371726980738,not measured for 2000 queries,runs/2026-09-05T2315_ap-acc-dh-v3/metrics.json,True
+TabPFN v3,accuracy2000,8192,8,2000,0.07336098197359141,not measured for 2000 queries,runs/2026-09-05T2315_ap-acc-dh-v3/metrics.json,True
+TabPFN v3,accuracy2000,16384,8,2000,0.06946028580062168,not measured for 2000 queries,runs/2026-09-05T2315_ap-acc-dh-v3/metrics.json,True
+TabICLv2,main50,1024,24,50,0.10144159809406215,80.44255740413058,runs/2026-09-05T0819_rh-tabicl-dh-higgs/metrics.json,True
+TabICLv2,main50,2048,24,50,0.08770272382795406,66.18803450454187,runs/2026-09-05T0819_rh-tabicl-dh-higgs/metrics.json,True
+TabICLv2,main50,4096,24,50,0.08825882102045063,49.20292742421439,runs/2026-09-05T0819_rh-tabicl-dh-higgs/metrics.json,True
+TabICLv2,main50,8192,24,50,0.08005725697873384,44.78673034490635,runs/2026-09-05T0819_rh-tabicl-dh-higgs/metrics.json,True
+TabICLv2,main50,16384,24,50,0.07495383760214797,36.60588224078033,runs/2026-09-05T0819_rh-tabicl-dh-higgs/metrics.json,True
+TabICLv2,accuracy2000,1024,8,2000,0.1044653158391023,not measured for 2000 queries,runs/2026-09-05T2345_ap-acc-dh-tabicl/metrics.json,True
+TabICLv2,accuracy2000,2048,8,2000,0.08808887154832584,not measured for 2000 queries,runs/2026-09-05T2345_ap-acc-dh-tabicl/metrics.json,True
+TabICLv2,accuracy2000,4096,8,2000,0.08229605689040306,not measured for 2000 queries,runs/2026-09-05T2345_ap-acc-dh-tabicl/metrics.json,True
+TabICLv2,accuracy2000,8192,8,2000,0.07647051575637664,not measured for 2000 queries,runs/2026-09-05T2345_ap-acc-dh-tabicl/metrics.json,True
+TabICLv2,accuracy2000,16384,8,2000,0.06924077106841943,not measured for 2000 queries,runs/2026-09-05T2345_ap-acc-dh-tabicl/metrics.json,True
+TabFM,main50,1024,24,50,0.10703147290934863,335337.8533986379,runs/2026-09-05T0832_rh-tabfm-dh-higgs/metrics.json,True
+TabFM,main50,2048,24,50,0.08451637557686213,185971.78748038114,runs/2026-09-05T0832_rh-tabfm-dh-higgs/metrics.json,True
+TabFM,main50,4096,24,50,0.08023608787133257,210318.3891550441,runs/2026-09-05T0832_rh-tabfm-dh-higgs/metrics.json,True
+TabFM,main50,8192,24,50,0.07622450215033692,207476.72117166725,runs/2026-09-05T0832_rh-tabfm-dh-higgs/metrics.json,True
+TabFM,main50,16384,24,50,0.07379195411395074,153817.7688334636,runs/2026-09-05T0832_rh-tabfm-dh-higgs/metrics.json,True
+TabFM,accuracy2000,1024,8,2000,0.10735264870287532,not measured for 2000 queries,runs/2026-09-05T2357_ap-acc-dh-tabfm/metrics.json,True
+TabFM,accuracy2000,2048,8,2000,0.08401515439533237,not measured for 2000 queries,runs/2026-09-05T2357_ap-acc-dh-tabfm/metrics.json,True
+TabFM,accuracy2000,4096,8,2000,0.07899454053550932,not measured for 2000 queries,runs/2026-09-05T2357_ap-acc-dh-tabfm/metrics.json,True
+TabFM,accuracy2000,8192,8,2000,0.0756548373125062,not measured for 2000 queries,runs/2026-09-05T2357_ap-acc-dh-tabfm/metrics.json,True
+TabFM,accuracy2000,16384,8,2000,0.07047085205489984,not measured for 2000 queries,runs/2026-09-05T2357_ap-acc-dh-tabfm/metrics.json,True
+logistic regression,main50,1024,48,50,0.07566597696390828,75665976963.90828,runs/2026-08-22T1648_dh-logreg-higgs/metrics.json,True
+logistic regression,main50,2048,48,50,0.05369834135866613,53698341358.66613,runs/2026-08-22T1648_dh-logreg-higgs/metrics.json,True
+logistic regression,main50,4096,48,50,0.03875038302714026,38750383027.14026,runs/2026-08-22T1648_dh-logreg-higgs/metrics.json,True
+logistic regression,main50,8192,48,50,0.026315760245373236,26315760245.373238,runs/2026-08-22T1648_dh-logreg-higgs/metrics.json,True
+logistic regression,main50,16384,48,50,0.01873623095368836,18736230953.688362,runs/2026-08-22T1648_dh-logreg-higgs/metrics.json,True
+logistic regression,accuracy2000,1024,8,2000,0.08073062933436406,not measured for 2000 queries,runs/2026-09-06T0023_ap-acc-dh-logreg/metrics.json,True
+logistic regression,accuracy2000,2048,8,2000,0.054276556558181525,not measured for 2000 queries,runs/2026-09-06T0023_ap-acc-dh-logreg/metrics.json,True
+logistic regression,accuracy2000,4096,8,2000,0.03697461845118522,not measured for 2000 queries,runs/2026-09-06T0023_ap-acc-dh-logreg/metrics.json,True
+logistic regression,accuracy2000,8192,8,2000,0.026508167168714177,not measured for 2000 queries,runs/2026-09-06T0023_ap-acc-dh-logreg/metrics.json,True
+logistic regression,accuracy2000,16384,8,2000,0.019770850402423983,not measured for 2000 queries,runs/2026-09-06T0023_ap-acc-dh-logreg/metrics.json,True
+exact-tree XGBoost,main50,1024,48,50,0.1555497039405181,155549703940.5181,runs/2026-09-21T0127_xgb-exact-dh-higgs/metrics.json,True
+exact-tree XGBoost,main50,2048,48,50,0.11981783683165194,119817836831.65195,runs/2026-09-21T0127_xgb-exact-dh-higgs/metrics.json,True
+exact-tree XGBoost,main50,4096,48,50,0.09258143382288031,92581433822.88031,runs/2026-09-21T0127_xgb-exact-dh-higgs/metrics.json,True
+exact-tree XGBoost,main50,8192,48,50,0.06982850742854209,69828507428.54208,runs/2026-09-21T0127_xgb-exact-dh-higgs/metrics.json,True
+exact-tree XGBoost,main50,16384,24,50,0.05670083646693534,56700836466.93534,runs/2026-09-21T0127_xgb-exact-dh-higgs/metrics.json,True
+exact-tree XGBoost,accuracy2000,1024,8,2000,0.1470959610668515,not measured for 2000 queries,runs/2026-09-21T0127_xgb-exact-dh-higgs/accuracy.json,True
+exact-tree XGBoost,accuracy2000,2048,8,2000,0.11152564576299517,not measured for 2000 queries,runs/2026-09-21T0127_xgb-exact-dh-higgs/accuracy.json,True
+exact-tree XGBoost,accuracy2000,4096,8,2000,0.08719103086246816,not measured for 2000 queries,runs/2026-09-21T0127_xgb-exact-dh-higgs/accuracy.json,True
+exact-tree XGBoost,accuracy2000,8192,8,2000,0.0670122445408586,not measured for 2000 queries,runs/2026-09-21T0127_xgb-exact-dh-higgs/accuracy.json,True
+exact-tree XGBoost,accuracy2000,16384,8,2000,0.05338251406904958,not measured for 2000 queries,runs/2026-09-21T0127_xgb-exact-dh-higgs/accuracy.json,True

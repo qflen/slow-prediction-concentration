@@ -1,0 +1,14 @@
+{
+  "delta": 0.0012499999999999992,
+  "SE": 0.000981795920519244,
+  "ci95": [
+    -0.0008710411337328097,
+    0.0033710411337328078
+  ],
+  "datasets": 14,
+  "cells": 336,
+  "unit": "accuracy fraction",
+  "uncertainty": "t interval over dataset mean paired differences, df=13",
+  "configuration": "TabPFN v2.5, one estimator; vendor-default ensemble not tested fingerprint-off",
+  "interpretation": "No measured accuracy loss; no equivalence test"
+}

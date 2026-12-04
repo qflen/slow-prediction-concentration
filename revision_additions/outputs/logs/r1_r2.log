@@ -1,0 +1,124 @@
+[higgs_full] ref=<RUNS>/2026-08-22T1837_dh-v25-higgs/metrics.json gate=<RUNS>/2026-08-22T1648_dh-logreg-higgs/metrics.json ns=[1024, 2048, 4096, 8192, 16384] nq=50 reps=24
+  gate n=1024 r=0 max|dp|=0.00e+00
+  gate n=1024 r=1 max|dp|=0.00e+00
+  n=1024 done in 55s (hgb iters mean 100, flagged 0)
+  n=2048 done in 97s (hgb iters mean 116, flagged 0)
+  n=4096 done in 118s (hgb iters mean 141, flagged 0)
+  n=8192 done in 136s (hgb iters mean 192, flagged 0)
+  n=16384 done in 298s (hgb iters mean 235, flagged 0)
+complete
+[higgs] ref=<RUNS>/2026-08-10T0322_ask4-v25-higgs-var/metrics.json gate=<RUNS>/2026-08-22T0514_ca-logreg-higgs/metrics.json ns=[64, 128, 256, 512, 1024] nq=50 reps=48
+  gate n=64 r=0 max|dp|=0.00e+00
+  gate n=64 r=1 max|dp|=0.00e+00
+  n=64 done in 28s (hgb iters mean 141, flagged 0)
+  n=128 done in 26s (hgb iters mean 95, flagged 0)
+  n=256 done in 31s (hgb iters mean 91, flagged 0)
+  n=512 done in 44s (hgb iters mean 97, flagged 0)
+  n=1024 done in 64s (hgb iters mean 95, flagged 0)
+complete
+[magic] ref=<RUNS>/2026-08-10T0323_ask4-v25-magic-var/metrics.json gate=<RUNS>/2026-08-22T0524_ca-logreg-magic/metrics.json ns=[64, 128, 256, 512, 1024] nq=50 reps=48
+  gate n=64 r=0 max|dp|=8.33e-16
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 29s (hgb iters mean 247, flagged 0)
+  n=128 done in 37s (hgb iters mean 142, flagged 0)
+  n=256 done in 39s (hgb iters mean 162, flagged 0)
+  n=512 done in 82s (hgb iters mean 124, flagged 0)
+  n=1024 done in 86s (hgb iters mean 122, flagged 0)
+complete
+[electricity] ref=<RUNS>/2026-08-22T1838_sa-electricity/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-electricity/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=3.33e-16
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 15s (hgb iters mean 222, flagged 0)
+  n=128 done in 14s (hgb iters mean 135, flagged 0)
+  n=256 done in 15s (hgb iters mean 103, flagged 0)
+  n=512 done in 25s (hgb iters mean 120, flagged 0)
+complete
+[jm1] ref=<RUNS>/2026-08-22T1839_sa-jm1/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-jm1/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=0.00e+00
+  gate n=64 r=1 max|dp|=0.00e+00
+  n=64 done in 17s (hgb iters mean 398, flagged 0)
+  n=128 done in 13s (hgb iters mean 98, flagged 0)
+  n=256 done in 23s (hgb iters mean 85, flagged 0)
+  n=512 done in 65s (hgb iters mean 75, flagged 0)
+complete
+[phoneme] ref=<RUNS>/2026-08-22T1840_sa-phoneme/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-phoneme/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=1.11e-16
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 15s (hgb iters mean 387, flagged 0)
+  n=128 done in 13s (hgb iters mean 143, flagged 0)
+  n=256 done in 18s (hgb iters mean 172, flagged 0)
+  n=512 done in 25s (hgb iters mean 132, flagged 0)
+complete
+[numerai] ref=<RUNS>/2026-08-22T1840_sa-numerai/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-numerai/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=0.00e+00
+  gate n=64 r=1 max|dp|=0.00e+00
+  n=64 done in 15s (hgb iters mean 310, flagged 0)
+  n=128 done in 13s (hgb iters mean 64, flagged 0)
+  n=256 done in 19s (hgb iters mean 63, flagged 0)
+  n=512 done in 26s (hgb iters mean 54, flagged 0)
+complete
+[churn] ref=<RUNS>/2026-08-22T1841_sa-churn/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-churn/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=2.22e-16
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 12s (hgb iters mean 186, flagged 0)
+  n=128 done in 13s (hgb iters mean 79, flagged 0)
+  n=256 done in 15s (hgb iters mean 90, flagged 0)
+  n=512 done in 26s (hgb iters mean 133, flagged 0)
+complete
+[wilt] ref=<RUNS>/2026-08-22T1841_sa-wilt/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-wilt/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=1.17e-15
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 19s (hgb iters mean 628, flagged 3)
+  n=128 done in 21s (hgb iters mean 314, flagged 0)
+  n=256 done in 39s (hgb iters mean 293, flagged 0)
+  n=512 done in 39s (hgb iters mean 254, flagged 0)
+complete
+[credit_gmsc] ref=<RUNS>/2026-08-22T1842_sa-credit_gmsc/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-credit_gmsc/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=2.22e-16
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 14s (hgb iters mean 234, flagged 0)
+  n=128 done in 13s (hgb iters mean 99, flagged 0)
+  n=256 done in 17s (hgb iters mean 105, flagged 0)
+  n=512 done in 24s (hgb iters mean 95, flagged 0)
+complete
+[covertype_b] ref=<RUNS>/2026-08-22T1843_sa-covertype_b/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-covertype_b/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=3.33e-16
+  gate n=64 r=1 max|dp|=9.44e-16
+  n=64 done in 13s (hgb iters mean 180, flagged 0)
+  n=128 done in 15s (hgb iters mean 95, flagged 0)
+  n=256 done in 20s (hgb iters mean 110, flagged 0)
+  n=512 done in 22s (hgb iters mean 93, flagged 0)
+complete
+[pol] ref=<RUNS>/2026-08-22T1843_sa-pol/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-pol/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=0.00e+00
+  gate n=64 r=1 max|dp|=0.00e+00
+  n=64 done in 15s (hgb iters mean 453, flagged 0)
+  n=128 done in 17s (hgb iters mean 246, flagged 0)
+  n=256 done in 24s (hgb iters mean 203, flagged 0)
+  n=512 done in 39s (hgb iters mean 184, flagged 0)
+complete
+[house_16h] ref=<RUNS>/2026-08-22T1844_sa-house_16h/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-house_16h/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=2.22e-16
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 13s (hgb iters mean 239, flagged 0)
+  n=128 done in 15s (hgb iters mean 171, flagged 0)
+  n=256 done in 18s (hgb iters mean 137, flagged 0)
+  n=512 done in 28s (hgb iters mean 137, flagged 0)
+complete
+[miniboone] ref=<RUNS>/2026-08-22T1844_sa-miniboone/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-miniboone/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=0.00e+00
+  gate n=64 r=1 max|dp|=0.00e+00
+  n=64 done in 17s (hgb iters mean 402, flagged 0)
+  n=128 done in 15s (hgb iters mean 136, flagged 0)
+  n=256 done in 22s (hgb iters mean 183, flagged 0)
+  n=512 done in 32s (hgb iters mean 162, flagged 0)
+complete
+[eye_movements] ref=<RUNS>/2026-08-22T1845_sa-eye_movements/metrics.json gate=<RUNS>/2026-08-23T0551_rs-logreg-eye_movements/metrics.json ns=[64, 128, 256, 512] nq=50 reps=24
+  gate n=64 r=0 max|dp|=2.22e-16
+  gate n=64 r=1 max|dp|=2.22e-16
+  n=64 done in 13s (hgb iters mean 194, flagged 0)
+  n=128 done in 12s (hgb iters mean 68, flagged 0)
+  n=256 done in 15s (hgb iters mean 78, flagged 0)
+  n=512 done in 20s (hgb iters mean 66, flagged 0)
+complete
+ALL_DONE

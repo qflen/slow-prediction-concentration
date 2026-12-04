@@ -1,0 +1,94 @@
+
+=== higgs
+arm                      n   essc(n-frac)  near5%  near20%  rank1
+TabPFN v2.5 shipped      64     32.3(0.50)   0.070   0.238    26.5
+TabPFN v2.5 shipped     128     62.8(0.49)   0.059   0.228    53.0
+TabPFN v2.5 shipped     256    127.4(0.50)   0.061   0.225   109.2
+TabPFN v2.5 shipped     512    251.9(0.49)   0.061   0.219   227.5
+TabPFN v2.5 shipped    essc slope +0.994 (SE 0.010, 6 seeds)
+TabPFN v2.5 fp off       64     35.9(0.56)   0.077   0.253    12.8
+TabPFN v2.5 fp off      128     66.2(0.52)   0.067   0.242    40.8
+TabPFN v2.5 fp off      256    132.1(0.52)   0.072   0.246    51.5
+TabPFN v2.5 fp off      512    249.1(0.49)   0.078   0.253    73.0
+TabPFN v2.5 fp off     essc slope +0.938 (SE 0.004, 6 seeds)
+TabPFN v3 shipped        64     29.2(0.46)   0.067   0.228    26.8
+TabPFN v3 shipped       128     59.1(0.46)   0.060   0.221    64.0
+TabPFN v3 shipped       256    133.5(0.52)   0.061   0.225    77.0
+TabPFN v3 shipped       512    272.7(0.53)   0.059   0.215   207.2
+TabPFN v3 shipped      essc slope +1.089 (SE 0.023, 6 seeds)
+TabPFN v3 fp off         64     33.9(0.53)   0.068   0.231    26.2
+TabPFN v3 fp off        128     66.8(0.52)   0.072   0.249    29.8
+TabPFN v3 fp off        256    132.9(0.52)   0.073   0.245    35.8
+TabPFN v3 fp off        512    242.0(0.47)   0.081   0.252    59.8
+TabPFN v3 fp off       essc slope +0.953 (SE 0.021, 6 seeds)
+TabICLv2                 64     36.7(0.57)   0.069   0.225    16.5
+TabICLv2                128     71.4(0.56)   0.071   0.239    23.0
+TabICLv2                256    129.8(0.51)   0.078   0.255    37.5
+TabICLv2                512    237.9(0.46)   0.082   0.254    65.2
+TabICLv2               essc slope +0.895 (SE 0.014, 6 seeds)
+TabFM                    64     36.6(0.57)   0.073   0.227    17.2
+TabFM                   128     75.0(0.59)   0.062   0.220    43.5
+TabFM                   256    141.4(0.55)   0.066   0.232    43.8
+TabFM                   512    269.5(0.53)   0.076   0.244    48.8
+TabFM                  essc slope +0.955 (SE 0.006, 6 seeds)
+Mitra (64-256)           64     34.7(0.54)   0.094   0.288     9.5
+Mitra (64-256)          128     61.7(0.48)   0.094   0.305    19.8
+Mitra (64-256)          256    123.1(0.48)   0.085   0.276    32.2
+Mitra (64-256)         essc slope +0.917 (SE 0.052, 6 seeds)
+logreg refit             64     25.2(0.39)   0.109   0.306     9.8
+logreg refit            128     61.0(0.48)   0.100   0.286    48.8
+logreg refit            256    123.6(0.48)   0.108   0.313    72.2
+logreg refit            512    262.8(0.51)   0.114   0.315   329.2
+logreg refit           essc slope +1.118 (SE 0.018, 6 seeds)
+5-NN refit               64      4.8(0.07)   0.445   0.814     4.0
+5-NN refit              128      5.5(0.04)   0.788   0.833     3.8
+5-NN refit              256      5.2(0.02)   0.855   0.867     3.0
+5-NN refit              512      4.5(0.01)   0.924   0.925     3.0
+5-NN refit             essc slope -0.066 (SE 0.102, 6 seeds)
+
+=== magic
+arm                      n   essc(n-frac)  near5%  near20%  rank1
+TabPFN v2.5 shipped      64     32.4(0.51)   0.072   0.233    23.2
+TabPFN v2.5 shipped     128     64.2(0.50)   0.065   0.225    49.8
+TabPFN v2.5 shipped     256    127.5(0.50)   0.059   0.220    89.8
+TabPFN v2.5 shipped     512    258.3(0.50)   0.058   0.213   229.0
+TabPFN v2.5 shipped    essc slope +0.998 (SE 0.017, 6 seeds)
+TabPFN v2.5 fp off       64     25.4(0.40)   0.112   0.309     8.8
+TabPFN v2.5 fp off      128     39.2(0.31)   0.130   0.344    11.5
+TabPFN v2.5 fp off      256     69.0(0.27)   0.129   0.341    22.5
+TabPFN v2.5 fp off      512    110.9(0.22)   0.156   0.377    25.5
+TabPFN v2.5 fp off     essc slope +0.723 (SE 0.035, 6 seeds)
+TabPFN v3 shipped        64     33.1(0.52)   0.072   0.238    19.8
+TabPFN v3 shipped       128     68.1(0.53)   0.067   0.231    34.5
+TabPFN v3 shipped       256    138.9(0.54)   0.060   0.221    90.0
+TabPFN v3 shipped       512    279.9(0.55)   0.059   0.213   171.8
+TabPFN v3 shipped      essc slope +1.028 (SE 0.012, 6 seeds)
+TabPFN v3 fp off         64     24.6(0.38)   0.099   0.287    11.8
+TabPFN v3 fp off        128     46.1(0.36)   0.110   0.311    17.2
+TabPFN v3 fp off        256     81.9(0.32)   0.109   0.303    26.5
+TabPFN v3 fp off        512    125.0(0.24)   0.138   0.348    31.0
+TabPFN v3 fp off       essc slope +0.793 (SE 0.042, 6 seeds)
+TabICLv2                 64     29.6(0.46)   0.105   0.283     8.0
+TabICLv2                128     53.1(0.41)   0.111   0.298     7.2
+TabICLv2                256     74.8(0.29)   0.138   0.343    16.0
+TabICLv2                512    127.4(0.25)   0.155   0.361    22.5
+TabICLv2               essc slope +0.683 (SE 0.023, 6 seeds)
+TabFM                    64     34.8(0.54)   0.075   0.235    12.8
+TabFM                   128     66.4(0.52)   0.078   0.247    17.8
+TabFM                   256    128.0(0.50)   0.077   0.247    24.0
+TabFM                   512    222.9(0.44)   0.090   0.265    35.0
+TabFM                  essc slope +0.896 (SE 0.032, 6 seeds)
+Mitra (64-256)           64     24.9(0.39)   0.109   0.310     8.5
+Mitra (64-256)          128     41.2(0.32)   0.125   0.348    13.5
+Mitra (64-256)          256     64.7(0.25)   0.140   0.365    18.5
+Mitra (64-256)         essc slope +0.688 (SE 0.039, 6 seeds)
+logreg refit             64     23.2(0.36)   0.102   0.304    14.5
+logreg refit            128     43.9(0.34)   0.103   0.301    19.5
+logreg refit            256     81.5(0.32)   0.089   0.287    36.8
+logreg refit            512    158.1(0.31)   0.101   0.302   161.8
+logreg refit           essc slope +0.921 (SE 0.020, 6 seeds)
+5-NN refit               64      3.1(0.05)   0.503   0.860     4.5
+5-NN refit              128      3.6(0.03)   0.877   0.918     5.0
+5-NN refit              256      3.4(0.01)   0.937   0.940    71.0
+5-NN refit              512      2.9(0.01)   0.954   0.955    37.2
+5-NN refit             essc slope -0.061 (SE 0.055, 6 seeds)

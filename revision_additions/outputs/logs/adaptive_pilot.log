@@ -1,0 +1,15 @@
+pool (3440379, 28)
+hgb_es n=1024 acc=0.653 cap=103 14s
+hgb_es n=2048 acc=0.677 cap=114 29s
+hgb_es n=4096 acc=0.695 cap=134 48s
+hgb_es n=8192 acc=0.696 cap=178 73s
+hgb_es n=16384 acc=0.714 cap=209 110s
+rf n=1024 acc=0.661 cap=nan 3s
+rf n=2048 acc=0.687 cap=nan 7s
+rf n=4096 acc=0.696 cap=nan 13s
+rf n=8192 acc=0.705 cap=nan 24s
+rf n=16384 acc=0.711 cap=nan 47s
+
+model    prob slope [95%]          margin slope [95%]        acc@16k  med|m| 1k->16k  capacity 1k->16k
+hgb_es   -0.317 [-0.364,-0.264]   -0.340 [-0.397,-0.277]   0.714   0.79->0.79    103->209
+rf       -0.156 [-0.207,-0.105]   -0.131 [-0.180,-0.073]   0.711   0.34->0.51    nan->nan

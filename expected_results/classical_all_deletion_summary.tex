@@ -1,0 +1,13 @@
+\begin{table}[t]\centering\scriptsize
+\caption{Registered completion of all-deletion classical influence on $64$--$512$ rows, six seeds and up to 50 clean-correct queries per cell. Entries are mean exponent (SE), with margin-scale maximum $t$ against $1/2$ and Holm-adjusted $p$ over these four new primary tests. This family is separate from the historical mapped correction. All statistics are finite-window estimates.\runref{kn-classical-higgs,kn-classical-magic}}
+\label{tab:classical-all-deletion}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrrrr}\toprule
+& & \multicolumn{2}{c}{margin} & \multicolumn{2}{c}{probability} & & \\
+Arm & data & mean & maximum & mean & maximum & $t_{\rm max}$ & $p_{\rm Holm}$ \\ \midrule
+XGBoost hist. & higgs & $0.147$ (0.032) & $0.087$ (0.024) & $0.065$ (0.046) & $0.017$ (0.035) & $-17.35$ & $<10^{-4}$ \\
+XGBoost hist. & magic & $0.050$ (0.023) & $0.057$ (0.020) & $0.118$ (0.043) & $0.152$ (0.029) & $-22.03$ & $<10^{-4}$ \\
+MLP & higgs & $-0.024$ (0.031) & $-0.029$ (0.034) & $0.177$ (0.061) & $0.155$ (0.059) & $-15.71$ & $<10^{-4}$ \\
+MLP & magic & $0.411$ (0.040) & $0.295$ (0.063) & $0.536$ (0.121) & $0.507$ (0.099) & $-3.28$ & $0.0220$ \\
+\bottomrule\end{tabular}
+\end{table}
